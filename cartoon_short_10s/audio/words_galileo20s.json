@@ -1,0 +1,387 @@
+﻿[
+    {
+        "word":  "In",
+        "start":  0.066,
+        "end":  0.066
+    },
+    {
+        "word":  "fifteen",
+        "start":  0.183,
+        "end":  0.183
+    },
+    {
+        "word":  "eighty-nine",
+        "start":  0.472,
+        "end":  0.472
+    },
+    {
+        "word":  "scholars",
+        "start":  1.233,
+        "end":  1.233
+    },
+    {
+        "word":  "swore",
+        "start":  1.556,
+        "end":  1.556
+    },
+    {
+        "word":  "a",
+        "start":  1.799,
+        "end":  1.799
+    },
+    {
+        "word":  "heavy",
+        "start":  1.840,
+        "end":  1.840
+    },
+    {
+        "word":  "iron",
+        "start":  2.065,
+        "end":  2.065
+    },
+    {
+        "word":  "ball",
+        "start":  2.309,
+        "end":  2.309
+    },
+    {
+        "word":  "would",
+        "start":  2.493,
+        "end":  2.493
+    },
+    {
+        "word":  "crush",
+        "start":  2.620,
+        "end":  2.620
+    },
+    {
+        "word":  "a",
+        "start":  2.848,
+        "end":  2.848
+    },
+    {
+        "word":  "light",
+        "start":  2.893,
+        "end":  2.893
+    },
+    {
+        "word":  "wooden",
+        "start":  3.053,
+        "end":  3.053
+    },
+    {
+        "word":  "ball",
+        "start":  3.246,
+        "end":  3.246
+    },
+    {
+        "word":  "in",
+        "start":  3.430,
+        "end":  3.430
+    },
+    {
+        "word":  "a",
+        "start":  3.502,
+        "end":  3.502
+    },
+    {
+        "word":  "race",
+        "start":  3.559,
+        "end":  3.559
+    },
+    {
+        "word":  "to",
+        "start":  3.754,
+        "end":  3.754
+    },
+    {
+        "word":  "the",
+        "start":  3.835,
+        "end":  3.835
+    },
+    {
+        "word":  "ground",
+        "start":  3.893,
+        "end":  3.893
+    },
+    {
+        "word":  "So",
+        "start":  4.857,
+        "end":  4.857
+    },
+    {
+        "word":  "Galileo",
+        "start":  5.013,
+        "end":  5.013
+    },
+    {
+        "word":  "climbed",
+        "start":  5.391,
+        "end":  5.391
+    },
+    {
+        "word":  "fifty",
+        "start":  5.680,
+        "end":  5.680
+    },
+    {
+        "word":  "meters",
+        "start":  5.913,
+        "end":  5.913
+    },
+    {
+        "word":  "up",
+        "start":  6.163,
+        "end":  6.163
+    },
+    {
+        "word":  "Pisa\u0027s",
+        "start":  6.284,
+        "end":  6.284
+    },
+    {
+        "word":  "leaning",
+        "start":  6.589,
+        "end":  6.589
+    },
+    {
+        "word":  "marble",
+        "start":  6.801,
+        "end":  6.801
+    },
+    {
+        "word":  "tower",
+        "start":  7.033,
+        "end":  7.033
+    },
+    {
+        "word":  "while",
+        "start":  7.318,
+        "end":  7.318
+    },
+    {
+        "word":  "the",
+        "start":  7.489,
+        "end":  7.489
+    },
+    {
+        "word":  "crowd",
+        "start":  7.555,
+        "end":  7.555
+    },
+    {
+        "word":  "laughed",
+        "start":  7.789,
+        "end":  7.789
+    },
+    {
+        "word":  "below",
+        "start":  7.969,
+        "end":  7.969
+    },
+    {
+        "word":  "He",
+        "start":  8.874,
+        "end":  8.874
+    },
+    {
+        "word":  "leaned",
+        "start":  8.974,
+        "end":  8.974
+    },
+    {
+        "word":  "over",
+        "start":  9.177,
+        "end":  9.177
+    },
+    {
+        "word":  "the",
+        "start":  9.362,
+        "end":  9.362
+    },
+    {
+        "word":  "rail",
+        "start":  9.431,
+        "end":  9.431
+    },
+    {
+        "word":  "opened",
+        "start":  9.997,
+        "end":  9.997
+    },
+    {
+        "word":  "both",
+        "start":  10.202,
+        "end":  10.202
+    },
+    {
+        "word":  "hands",
+        "start":  10.4,
+        "end":  10.4
+    },
+    {
+        "word":  "and",
+        "start":  11.040,
+        "end":  11.040
+    },
+    {
+        "word":  "let",
+        "start":  11.172,
+        "end":  11.172
+    },
+    {
+        "word":  "gravity",
+        "start":  11.311,
+        "end":  11.311
+    },
+    {
+        "word":  "pull",
+        "start":  11.633,
+        "end":  11.633
+    },
+    {
+        "word":  "them",
+        "start":  11.823,
+        "end":  11.823
+    },
+    {
+        "word":  "straight",
+        "start":  11.931,
+        "end":  11.931
+    },
+    {
+        "word":  "down",
+        "start":  12.198,
+        "end":  12.198
+    },
+    {
+        "word":  "They",
+        "start":  13.085,
+        "end":  13.085
+    },
+    {
+        "word":  "hit",
+        "start":  13.185,
+        "end":  13.185
+    },
+    {
+        "word":  "the",
+        "start":  13.319,
+        "end":  13.319
+    },
+    {
+        "word":  "stones",
+        "start":  13.355,
+        "end":  13.355
+    },
+    {
+        "word":  "at",
+        "start":  13.659,
+        "end":  13.659
+    },
+    {
+        "word":  "the",
+        "start":  13.760,
+        "end":  13.760
+    },
+    {
+        "word":  "exact",
+        "start":  13.829,
+        "end":  13.829
+    },
+    {
+        "word":  "same",
+        "start":  14.109,
+        "end":  14.109
+    },
+    {
+        "word":  "millisecond",
+        "start":  14.323,
+        "end":  14.323
+    },
+    {
+        "word":  "and",
+        "start":  15.076,
+        "end":  15.076
+    },
+    {
+        "word":  "the",
+        "start":  15.173,
+        "end":  15.173
+    },
+    {
+        "word":  "scholars\u0027",
+        "start":  15.217,
+        "end":  15.217
+    },
+    {
+        "word":  "jaws",
+        "start":  15.601,
+        "end":  15.601
+    },
+    {
+        "word":  "hit",
+        "start":  15.823,
+        "end":  15.823
+    },
+    {
+        "word":  "the",
+        "start":  15.933,
+        "end":  15.933
+    },
+    {
+        "word":  "floor",
+        "start":  15.970,
+        "end":  15.970
+    },
+    {
+        "word":  "Because",
+        "start":  16.885,
+        "end":  16.885
+    },
+    {
+        "word":  "Earth",
+        "start":  17.140,
+        "end":  17.140
+    },
+    {
+        "word":  "pulls",
+        "start":  17.302,
+        "end":  17.302
+    },
+    {
+        "word":  "every",
+        "start":  17.535,
+        "end":  17.535
+    },
+    {
+        "word":  "kilogram",
+        "start":  17.752,
+        "end":  17.752
+    },
+    {
+        "word":  "with",
+        "start":  18.152,
+        "end":  18.152
+    },
+    {
+        "word":  "the",
+        "start":  18.296,
+        "end":  18.296
+    },
+    {
+        "word":  "exact",
+        "start":  18.379,
+        "end":  18.379
+    },
+    {
+        "word":  "same",
+        "start":  18.649,
+        "end":  18.649
+    },
+    {
+        "word":  "acceleration",
+        "start":  18.858,
+        "end":  18.858
+    }
+]

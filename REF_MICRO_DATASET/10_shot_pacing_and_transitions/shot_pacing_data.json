@@ -1,0 +1,222 @@
+{
+  "videos_analyzed": 6,
+  "global_summary": {
+    "median_shot_duration_s": 1.93,
+    "p25_shot_duration_s": 0.58,
+    "p75_shot_duration_s": 4.62
+  },
+  "pacing_and_transition_rules": {
+    "target_asl_s": "1.2 - 2.4 s (4-8 spoken words per shot)",
+    "word_sync": "All cuts, reactions & camera peaks land 0-3 frames BEFORE trigger word in words.json",
+    "transitions": {
+      "flash_at": "4f white flash after hook",
+      "xfade": "3-8f cross-dissolve on place/time shifts",
+      "hard_cuts": "Only on >50% reframe or >40% zoom"
+    },
+    "captions_override": "NOTE: Ricks Clips uses 1-2 word subs at Y=65-72%, but OUR SKILL.md rule is NO CAPTIONS unless user explicitly asks."
+  },
+  "per_video_stats": {
+    "idea_zone": {
+      "duration_s": 39.07,
+      "detected_shots": 3,
+      "shot_duration_s": {
+        "min": 3.07,
+        "p25": 5.3,
+        "median": 7.53,
+        "p75": 18.0,
+        "max": 28.47
+      },
+      "transition_counts": {
+        "hard_cuts": 0,
+        "dissolves_or_whips": 2,
+        "flash_frames": 0
+      },
+      "shot_boundary_frames_30fps": [
+        0,
+        854,
+        946,
+        1172
+      ]
+    },
+    "storm_oil": {
+      "duration_s": 64.57,
+      "detected_shots": 30,
+      "shot_duration_s": {
+        "min": 0.53,
+        "p25": 0.53,
+        "median": 1.14,
+        "p75": 2.65,
+        "max": 12.1
+      },
+      "transition_counts": {
+        "hard_cuts": 4,
+        "dissolves_or_whips": 25,
+        "flash_frames": 0
+      },
+      "shot_boundary_frames_30fps": [
+        0,
+        18,
+        34,
+        60,
+        76,
+        92,
+        108,
+        308,
+        338,
+        354,
+        494,
+        552,
+        572,
+        588,
+        604,
+        620,
+        704,
+        792,
+        866,
+        944,
+        966,
+        1004,
+        1020,
+        1036,
+        1220,
+        1290,
+        1372,
+        1452,
+        1498,
+        1574,
+        1937
+      ]
+    },
+    "grave_bell": {
+      "duration_s": 59.5,
+      "detected_shots": 16,
+      "shot_duration_s": {
+        "min": 0.53,
+        "p25": 0.53,
+        "median": 1.0,
+        "p75": 4.3,
+        "max": 17.6
+      },
+      "transition_counts": {
+        "hard_cuts": 2,
+        "dissolves_or_whips": 13,
+        "flash_frames": 0
+      },
+      "shot_boundary_frames_30fps": [
+        0,
+        16,
+        126,
+        314,
+        500,
+        1028,
+        1124,
+        1162,
+        1178,
+        1194,
+        1210,
+        1226,
+        1248,
+        1264,
+        1348,
+        1364,
+        1785
+      ]
+    },
+    "gambling_law": {
+      "duration_s": 45.03,
+      "detected_shots": 4,
+      "shot_duration_s": {
+        "min": 4.6,
+        "p25": 9.05,
+        "median": 11.2,
+        "p75": 13.41,
+        "max": 18.03
+      },
+      "transition_counts": {
+        "hard_cuts": 0,
+        "dissolves_or_whips": 3,
+        "flash_frames": 0
+      },
+      "shot_boundary_frames_30fps": [
+        0,
+        138,
+        494,
+        810,
+        1351
+      ]
+    },
+    "japan_job": {
+      "duration_s": 60.5,
+      "detected_shots": 21,
+      "shot_duration_s": {
+        "min": 0.53,
+        "p25": 0.73,
+        "median": 2.07,
+        "p75": 2.93,
+        "max": 9.13
+      },
+      "transition_counts": {
+        "hard_cuts": 0,
+        "dissolves_or_whips": 20,
+        "flash_frames": 0
+      },
+      "shot_boundary_frames_30fps": [
+        0,
+        30,
+        64,
+        84,
+        138,
+        222,
+        304,
+        578,
+        716,
+        732,
+        754,
+        770,
+        786,
+        802,
+        884,
+        1094,
+        1340,
+        1428,
+        1484,
+        1560,
+        1622,
+        1815
+      ]
+    },
+    "ancient_jar": {
+      "duration_s": 64.83,
+      "detected_shots": 14,
+      "shot_duration_s": {
+        "min": 0.53,
+        "p25": 1.1,
+        "median": 1.83,
+        "p75": 6.98,
+        "max": 20.53
+      },
+      "transition_counts": {
+        "hard_cuts": 1,
+        "dissolves_or_whips": 12,
+        "flash_frames": 0
+      },
+      "shot_boundary_frames_30fps": [
+        0,
+        24,
+        60,
+        92,
+        144,
+        160,
+        184,
+        406,
+        536,
+        594,
+        634,
+        806,
+        1422,
+        1648,
+        1945
+      ]
+    }
+  }
+}

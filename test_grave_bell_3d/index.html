@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Grave Bell 3D — Three.js Test Frame</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #1e1829; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./lib/three/build/three.module.js",
+        "three/addons/": "./lib/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+<script type="module">
+  import * as THREE from 'three';
+  import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+  import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+  import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+  import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+  import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+  const W = 1080, H = 1920;
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  renderer.setSize(W, H);
+  renderer.setPixelRatio(1);
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.15;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  document.body.appendChild(renderer.domElement);
+
+  const scene = new THREE.Scene();
+  const skyColor = new THREE.Color(0x9b7eb3);
+  scene.background = skyColor;
+  scene.fog = new THREE.FogExp2(0x9d7ea8, 0.022);
+
+  const camera = new THREE.PerspectiveCamera(44, W / H, 0.1, 120);
+  camera.position.set(1.85, 2.78, 3.15);
+  camera.lookAt(0.05, 1.38, -0.35);
+  camera.rotateZ(0.05);
+
+  // --- Helper: CanvasTexture generator ---
+  function makeTex(w, h, fn, repeatX = 1, repeatY = 1) {
+    const c = document.createElement('canvas');
+    c.width = w; c.height = h;
+    fn(c.getContext('2d'), w, h);
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    t.wrapS = THREE.RepeatWrapping;
+    t.wrapT = THREE.RepeatWrapping;
+    t.repeat.set(repeatX, repeatY);
+    t.anisotropy = 8;
+    return t;
+  }
+
+  // --- Inverted-Hull Black Ink Outlines ---
+  const inkMat = new THREE.MeshBasicMaterial({ color: 0x0c080e, side: THREE.BackSide });
+  function addInk(mesh, sx = 1.035, sy = 1.035, sz = 1.035) {
+    const ol = new THREE.Mesh(mesh.geometry, inkMat);
+    ol.scale.set(sx, sy, sz);
+    mesh.add(ol);
+    return mesh;
+  }
+
+  // --- Lighting (Golden Hour Graveyard) ---
+  const hemi = new THREE.HemisphereLight(0xffd7a8, 0x3b2c4e, 0.95);
+  scene.add(hemi);
+
+  const sun = new THREE.DirectionalLight(0xffca82, 2.5);
+  sun.position.set(5.5, 6.2, 4.0);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(2048, 2048);
+  sun.shadow.camera.near = 0.5;
+  sun.shadow.camera.far = 25;
+  sun.shadow.camera.left = -6;
+  sun.shadow.camera.right = 6;
+  sun.shadow.camera.top = 6;
+  sun.shadow.camera.bottom = -6;
+  sun.shadow.bias = -0.0005;
+  scene.add(sun);
+
+  const rim = new THREE.DirectionalLight(0x9cb3ff, 0.65);
+  rim.position.set(-4, 3, -5);
+  scene.add(rim);
+
+  // ==========================================================
+  // 1. PROCEDURAL TEXTURES (Wood, Shingles, Grass, Brass, Cord)
+  // ==========================================================
+  const woodTex = makeTex(512, 512, (ctx, w, h) => {
+    const g = ctx.createLinearGradient(0, 0, w, 0);
+    g.addColorStop(0, '#8a7669');
+    g.addColorStop(0.5, '#a89282');
+    g.addColorStop(1, '#705e54');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+    for (let i = 0; i < 180; i++) {
+      const y = (i / 180) * h;
+      ctx.strokeStyle = i % 3 === 0 ? 'rgba(45, 32, 28, 0.25)' : 'rgba(220, 200, 185, 0.16)';
+      ctx.lineWidth = 1 + (i % 4);
+      ctx.beginPath();
+      ctx.moveTo(0, y);
+      ctx.bezierCurveTo(w * 0.3, y + Math.sin(i) * 8, w * 0.7, y - Math.cos(i) * 8, w, y);
+      ctx.stroke();
+    }
+  });
+
+  const shingleTex = makeTex(512, 512, (ctx, w, h) => {
+    ctx.fillStyle = '#4e475e';
+    ctx.fillRect(0, 0, w, h);
+    const rows = 5, cols = 6;
+    const rw = w / cols, rh = h / rows;
+    for (let r = 0; r < rows; r++) {
+      const off = (r % 2) * (rw * 0.5);
+      for (let c = -1; c <= cols; c++) {
+        const shade = 68 + ((r * 13 + c * 29) % 24);
+        ctx.fillStyle = `rgb(${shade + 8}, ${shade}, ${shade + 22})`;
+        ctx.fillRect(c * rw + off + 2, r * rh + 2, rw - 4, rh - 4);
+        ctx.strokeStyle = '#1b1624';
+        ctx.lineWidth = 4;
+        ctx.strokeRect(c * rw + off, r * rh, rw, rh);
+      }
+    }
+  }, 1.5, 1.2);
+
+  const grassGroundTex = makeTex(512, 512, (ctx, w, h) => {
+    ctx.fillStyle = '#8b772e';
+    ctx.fillRect(0, 0, w, h);
+    for (let i = 0; i < 600; i++) {
+      const x = (Math.sin(i * 19.3) * 0.5 + 0.5) * w;
+      const y = (Math.cos(i * 47.7) * 0.5 + 0.5) * h;
+      ctx.fillStyle = i % 3 === 0 ? 'rgba(115, 130, 48, 0.45)' : 'rgba(92, 70, 28, 0.35)';
+      ctx.beginPath();
+      ctx.ellipse(x, y, 10 + (i % 14), 6 + (i % 8), i, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }, 5, 5);
+
+  const brassTex = makeTex(256, 256, (ctx, w, h) => {
+    const g = ctx.createLinearGradient(0, 0, w, 0);
+    g.addColorStop(0, '#c27e22');
+    g.addColorStop(0.45, '#f2b84b');
+    g.addColorStop(1, '#9c5c14');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+    for (let y = 0; y < h; y += 6) {
+      ctx.fillStyle = y % 12 === 0 ? 'rgba(255,240,180,0.12)' : 'rgba(60,30,5,0.14)';
+      ctx.fillRect(0, y, w, 3);
+    }
+  });
+
+  const cordTex = makeTex(128, 128, (ctx, w, h) => {
+    ctx.fillStyle = '#f5f2eb';
+    ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = '#d42c22';
+    for (let i = -h; i < w + h; i += 32) {
+      ctx.beginPath();
+      ctx.moveTo(i, 0); ctx.lineTo(i + 16, 0);
+      ctx.lineTo(i + 16 - h, h); ctx.lineTo(i - h, h);
+      ctx.closePath();
+      ctx.fill();
+    }
+  }, 24, 1);
+
+  const plaqueTex = makeTex(512, 256, (ctx, w, h) => {
+    ctx.fillStyle = '#bfa68a';
+    ctx.fillRect(0, 0, w, h);
+    ctx.strokeStyle = '#3b2b20';
+    ctx.lineWidth = 10;
+    ctx.strokeRect(8, 8, w - 16, h - 16);
+    ctx.fillStyle = '#231812';
+    ctx.textAlign = 'center';
+    ctx.font = 'bold 58px Georgia, serif';
+    ctx.fillText('S. HOLT', w / 2, 118);
+    ctx.font = '40px Georgia, serif';
+    ctx.fillText('1849 - 1894', w / 2, 182);
+  });
+
+  // ==========================================================
+  // 2. ENCLOSED GRAVEYARD GROUND, INSTANCED GRASS & PEBBLES
+  // ==========================================================
+  const ground = new THREE.Mesh(
+    new THREE.PlaneGeometry(40, 40),
+    new THREE.MeshStandardMaterial({ map: grassGroundTex, roughness: 0.92 })
+  );
+  ground.rotation.x = -Math.PI / 2;
+  ground.receiveShadow = true;
+  scene.add(ground);
+
+  // Instanced 3D grass tufts
+  const bladeGeo = new THREE.ConeGeometry(0.032, 0.22, 3);
+  bladeGeo.translate(0, 0.11, 0);
+  const bladeMat = new THREE.MeshStandardMaterial({ color: 0x9aa83d, roughness: 0.85 });
+  const grassCount = 900;
+  const grassInst = new THREE.InstancedMesh(bladeGeo, bladeMat, grassCount);
+  grassInst.receiveShadow = true;
+  const dummy = new THREE.Object3D();
+  const col = new THREE.Color();
+  for (let i = 0; i < grassCount; i++) {
+    const gx = (Math.sin(i * 12.989) * 0.5) * 14;
+    const gz = (Math.cos(i * 78.233) * 0.5) * 14 - 2;
+    dummy.position.set(gx, 0, gz);
+    dummy.rotation.set((Math.random() - 0.5) * 0.35, Math.random() * Math.PI, (Math.random() - 0.5) * 0.35);
+    const s = 0.7 + (i % 5) * 0.18;
+    dummy.scale.set(s, s, s);
+    dummy.updateMatrix();
+    grassInst.setMatrixAt(i, dummy.matrix);
+    col.setHex(i % 3 === 0 ? 0xb5b84b : (i % 2 === 0 ? 0x7b8f36 : 0x9c8c33));
+    grassInst.setColorAt(i, col);
+  }
+  scene.add(grassInst);
+
+  // Dirt pebbles with ink outline look
+  const pebGeo = new THREE.CylinderGeometry(0.055, 0.06, 0.025, 10);
+  const pebMat = new THREE.MeshStandardMaterial({ color: 0x6b4726, roughness: 0.9 });
+  for (let i = 0; i < 24; i++) {
+    const px = -1.2 + (i % 6) * 0.45 + Math.sin(i) * 0.15;
+    const pz = 0.2 + Math.floor(i / 6) * 0.52;
+    const p = new THREE.Mesh(pebGeo, pebMat);
+    p.position.set(px, 0.012, pz);
+    p.scale.set(1 + (i % 3) * 0.25, 1, 0.85);
+    addInk(p, 1.15, 1.2, 1.15);
+    scene.add(p);
+  }
+
+  // ==========================================================
+  // 3. HERO 3D BELL POST, SHINGLE ROOF, PLAQUE & BRASS BELL
+  // ==========================================================
+  const postGroup = new THREE.Group();
+  postGroup.position.set(-0.45, 0, -0.1);
+  scene.add(postGroup);
+
+  const woodMat = new THREE.MeshStandardMaterial({ map: woodTex, roughness: 0.78 });
+
+  // Upright timber post
+  const upright = new THREE.Mesh(new THREE.BoxGeometry(0.28, 2.6, 0.28), woodMat);
+  upright.position.set(0, 1.3, 0);
+  upright.castShadow = true;
+  upright.receiveShadow = true;
+  addInk(upright, 1.06, 1.01, 1.06);
+  postGroup.add(upright);
+
+  // Crossbeam
+  const cross = new THREE.Mesh(new THREE.BoxGeometry(1.15, 0.2, 0.22), woodMat);
+  cross.position.set(0.45, 2.22, 0);
+  cross.castShadow = true;
+  addInk(cross, 1.02, 1.08, 1.08);
+  postGroup.add(cross);
+
+  // Diagonal brace
+  const brace = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.11, 0.12), woodMat);
+  brace.position.set(0.32, 1.85, 0);
+  brace.rotation.z = 0.75;
+  brace.castShadow = true;
+  addInk(brace, 1.03, 1.12, 1.12);
+  postGroup.add(brace);
+
+  // Angled Shingle Roof
+  const roof = new THREE.Mesh(
+    new THREE.BoxGeometry(1.85, 0.14, 1.35),
+    new THREE.MeshStandardMaterial({ map: shingleTex, roughness: 0.82 })
+  );
+  roof.position.set(0.28, 2.48, 0);
+  roof.rotation.z = -0.18;
+  roof.castShadow = true;
+  addInk(roof, 1.015, 1.12, 1.02);
+  postGroup.add(roof);
+
+  // Plaque ("S. HOLT 1849 - 1894")
+  const plaque = new THREE.Mesh(
+    new THREE.BoxGeometry(0.32, 0.16, 0.04),
+    new THREE.MeshStandardMaterial({ map: plaqueTex, roughness: 0.65 })
+  );
+  plaque.position.set(0.02, 1.35, 0.165);
+  plaque.castShadow = true;
+  addInk(plaque, 1.05, 1.08, 1.2);
+  postGroup.add(plaque);
+
+  // Pulley axle + Bell mount
+  const axle = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.045, 0.045, 0.72, 16),
+    new THREE.MeshStandardMaterial({ color: 0x222026, roughness: 0.5, metalness: 0.4 })
+  );
+  axle.rotation.z = Math.PI / 2;
+  axle.position.set(0.45, 2.02, 0.08);
+  axle.castShadow = true;
+  addInk(axle, 1.12, 1.02, 1.12);
+  postGroup.add(axle);
+
+  // 3D Lathe Brass Bell (bottom-to-top so normals face outward!)
+  const bellPts = [
+    new THREE.Vector2(0.28, 0.0),
+    new THREE.Vector2(0.33, 0.01),
+    new THREE.Vector2(0.31, 0.05),
+    new THREE.Vector2(0.22, 0.16),
+    new THREE.Vector2(0.18, 0.30),
+    new THREE.Vector2(0.13, 0.40),
+    new THREE.Vector2(0.01, 0.42),
+  ];
+  const bellGeo = new THREE.LatheGeometry(bellPts, 28);
+  const bellMat = new THREE.MeshStandardMaterial({
+    map: brassTex,
+    metalness: 0.25,
+    roughness: 0.35,
+    emissive: 0x3b2206,
+    emissiveIntensity: 0.25,
+  });
+  const bell = new THREE.Mesh(bellGeo, bellMat);
+  bell.position.set(0.68, 1.56, 0.08);
+  bell.castShadow = true;
+  addInk(bell, 1.05, 1.04, 1.05);
+  postGroup.add(bell);
+
+  // Striped Cord running from pulley into ground (clear of brace/plaque)
+  const cordCurve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(0.18, 2.02, 0.14),
+    new THREE.Vector3(0.14, 1.72, 0.20),
+    new THREE.Vector3(0.18, 1.25, 0.21),
+    new THREE.Vector3(0.22, 0.0, 0.28),
+  ]);
+  const cord = new THREE.Mesh(
+    new THREE.TubeGeometry(cordCurve, 32, 0.016, 8, false),
+    new THREE.MeshStandardMaterial({ map: cordTex, roughness: 0.65 })
+  );
+  cord.castShadow = true;
+  postGroup.add(cord);
+
+  // ==========================================================
+  // 4. BACKGROUND WHITE PICKET FENCE & DISTANT HOUSE
+  // ==========================================================
+  const picketGeo = new THREE.BoxGeometry(0.14, 0.9, 0.05);
+  const picketMat = new THREE.MeshStandardMaterial({ color: 0xe6e0ea, roughness: 0.7 });
+  for (let i = 0; i < 22; i++) {
+    const pk = new THREE.Mesh(picketGeo, picketMat);
+    pk.position.set(-2.5 + i * 0.26, 0.45, -6.5);
+    addInk(pk, 1.08, 1.02, 1.15);
+    scene.add(pk);
+  }
+
+  const house = new THREE.Mesh(
+    new THREE.BoxGeometry(2.6, 2.0, 2.2),
+    new THREE.MeshStandardMaterial({ color: 0x6c7ea8, roughness: 0.85 })
+  );
+  house.position.set(1.6, 1.0, -8.8);
+  addInk(house, 1.02, 1.02, 1.02);
+  scene.add(house);
+
+  const houseRoof = new THREE.Mesh(
+    new THREE.ConeGeometry(2.0, 1.2, 4),
+    new THREE.MeshStandardMaterial({ color: 0x7d3c47, roughness: 0.8 })
+  );
+  houseRoof.position.set(1.6, 2.6, -8.8);
+  houseRoof.rotation.y = Math.PI / 4;
+  addInk(houseRoof, 1.02, 1.02, 1.02);
+  scene.add(houseRoof);
+
+  // ==========================================================
+  // 5. 4x MSAA EFFECT COMPOSER (Ink + Bokeh + Bloom + Output)
+  // ==========================================================
+  const rt = new THREE.WebGLRenderTarget(W, H, {
+    type: THREE.HalfFloatType,
+    samples: 4,
+  });
+  const composer = new EffectComposer(renderer, rt);
+  composer.addPass(new RenderPass(scene, camera));
+  composer.addPass(new BokehPass(scene, camera, {
+    focus: 2.9,
+    aperture: 0.00032,
+    maxblur: 0.009,
+  }));
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.28, 0.4, 0.85));
+  composer.addPass(new OutputPass());
+
+  composer.render();
+  window.__READY__ = true;
+</script>
+</body>
+</html>

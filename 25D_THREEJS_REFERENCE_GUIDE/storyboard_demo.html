@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>2.5D Shorts Production Storyboard (1:1 Reference Blueprint)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0d111a;
+      color: #eef2ff;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      padding: 28px;
+      width: 1600px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 2px solid #26314a;
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+    }
+    .header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: #fff;
+    }
+    .header .sub {
+      font-size: 13px;
+      color: #93a4c9;
+      margin-top: 4px;
+    }
+    .badge-row {
+      display: flex;
+      gap: 8px;
+    }
+    .badge {
+      background: #1b253b;
+      border: 1px solid #33456b;
+      color: #a8c7ff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .card {
+      background: #141b29;
+      border: 1px solid #27334d;
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      gap: 14px;
+    }
+    .frame-wrap {
+      position: relative;
+      width: 190px;
+      height: 338px; /* 9:16 */
+      flex-shrink: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 2px solid #2e3c5c;
+      background: #090d16;
+    }
+    .frame-wrap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .shot-pill {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(9, 13, 22, 0.85);
+      border: 1px solid #4c669c;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 6px;
+    }
+    .caption-preview {
+      position: absolute;
+      bottom: 42px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: 'Montserrat', 'Arial Black', sans-serif;
+      font-weight: 900;
+      font-size: 18px;
+      color: #ffffff;
+      text-shadow:
+        -2px -2px 0 #090706,
+         2px -2px 0 #090706,
+        -2px  2px 0 #090706,
+         2px  2px 0 #090706,
+         0px  3px 6px rgba(0,0,0,0.85);
+    }
+    .meta {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 12px;
+      line-height: 1.4;
+      flex: 1;
+    }
+    .beat-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #ffd166;
+    }
+    .vo {
+      color: #d6e0f5;
+      font-style: italic;
+      background: #0f1522;
+      padding: 6px 8px;
+      border-left: 3px solid #4d88ff;
+      border-radius: 4px;
+    }
+    .kv {
+      color: #9cb0d9;
+    }
+    .kv strong {
+      color: #e4ecff;
+    }
+    .prompt-box {
+      margin-top: auto;
+      background: #0b101b;
+      border: 1px dashed #3b5280;
+      border-radius: 6px;
+      padding: 7px 8px;
+      font-size: 11px;
+      color: #8ee0b5;
+    }
+    .prompt-box .lbl {
+      display: block;
+      font-size: 10px;
+      font-weight: 800;
+      color: #52c48c;
+      margin-bottom: 2px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <h1>2.5D THREE.JS STORYBOARD — "THE PRIZE WINDOW LOOPHOLE" (9:16 / 45s)</h1>
+      <div class="sub">Engine: claude-animated-shorts (templates/bridge) + AI-Generated Textures + MASTER_25D_THREEJS_PRODUCTION_BIBLE</div>
+    </div>
+    <div class="badge-row">
+      <span class="badge">1080×1920 @ 30fps</span>
+      <span class="badge">4× MSAA + Ink + Bokeh + Bloom</span>
+      <span class="badge">2D Cutout Characters (NOINK)</span>
+      <span class="badge">AI Texture Shopping List Included</span>
+    </div>
+  </div>
+
+  <div class="grid">
+    <!-- PANEL 1 -->
+    <div class="card">
+      <div class="frame-wrap">
+        <svg viewBox="0 0 180 320">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3a2514"/>
+              <stop offset="100%" stop-color="#19100a"/>
+            </linearGradient>
+          </defs>
+          <rect width="180" height="320" fill="url(#g1)"/>
+          <!-- Perspective ceiling & floor -->
+          <polygon points="0,0 180,0 115,95 65,95" fill="#4f351e" stroke="#090706" stroke-width="1.5"/>
+          <polygon points="65,180 115,180 180,320 0,320" fill="#7a1618" stroke="#090706" stroke-width="1.5"/>
+          <!-- Diamond carpet lines -->
+          <line x1="90" y1="180" x2="90" y2="320" stroke="#c99b42" stroke-width="1" stroke-dasharray="6,6"/>
+          <!-- Left & Right Pachinko rows -->
+          <polygon points="0,35 65,95 65,200 0,275" fill="#222736" stroke="#090706" stroke-width="2"/>
+          <polygon points="180,35 115,95 115,200 180,275" fill="#222736" stroke="#090706" stroke-width="2"/>
+          <!-- Glowing machine screens -->
+          <rect x="12" y="95" width="22" height="55" rx="3" fill="#ffd97d" opacity="0.9"/>
+          <rect x="40" y="105" width="16" height="40" rx="2" fill="#7de2ff" opacity="0.85"/>
+          <rect x="146" y="95" width="22" height="55" rx="3" fill="#ffd97d" opacity="0.9"/>
+          <!-- Red stools -->
+          <ellipse cx="48" cy="235" rx="14" ry="7" fill="#d62828" stroke="#090706" stroke-width="2"/>
+          <ellipse cx="132" cy="235" rx="14" ry="7" fill="#d62828" stroke="#090706" stroke-width="2"/>
+          <!-- 2D Bean Character in aisle -->
+          <circle cx="90" cy="152" r="14" fill="#ffffff" stroke="#241726" stroke-width="2.5"/>
+          <path d="M84,151 Q86,148 88,151 M92,151 Q94,148 96,151" stroke="#241726" stroke-width="1.5" fill="none"/>
+          <rect x="82" y="166" width="16" height="26" rx="7" fill="#e63946" stroke="#241726" stroke-width="2.5"/>
+          <!-- Camera arrow -->
+          <path d="M90,295 L90,260" stroke="#52c48c" stroke-width="2.5" marker-end="url(#arr)"/>
+        </svg>
+        <div class="shot-pill">SHOT 1 · 0–7s</div>
+        <div class="caption-preview">ILLEGAL</div>
+      </div>
+      <div class="meta">
+        <div class="beat-title">1. HOOK — Corridor Paradox</div>
+        <div class="vo">"Cash gambling is 100% illegal in Japan — yet this neon parlor makes billions."</div>
+        <div class="kv"><strong>Camera:</strong> High-angle dolly push-in down 1-pt corridor (roll 4° → 0°, FOV 46→40).</div>
+        <div class="kv"><strong>Z-Layers:</strong> Z=-28 back exit, Z=-18..0 machine rows, Z=0 floor carpet, Z=+3 blurred foreground stool.</div>
+        <div class="kv"><strong>Lighting:</strong> Warm overhead ceiling strips + UnrealBloom on pachinko screens.</div>
+        <div class="prompt-box">
+          <span class="lbl">AI Texture Prompt (Higgsfield/Imagen)</span>
+          Seamless tileable deep-red casino carpet texture with gold diamond pattern, 2D stylized illustration, warm overhead lighting, no text.
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 2 -->
+    <div class="card">
+      <div class="frame-wrap">
+        <svg viewBox="0 0 180 320">
+          <rect width="180" height="320" fill="#1e2433"/>
+          <!-- Glowing Pachinko Screen close-up -->
+          <rect x="18" y="30" width="144" height="210" rx="10" fill="#2c354d" stroke="#090706" stroke-width="3"/>
+          <rect x="30" y="48" width="120" height="145" rx="6" fill="#ffbe55" stroke="#090706" stroke-width="2"/>
+          <text x="90" y="128" text-anchor="middle" font-size="30" font-weight="900" fill="#fff" stroke="#090706" stroke-width="1.5">7 7 7</text>
+          <!-- Steel balls tray -->
+          <rect x="30" y="205" width="120" height="24" rx="4" fill="#131824" stroke="#090706" stroke-width="2"/>
+          <circle cx="55" cy="217" r="6" fill="#cbd5e1" stroke="#090706" stroke-width="1.2"/>
+          <circle cx="69" cy="217" r="6" fill="#cbd5e1" stroke="#090706" stroke-width="1.2"/>
+          <circle cx="83" cy="217" r="6" fill="#cbd5e1" stroke="#090706" stroke-width="1.2"/>
+          <!-- 2D Character cheering -->
+          <circle cx="48" cy="245" r="18" fill="#ffffff" stroke="#241726" stroke-width="2.5"/>
+          <path d="M40,248 Q48,255 56,248" stroke="#241726" stroke-width="2" fill="none"/>
+          <rect x="36" y="263" width="24" height="42" rx="9" fill="#ff7b00" stroke="#241726" stroke-width="2.5"/>
+        </svg>
+        <div class="shot-pill">SHOT 2 · 7–15s</div>
+        <div class="caption-preview">STEEL BALLS</div>
+      </div>
+      <div class="meta">
+        <div class="beat-title">2. SETTING — Winning "Only" Balls</div>
+        <div class="vo">"When Ken hits the jackpot, the machine never pays yen — it dumps steel balls."</div>
+        <div class="kv"><strong>Camera:</strong> Smooth ease-out whip-pan into medium close-up; BokehPass blurs corridor behind.</div>
+        <div class="kv"><strong>Z-Layers:</strong> Z=-10 blurred parlor, Z=-3 hero machine panel, Z=-1.5 character cutout (NOINK).</div>
+        <div class="kv"><strong>Lighting:</strong> Warm amber PointLight from screen tinting character's face (`cardshade.ts`).</div>
+        <div class="prompt-box">
+          <span class="lbl">AI Texture Prompt (Higgsfield/Imagen)</span>
+          Front-facing 2D stylized pachinko machine cabinet panel, glowing gold screen, chrome pins, crisp dark ink outlines, flat orthographic view.
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 3 -->
+    <div class="card">
+      <div class="frame-wrap">
+        <svg viewBox="0 0 180 320">
+          <rect width="180" height="320" fill="#f3e6cf"/>
+          <!-- Prize Counter Header -->
+          <rect x="10" y="15" width="160" height="38" fill="#ffffff" stroke="#090706" stroke-width="2.5"/>
+          <rect x="10" y="45" width="160" height="8" fill="#d62828"/>
+          <text x="90" y="38" text-anchor="middle" font-size="13" font-weight="900" fill="#1d1d1d">PRIZE COUNTER</text>
+          <!-- Shelves -->
+          <rect x="20" y="70" width="140" height="110" fill="#e6d2b5" stroke="#090706" stroke-width="2"/>
+          <line x1="20" y1="106" x2="160" y2="106" stroke="#090706" stroke-width="2"/>
+          <line x1="20" y1="142" x2="160" y2="142" stroke="#090706" stroke-width="2"/>
+          <!-- Snack boxes -->
+          <rect x="30" y="82" width="18" height="22" fill="#e63946" stroke="#090706" stroke-width="1.5"/>
+          <rect x="54" y="82" width="18" height="22" fill="#2a9d8f" stroke="#090706" stroke-width="1.5"/>
+          <rect x="78" y="82" width="18" height="22" fill="#f4a261" stroke="#090706" stroke-width="1.5"/>
+          <!-- Clerk + Hero -->
+          <circle cx="120" cy="145" r="15" fill="#ffffff" stroke="#241726" stroke-width="2.5"/>
+          <rect x="108" y="160" width="24" height="30" rx="6" fill="#222" stroke="#241726" stroke-width="2"/>
+          <rect x="15" y="190" width="150" height="90" fill="#d9c3a3" stroke="#090706" stroke-width="2.5"/>
+          <circle cx="52" cy="170" r="22" fill="#ffffff" stroke="#241726" stroke-width="2.5"/>
+          <rect x="36" y="192" width="32" height="75" rx="12" fill="#ff7b00" stroke="#241726" stroke-width="2.5"/>
+        </svg>
+        <div class="shot-pill">SHOT 3 · 15–24s</div>
+        <div class="caption-preview">OR A</div>
+      </div>
+      <div class="meta">
+        <div class="beat-title">3. ESCALATION — The Prize Counter</div>
+        <div class="vo">"He trades them for snacks, shampoo — or a tiny plastic gold token."</div>
+        <div class="kv"><strong>Camera:</strong> Crossfade (6f) to warm counter; slow push-in 0.25%/f on the plastic token.</div>
+        <div class="kv"><strong>Z-Layers:</strong> Z=-12 snack shelves, Z=-5 clerk, Z=-3 counter desk, Z=-1.5 Ken cutout.</div>
+        <div class="kv"><strong>Lighting:</strong> Bright retail daylight (`day` preset), soft contact shadows under snacks.</div>
+        <div class="prompt-box">
+          <span class="lbl">AI Texture Prompt (Higgsfield/Imagen)</span>
+          2D cartoon convenience store prize shelf backdrop with colorful chip bags, chocolate boxes, shampoo bottles, clean black ink outlines, no text.
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 4 -->
+    <div class="card">
+      <div class="frame-wrap">
+        <svg viewBox="0 0 180 320">
+          <rect width="180" height="320" fill="#182238"/>
+          <!-- Brick alley exterior -->
+          <rect x="0" y="0" width="180" height="250" fill="#2c3a57"/>
+          <!-- Tiny mystery window -->
+          <rect x="50" y="85" width="80" height="95" rx="4" fill="#0d111a" stroke="#090706" stroke-width="3"/>
+          <rect x="58" y="93" width="64" height="79" fill="#262f42"/>
+          <!-- Mystery silhouette inside -->
+          <circle cx="90" cy="135" r="14" fill="#111520"/>
+          <rect x="74" y="149" width="32" height="23" fill="#111520"/>
+          <!-- Warm light shaft from window -->
+          <polygon points="50,180 130,180 165,320 15,320" fill="#ffd27d" opacity="0.16"/>
+          <!-- Hero walking up -->
+          <circle cx="46" cy="215" r="19" fill="#ffffff" stroke="#241726" stroke-width="2.5"/>
+          <rect x="33" y="234" width="26" height="58" rx="10" fill="#ff7b00" stroke="#241726" stroke-width="2.5"/>
+        </svg>
+        <div class="shot-pill">SHOT 4 · 24–31s</div>
+        <div class="caption-preview">BACK ALLEY</div>
+      </div>
+      <div class="meta">
+        <div class="beat-title">4. MYSTERY — Outside the Alley Window</div>
+        <div class="vo">"Wait... why would anyone want a plastic token? Follow Ken into the alley."</div>
+        <div class="kv"><strong>Camera:</strong> Occlusion fly-through out the "AUTO DOOR" into cool night alley; dutch tilt 4.5°.</div>
+        <div class="kv"><strong>Z-Layers:</strong> Z=-14 mystery clerk inside window, Z=-8 brick wall, Z=-2 Ken, Z=+3 blurred trash bin.</div>
+        <div class="kv"><strong>Lighting:</strong> Night-blue ambient shift + single warm light shaft from window.</div>
+        <div class="prompt-box">
+          <span class="lbl">AI Texture Prompt (Higgsfield/Imagen)</span>
+          Seamless tileable Japanese alley brick wall texture, weathered mortar, subtle night-blue ambient grime, 2D stylized ink outlines.
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 5 -->
+    <div class="card">
+      <div class="frame-wrap">
+        <svg viewBox="0 0 180 320">
+          <rect width="180" height="320" fill="#101829"/>
+          <!-- Window frame close-up -->
+          <rect x="14" y="40" width="152" height="200" fill="#1b263b" stroke="#090706" stroke-width="3"/>
+          <!-- Gold token -> Yen bills -->
+          <rect x="35" y="110" width="38" height="38" rx="4" fill="#ffd166" stroke="#090706" stroke-width="2.5"/>
+          <path d="M82,129 L106,129" stroke="#52c48c" stroke-width="4"/>
+          <rect x="112" y="108" width="40" height="44" rx="3" fill="#80ed99" stroke="#090706" stroke-width="2.5"/>
+          <text x="132" y="136" text-anchor="middle" font-size="16" font-weight="900" fill="#090706">¥</text>
+          <!-- Hand pass -->
+          <rect x="20" y="210" width="140" height="20" fill="#415a77" stroke="#090706" stroke-width="2"/>
+        </svg>
+        <div class="shot-pill">SHOT 5 · 31–39s</div>
+        <div class="caption-preview">YOU SEE,</div>
+      </div>
+      <div class="meta">
+        <div class="beat-title">5. PIVOT ("You see,") — The 3-Shop Loophole</div>
+        <div class="vo">"You see, a separate company buys that token for cash — legally."</div>
+        <div class="kv"><strong>Camera:</strong> Fast ease-out push into window tray; BokehPass focuses sharply on token → cash swap.</div>
+        <div class="kv"><strong>Z-Layers:</strong> Z=-6 booth interior, Z=-2 window tray + token/yen props, Z=+2 blurred frame edge.</div>
+        <div class="kv"><strong>Lighting:</strong> Warm desk lamp pool inside booth contrasting cool night exterior.</div>
+        <div class="prompt-box">
+          <span class="lbl">AI Texture Prompt (Higgsfield/Imagen)</span>
+          2D stylized gold token inside clear acrylic case and Japanese yen banknotes, crisp dark ink outlines, transparent PNG background.
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 6 -->
+    <div class="card">
+      <div class="frame-wrap">
+        <svg viewBox="0 0 180 320">
+          <rect width="180" height="320" fill="#1a243b"/>
+          <!-- 3-building diagram / crane shot -->
+          <rect x="14" y="120" width="44" height="100" fill="#e63946" stroke="#090706" stroke-width="2.5"/>
+          <rect x="68" y="120" width="44" height="100" fill="#f4a261" stroke="#090706" stroke-width="2.5"/>
+          <rect x="122" y="120" width="44" height="100" fill="#2a9d8f" stroke="#090706" stroke-width="2.5"/>
+          <!-- Connecting dotted arrows -->
+          <path d="M58,150 L68,150 M112,150 L122,150" stroke="#ffd166" stroke-width="3"/>
+          <!-- Ground -->
+          <rect x="0" y="220" width="180" height="100" fill="#23314d" stroke="#090706" stroke-width="2"/>
+          <!-- Character shrugging -->
+          <circle cx="90" cy="242" r="16" fill="#ffffff" stroke="#241726" stroke-width="2.5"/>
+          <rect x="78" y="258" width="24" height="44" rx="8" fill="#ff7b00" stroke="#241726" stroke-width="2.5"/>
+        </svg>
+        <div class="shot-pill">SHOT 6 · 39–45s</div>
+        <div class="caption-preview">TOTALLY LEGAL.</div>
+      </div>
+      <div class="meta">
+        <div class="beat-title">6. PAYOFF — Crane Pull-Out Twist</div>
+        <div class="vo">"Three separate doors, zero law broken — and Japan's biggest loophole."</div>
+        <div class="kv"><strong>Camera:</strong> Smooth crane pull-up to 45° aerial view showing Parlor → Booth → Wholesaler loop.</div>
+        <div class="kv"><strong>Z-Layers:</strong> Z=-20 city skyline, Z=-8 three stylized shopfronts, Z=-2 Ken shrugging on sidewalk.</div>
+        <div class="kv"><strong>Lighting:</strong> Golden/neon rim light, `-14 LUFS` final sting SFX on last word.</div>
+        <div class="prompt-box">
+          <span class="lbl">AI Texture Prompt (Higgsfield/Imagen)</span>
+          3 stylized Japanese storefront facades (parlor, prize counter, tiny exchange booth) with crisp ink outlines, transparent PNG cutouts.
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,2079 @@
+{
+  "total_frames_analyzed": 204,
+  "global_stats": {
+    "micro_texture_var": {
+      "min": 49.87,
+      "p25": 323.42,
+      "median": 480.035,
+      "p75": 802.105,
+      "max": 2613.79
+    },
+    "specular_glint_pct": {
+      "min": 0.083,
+      "p25": 0.4583,
+      "median": 0.971,
+      "p75": 4.1418,
+      "max": 43.325
+    },
+    "edge_density": {
+      "min": 0.0069,
+      "p25": 0.0341,
+      "median": 0.0484,
+      "p75": 0.0677,
+      "max": 0.1899
+    }
+  },
+  "per_mood_stats": {
+    "golden_or_warm_pool": {
+      "micro_texture_var": {
+        "min": 170.79,
+        "p25": 390.73,
+        "median": 576.98,
+        "p75": 739.17,
+        "max": 1047.66
+      },
+      "specular_glint_pct": {
+        "min": 0.138,
+        "p25": 0.372,
+        "median": 0.743,
+        "p75": 2.426,
+        "max": 15.664
+      },
+      "edge_density": {
+        "min": 0.0213,
+        "p25": 0.0365,
+        "median": 0.0476,
+        "p75": 0.0563,
+        "max": 0.1063
+      }
+    },
+    "daylight_or_bright": {
+      "micro_texture_var": {
+        "min": 49.87,
+        "p25": 342.3925,
+        "median": 579.51,
+        "p75": 898.3775,
+        "max": 2613.79
+      },
+      "specular_glint_pct": {
+        "min": 0.083,
+        "p25": 0.4555,
+        "median": 1.575,
+        "p75": 5.1978,
+        "max": 43.325
+      },
+      "edge_density": {
+        "min": 0.0069,
+        "p25": 0.0367,
+        "median": 0.0532,
+        "p75": 0.0817,
+        "max": 0.1899
+      }
+    },
+    "night_or_dark_interior": {
+      "micro_texture_var": {
+        "min": 83.13,
+        "p25": 274.2,
+        "median": 366.4,
+        "p75": 469.71,
+        "max": 940.22
+      },
+      "specular_glint_pct": {
+        "min": 0.207,
+        "p25": 0.523,
+        "median": 0.661,
+        "p75": 1.771,
+        "max": 8.838
+      },
+      "edge_density": {
+        "min": 0.0182,
+        "p25": 0.0271,
+        "median": 0.0359,
+        "p75": 0.0491,
+        "max": 0.0845
+      }
+    }
+  },
+  "per_video_stats": {
+    "ancient_jar": {
+      "micro_texture_var": {
+        "min": 49.94,
+        "p25": 376.0075,
+        "median": 566.35,
+        "p75": 780.57,
+        "max": 2613.79
+      },
+      "specular_glint_pct": {
+        "min": 0.19,
+        "p25": 0.7288,
+        "median": 2.067,
+        "p75": 4.1555,
+        "max": 12.688
+      },
+      "edge_density": {
+        "min": 0.0165,
+        "p25": 0.0622,
+        "median": 0.0843,
+        "p75": 0.102,
+        "max": 0.1899
+      }
+    },
+    "gambling_law": {
+      "micro_texture_var": {
+        "min": 181.4,
+        "p25": 359.61,
+        "median": 461.27,
+        "p75": 962.695,
+        "max": 1640.12
+      },
+      "specular_glint_pct": {
+        "min": 0.359,
+        "p25": 0.7575,
+        "median": 2.222,
+        "p75": 4.0448,
+        "max": 9.235
+      },
+      "edge_density": {
+        "min": 0.0226,
+        "p25": 0.0383,
+        "median": 0.0557,
+        "p75": 0.083,
+        "max": 0.1067
+      }
+    },
+    "grave_bell": {
+      "micro_texture_var": {
+        "min": 83.13,
+        "p25": 185.9175,
+        "median": 406.31,
+        "p75": 737.5825,
+        "max": 1758.74
+      },
+      "specular_glint_pct": {
+        "min": 0.207,
+        "p25": 0.434,
+        "median": 0.7995,
+        "p75": 2.553,
+        "max": 12.468
+      },
+      "edge_density": {
+        "min": 0.0182,
+        "p25": 0.0291,
+        "median": 0.0529,
+        "p75": 0.0608,
+        "max": 0.1351
+      }
+    },
+    "idea_zone": {
+      "micro_texture_var": {
+        "min": 49.87,
+        "p25": 241.1075,
+        "median": 362.745,
+        "p75": 426.7975,
+        "max": 1021.72
+      },
+      "specular_glint_pct": {
+        "min": 0.167,
+        "p25": 0.3645,
+        "median": 0.532,
+        "p75": 0.7375,
+        "max": 2.579
+      },
+      "edge_density": {
+        "min": 0.0069,
+        "p25": 0.0308,
+        "median": 0.0341,
+        "p75": 0.0386,
+        "max": 0.0582
+      }
+    },
+    "japan_job": {
+      "micro_texture_var": {
+        "min": 170.79,
+        "p25": 373.9575,
+        "median": 507.19,
+        "p75": 745.0225,
+        "max": 1274.81
+      },
+      "specular_glint_pct": {
+        "min": 0.083,
+        "p25": 0.3193,
+        "median": 0.586,
+        "p75": 3.9033,
+        "max": 43.325
+      },
+      "edge_density": {
+        "min": 0.0101,
+        "p25": 0.0315,
+        "median": 0.0396,
+        "p75": 0.0473,
+        "max": 0.0845
+      }
+    },
+    "storm_oil": {
+      "micro_texture_var": {
+        "min": 69.53,
+        "p25": 430.62,
+        "median": 769.41,
+        "p75": 968.3375,
+        "max": 1400.82
+      },
+      "specular_glint_pct": {
+        "min": 0.162,
+        "p25": 0.5197,
+        "median": 5.8465,
+        "p75": 11.6552,
+        "max": 19.082
+      },
+      "edge_density": {
+        "min": 0.012,
+        "p25": 0.0357,
+        "median": 0.0546,
+        "p75": 0.0659,
+        "max": 0.1057
+      }
+    }
+  },
+  "measured_reference_specs": {
+    "texture_res": "1024-2048 px Canvas2D or AI PNG",
+    "seams": "Dark-tint seams painted into planks/bricks/plates"
+  },
+  "all_frames": [
+    {
+      "file": "ancient_jar_f0015.png",
+      "video": "ancient_jar",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 309.29,
+      "specular_glint_pct": 5.149,
+      "edge_density": 0.0489
+    },
+    {
+      "file": "ancient_jar_f0073.png",
+      "video": "ancient_jar",
+      "frame": 73,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 87.05,
+      "specular_glint_pct": 1.525,
+      "edge_density": 0.0575
+    },
+    {
+      "file": "ancient_jar_f0131.png",
+      "video": "ancient_jar",
+      "frame": 131,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 277.64,
+      "specular_glint_pct": 5.336,
+      "edge_density": 0.0322
+    },
+    {
+      "file": "ancient_jar_f0189.png",
+      "video": "ancient_jar",
+      "frame": 189,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 747.03,
+      "specular_glint_pct": 5.26,
+      "edge_density": 0.0971
+    },
+    {
+      "file": "ancient_jar_f0247.png",
+      "video": "ancient_jar",
+      "frame": 247,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 825.97,
+      "specular_glint_pct": 0.497,
+      "edge_density": 0.0979
+    },
+    {
+      "file": "ancient_jar_f0305.png",
+      "video": "ancient_jar",
+      "frame": 305,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 813.43,
+      "specular_glint_pct": 0.681,
+      "edge_density": 0.1018
+    },
+    {
+      "file": "ancient_jar_f0363.png",
+      "video": "ancient_jar",
+      "frame": 363,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 572.56,
+      "specular_glint_pct": 1.161,
+      "edge_density": 0.062
+    },
+    {
+      "file": "ancient_jar_f0421.png",
+      "video": "ancient_jar",
+      "frame": 421,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 647.75,
+      "specular_glint_pct": 12.688,
+      "edge_density": 0.0694
+    },
+    {
+      "file": "ancient_jar_f0479.png",
+      "video": "ancient_jar",
+      "frame": 479,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 2613.79,
+      "specular_glint_pct": 6.316,
+      "edge_density": 0.1899
+    },
+    {
+      "file": "ancient_jar_f0537.png",
+      "video": "ancient_jar",
+      "frame": 537,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 405.85,
+      "specular_glint_pct": 1.833,
+      "edge_density": 0.1025
+    },
+    {
+      "file": "ancient_jar_f0595.png",
+      "video": "ancient_jar",
+      "frame": 595,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 980.87,
+      "specular_glint_pct": 4.297,
+      "edge_density": 0.1063
+    },
+    {
+      "file": "ancient_jar_f0653.png",
+      "video": "ancient_jar",
+      "frame": 653,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 439.45,
+      "specular_glint_pct": 1.767,
+      "edge_density": 0.0757
+    },
+    {
+      "file": "ancient_jar_f0711.png",
+      "video": "ancient_jar",
+      "frame": 711,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 791.75,
+      "specular_glint_pct": 2.858,
+      "edge_density": 0.1021
+    },
+    {
+      "file": "ancient_jar_f0769.png",
+      "video": "ancient_jar",
+      "frame": 769,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 708.06,
+      "specular_glint_pct": 3.246,
+      "edge_density": 0.0892
+    },
+    {
+      "file": "ancient_jar_f0827.png",
+      "video": "ancient_jar",
+      "frame": 827,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1235.41,
+      "specular_glint_pct": 3.281,
+      "edge_density": 0.1303
+    },
+    {
+      "file": "ancient_jar_f0885.png",
+      "video": "ancient_jar",
+      "frame": 885,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1140.17,
+      "specular_glint_pct": 2.577,
+      "edge_density": 0.1246
+    },
+    {
+      "file": "ancient_jar_f0943.png",
+      "video": "ancient_jar",
+      "frame": 943,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 182.28,
+      "specular_glint_pct": 10.49,
+      "edge_density": 0.0221
+    },
+    {
+      "file": "ancient_jar_f1001.png",
+      "video": "ancient_jar",
+      "frame": 1001,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 372.77,
+      "specular_glint_pct": 0.584,
+      "edge_density": 0.0597
+    },
+    {
+      "file": "ancient_jar_f1059.png",
+      "video": "ancient_jar",
+      "frame": 1059,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 526.29,
+      "specular_glint_pct": 0.872,
+      "edge_density": 0.0691
+    },
+    {
+      "file": "ancient_jar_f1117.png",
+      "video": "ancient_jar",
+      "frame": 1117,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 243.81,
+      "specular_glint_pct": 0.278,
+      "edge_density": 0.0879
+    },
+    {
+      "file": "ancient_jar_f1175.png",
+      "video": "ancient_jar",
+      "frame": 1175,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 559.21,
+      "specular_glint_pct": 0.524,
+      "edge_density": 0.0955
+    },
+    {
+      "file": "ancient_jar_f1233.png",
+      "video": "ancient_jar",
+      "frame": 1233,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 495.36,
+      "specular_glint_pct": 0.463,
+      "edge_density": 0.0807
+    },
+    {
+      "file": "ancient_jar_f1291.png",
+      "video": "ancient_jar",
+      "frame": 1291,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 560.14,
+      "specular_glint_pct": 0.391,
+      "edge_density": 0.0855
+    },
+    {
+      "file": "ancient_jar_f1349.png",
+      "video": "ancient_jar",
+      "frame": 1349,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 631.56,
+      "specular_glint_pct": 0.518,
+      "edge_density": 0.1026
+    },
+    {
+      "file": "ancient_jar_f1407.png",
+      "video": "ancient_jar",
+      "frame": 1407,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 714.72,
+      "specular_glint_pct": 5.321,
+      "edge_density": 0.112
+    },
+    {
+      "file": "ancient_jar_f1465.png",
+      "video": "ancient_jar",
+      "frame": 1465,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 209.28,
+      "specular_glint_pct": 1.221,
+      "edge_density": 0.049
+    },
+    {
+      "file": "ancient_jar_f1523.png",
+      "video": "ancient_jar",
+      "frame": 1523,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 476.34,
+      "specular_glint_pct": 1.151,
+      "edge_density": 0.0627
+    },
+    {
+      "file": "ancient_jar_f1581.png",
+      "video": "ancient_jar",
+      "frame": 1581,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 602.12,
+      "specular_glint_pct": 1.242,
+      "edge_density": 0.0644
+    },
+    {
+      "file": "ancient_jar_f1639.png",
+      "video": "ancient_jar",
+      "frame": 1639,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 269.79,
+      "specular_glint_pct": 2.814,
+      "edge_density": 0.0423
+    },
+    {
+      "file": "ancient_jar_f1697.png",
+      "video": "ancient_jar",
+      "frame": 1697,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 385.72,
+      "specular_glint_pct": 2.301,
+      "edge_density": 0.0652
+    },
+    {
+      "file": "ancient_jar_f1755.png",
+      "video": "ancient_jar",
+      "frame": 1755,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 49.94,
+      "specular_glint_pct": 0.19,
+      "edge_density": 0.0165
+    },
+    {
+      "file": "ancient_jar_f1813.png",
+      "video": "ancient_jar",
+      "frame": 1813,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 641.19,
+      "specular_glint_pct": 3.004,
+      "edge_density": 0.1238
+    },
+    {
+      "file": "ancient_jar_f1871.png",
+      "video": "ancient_jar",
+      "frame": 1871,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1229.78,
+      "specular_glint_pct": 4.449,
+      "edge_density": 0.0859
+    },
+    {
+      "file": "ancient_jar_f1930.png",
+      "video": "ancient_jar",
+      "frame": 1930,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1280.48,
+      "specular_glint_pct": 3.731,
+      "edge_density": 0.0831
+    },
+    {
+      "file": "gambling_law_f0015.png",
+      "video": "gambling_law",
+      "frame": 15,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 354.56,
+      "specular_glint_pct": 2.025,
+      "edge_density": 0.0464
+    },
+    {
+      "file": "gambling_law_f0055.png",
+      "video": "gambling_law",
+      "frame": 55,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 449.59,
+      "specular_glint_pct": 3.411,
+      "edge_density": 0.0509
+    },
+    {
+      "file": "gambling_law_f0095.png",
+      "video": "gambling_law",
+      "frame": 95,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 483.73,
+      "specular_glint_pct": 0.918,
+      "edge_density": 0.0446
+    },
+    {
+      "file": "gambling_law_f0135.png",
+      "video": "gambling_law",
+      "frame": 135,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 906.88,
+      "specular_glint_pct": 0.65,
+      "edge_density": 0.0638
+    },
+    {
+      "file": "gambling_law_f0175.png",
+      "video": "gambling_law",
+      "frame": 175,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 981.3,
+      "specular_glint_pct": 5.975,
+      "edge_density": 0.084
+    },
+    {
+      "file": "gambling_law_f0215.png",
+      "video": "gambling_law",
+      "frame": 215,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1371.63,
+      "specular_glint_pct": 3.132,
+      "edge_density": 0.1067
+    },
+    {
+      "file": "gambling_law_f0255.png",
+      "video": "gambling_law",
+      "frame": 255,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 847.23,
+      "specular_glint_pct": 3.701,
+      "edge_density": 0.0818
+    },
+    {
+      "file": "gambling_law_f0295.png",
+      "video": "gambling_law",
+      "frame": 295,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 745.18,
+      "specular_glint_pct": 5.214,
+      "edge_density": 0.0686
+    },
+    {
+      "file": "gambling_law_f0335.png",
+      "video": "gambling_law",
+      "frame": 335,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 297.96,
+      "specular_glint_pct": 0.596,
+      "edge_density": 0.0402
+    },
+    {
+      "file": "gambling_law_f0375.png",
+      "video": "gambling_law",
+      "frame": 375,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 507.75,
+      "specular_glint_pct": 2.112,
+      "edge_density": 0.0491
+    },
+    {
+      "file": "gambling_law_f0415.png",
+      "video": "gambling_law",
+      "frame": 415,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 181.4,
+      "specular_glint_pct": 1.113,
+      "edge_density": 0.0704
+    },
+    {
+      "file": "gambling_law_f0455.png",
+      "video": "gambling_law",
+      "frame": 455,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 752.89,
+      "specular_glint_pct": 4.131,
+      "edge_density": 0.0815
+    },
+    {
+      "file": "gambling_law_f0495.png",
+      "video": "gambling_law",
+      "frame": 495,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 533.83,
+      "specular_glint_pct": 2.182,
+      "edge_density": 0.0719
+    },
+    {
+      "file": "gambling_law_f0535.png",
+      "video": "gambling_law",
+      "frame": 535,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1640.12,
+      "specular_glint_pct": 9.235,
+      "edge_density": 0.1036
+    },
+    {
+      "file": "gambling_law_f0575.png",
+      "video": "gambling_law",
+      "frame": 575,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1284.46,
+      "specular_glint_pct": 4.704,
+      "edge_density": 0.0878
+    },
+    {
+      "file": "gambling_law_f0615.png",
+      "video": "gambling_law",
+      "frame": 615,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1301.29,
+      "specular_glint_pct": 4.261,
+      "edge_density": 0.0884
+    },
+    {
+      "file": "gambling_law_f0655.png",
+      "video": "gambling_law",
+      "frame": 655,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1220.69,
+      "specular_glint_pct": 4.795,
+      "edge_density": 0.0846
+    },
+    {
+      "file": "gambling_law_f0695.png",
+      "video": "gambling_law",
+      "frame": 695,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1113.85,
+      "specular_glint_pct": 3.786,
+      "edge_density": 0.0834
+    },
+    {
+      "file": "gambling_law_f0735.png",
+      "video": "gambling_law",
+      "frame": 735,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1203.01,
+      "specular_glint_pct": 3.54,
+      "edge_density": 0.0944
+    },
+    {
+      "file": "gambling_law_f0775.png",
+      "video": "gambling_law",
+      "frame": 775,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1165.0,
+      "specular_glint_pct": 2.262,
+      "edge_density": 0.0931
+    },
+    {
+      "file": "gambling_law_f0815.png",
+      "video": "gambling_law",
+      "frame": 815,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 463.7,
+      "specular_glint_pct": 0.566,
+      "edge_density": 0.0568
+    },
+    {
+      "file": "gambling_law_f0855.png",
+      "video": "gambling_law",
+      "frame": 855,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 366.4,
+      "specular_glint_pct": 0.523,
+      "edge_density": 0.0547
+    },
+    {
+      "file": "gambling_law_f0895.png",
+      "video": "gambling_law",
+      "frame": 895,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 326.38,
+      "specular_glint_pct": 0.704,
+      "edge_density": 0.0562
+    },
+    {
+      "file": "gambling_law_f0935.png",
+      "video": "gambling_law",
+      "frame": 935,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 274.63,
+      "specular_glint_pct": 0.966,
+      "edge_density": 0.0359
+    },
+    {
+      "file": "gambling_law_f0975.png",
+      "video": "gambling_law",
+      "frame": 975,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 274.2,
+      "specular_glint_pct": 1.771,
+      "edge_density": 0.0226
+    },
+    {
+      "file": "gambling_law_f1015.png",
+      "video": "gambling_law",
+      "frame": 1015,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 364.17,
+      "specular_glint_pct": 1.791,
+      "edge_density": 0.0256
+    },
+    {
+      "file": "gambling_law_f1055.png",
+      "video": "gambling_law",
+      "frame": 1055,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 375.31,
+      "specular_glint_pct": 2.94,
+      "edge_density": 0.0271
+    },
+    {
+      "file": "gambling_law_f1095.png",
+      "video": "gambling_law",
+      "frame": 1095,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 358.09,
+      "specular_glint_pct": 2.465,
+      "edge_density": 0.0295
+    },
+    {
+      "file": "gambling_law_f1135.png",
+      "video": "gambling_law",
+      "frame": 1135,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 369.92,
+      "specular_glint_pct": 0.512,
+      "edge_density": 0.0393
+    },
+    {
+      "file": "gambling_law_f1175.png",
+      "video": "gambling_law",
+      "frame": 1175,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 291.42,
+      "specular_glint_pct": 0.534,
+      "edge_density": 0.0379
+    },
+    {
+      "file": "gambling_law_f1215.png",
+      "video": "gambling_law",
+      "frame": 1215,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 247.1,
+      "specular_glint_pct": 0.359,
+      "edge_density": 0.0339
+    },
+    {
+      "file": "gambling_law_f1255.png",
+      "video": "gambling_law",
+      "frame": 1255,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 458.84,
+      "specular_glint_pct": 4.704,
+      "edge_density": 0.0362
+    },
+    {
+      "file": "gambling_law_f1295.png",
+      "video": "gambling_law",
+      "frame": 1295,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 387.02,
+      "specular_glint_pct": 6.581,
+      "edge_density": 0.0365
+    },
+    {
+      "file": "gambling_law_f1336.png",
+      "video": "gambling_law",
+      "frame": 1336,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 420.84,
+      "specular_glint_pct": 0.547,
+      "edge_density": 0.0551
+    },
+    {
+      "file": "grave_bell_f0015.png",
+      "video": "grave_bell",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 338.31,
+      "specular_glint_pct": 0.319,
+      "edge_density": 0.0712
+    },
+    {
+      "file": "grave_bell_f0068.png",
+      "video": "grave_bell",
+      "frame": 68,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 395.68,
+      "specular_glint_pct": 0.307,
+      "edge_density": 0.0555
+    },
+    {
+      "file": "grave_bell_f0121.png",
+      "video": "grave_bell",
+      "frame": 121,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 352.71,
+      "specular_glint_pct": 0.307,
+      "edge_density": 0.0548
+    },
+    {
+      "file": "grave_bell_f0174.png",
+      "video": "grave_bell",
+      "frame": 174,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 739.17,
+      "specular_glint_pct": 1.28,
+      "edge_density": 0.0643
+    },
+    {
+      "file": "grave_bell_f0227.png",
+      "video": "grave_bell",
+      "frame": 227,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 764.11,
+      "specular_glint_pct": 0.869,
+      "edge_density": 0.0662
+    },
+    {
+      "file": "grave_bell_f0280.png",
+      "video": "grave_bell",
+      "frame": 280,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 576.98,
+      "specular_glint_pct": 2.765,
+      "edge_density": 0.055
+    },
+    {
+      "file": "grave_bell_f0334.png",
+      "video": "grave_bell",
+      "frame": 334,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 649.68,
+      "specular_glint_pct": 0.465,
+      "edge_density": 0.0586
+    },
+    {
+      "file": "grave_bell_f0387.png",
+      "video": "grave_bell",
+      "frame": 387,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 536.59,
+      "specular_glint_pct": 0.446,
+      "edge_density": 0.0518
+    },
+    {
+      "file": "grave_bell_f0440.png",
+      "video": "grave_bell",
+      "frame": 440,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 314.54,
+      "specular_glint_pct": 0.481,
+      "edge_density": 0.0492
+    },
+    {
+      "file": "grave_bell_f0493.png",
+      "video": "grave_bell",
+      "frame": 493,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 395.94,
+      "specular_glint_pct": 0.443,
+      "edge_density": 0.0539
+    },
+    {
+      "file": "grave_bell_f0546.png",
+      "video": "grave_bell",
+      "frame": 546,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 732.82,
+      "specular_glint_pct": 0.405,
+      "edge_density": 0.0484
+    },
+    {
+      "file": "grave_bell_f0600.png",
+      "video": "grave_bell",
+      "frame": 600,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 586.46,
+      "specular_glint_pct": 0.29,
+      "edge_density": 0.0922
+    },
+    {
+      "file": "grave_bell_f0653.png",
+      "video": "grave_bell",
+      "frame": 653,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 704.41,
+      "specular_glint_pct": 0.509,
+      "edge_density": 0.0984
+    },
+    {
+      "file": "grave_bell_f0706.png",
+      "video": "grave_bell",
+      "frame": 706,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 594.65,
+      "specular_glint_pct": 0.431,
+      "edge_density": 0.0489
+    },
+    {
+      "file": "grave_bell_f0759.png",
+      "video": "grave_bell",
+      "frame": 759,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 279.57,
+      "specular_glint_pct": 1.08,
+      "edge_density": 0.0563
+    },
+    {
+      "file": "grave_bell_f0812.png",
+      "video": "grave_bell",
+      "frame": 812,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 390.73,
+      "specular_glint_pct": 0.598,
+      "edge_density": 0.0605
+    },
+    {
+      "file": "grave_bell_f0865.png",
+      "video": "grave_bell",
+      "frame": 865,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 183.11,
+      "specular_glint_pct": 0.248,
+      "edge_density": 0.0284
+    },
+    {
+      "file": "grave_bell_f0919.png",
+      "video": "grave_bell",
+      "frame": 919,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 141.55,
+      "specular_glint_pct": 0.73,
+      "edge_density": 0.0258
+    },
+    {
+      "file": "grave_bell_f0972.png",
+      "video": "grave_bell",
+      "frame": 972,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 103.54,
+      "specular_glint_pct": 1.269,
+      "edge_density": 0.022
+    },
+    {
+      "file": "grave_bell_f1025.png",
+      "video": "grave_bell",
+      "frame": 1025,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 111.41,
+      "specular_glint_pct": 2.265,
+      "edge_density": 0.0243
+    },
+    {
+      "file": "grave_bell_f1078.png",
+      "video": "grave_bell",
+      "frame": 1078,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 138.44,
+      "specular_glint_pct": 3.21,
+      "edge_density": 0.0264
+    },
+    {
+      "file": "grave_bell_f1131.png",
+      "video": "grave_bell",
+      "frame": 1131,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 194.34,
+      "specular_glint_pct": 3.469,
+      "edge_density": 0.0311
+    },
+    {
+      "file": "grave_bell_f1185.png",
+      "video": "grave_bell",
+      "frame": 1185,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1758.74,
+      "specular_glint_pct": 12.468,
+      "edge_density": 0.1351
+    },
+    {
+      "file": "grave_bell_f1238.png",
+      "video": "grave_bell",
+      "frame": 1238,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 416.68,
+      "specular_glint_pct": 5.833,
+      "edge_density": 0.0589
+    },
+    {
+      "file": "grave_bell_f1291.png",
+      "video": "grave_bell",
+      "frame": 1291,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1169.88,
+      "specular_glint_pct": 4.438,
+      "edge_density": 0.1104
+    },
+    {
+      "file": "grave_bell_f1344.png",
+      "video": "grave_bell",
+      "frame": 1344,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1107.54,
+      "specular_glint_pct": 4.177,
+      "edge_density": 0.0905
+    },
+    {
+      "file": "grave_bell_f1397.png",
+      "video": "grave_bell",
+      "frame": 1397,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 88.9,
+      "specular_glint_pct": 0.627,
+      "edge_density": 0.0206
+    },
+    {
+      "file": "grave_bell_f1450.png",
+      "video": "grave_bell",
+      "frame": 1450,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 126.67,
+      "specular_glint_pct": 1.293,
+      "edge_density": 0.0229
+    },
+    {
+      "file": "grave_bell_f1504.png",
+      "video": "grave_bell",
+      "frame": 1504,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 83.13,
+      "specular_glint_pct": 0.207,
+      "edge_density": 0.0182
+    },
+    {
+      "file": "grave_bell_f1557.png",
+      "video": "grave_bell",
+      "frame": 1557,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 91.49,
+      "specular_glint_pct": 0.416,
+      "edge_density": 0.0185
+    },
+    {
+      "file": "grave_bell_f1610.png",
+      "video": "grave_bell",
+      "frame": 1610,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 861.3,
+      "specular_glint_pct": 1.529,
+      "edge_density": 0.0515
+    },
+    {
+      "file": "grave_bell_f1663.png",
+      "video": "grave_bell",
+      "frame": 1663,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 931.99,
+      "specular_glint_pct": 2.16,
+      "edge_density": 0.0466
+    },
+    {
+      "file": "grave_bell_f1716.png",
+      "video": "grave_bell",
+      "frame": 1716,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 903.0,
+      "specular_glint_pct": 2.649,
+      "edge_density": 0.0472
+    },
+    {
+      "file": "grave_bell_f1770.png",
+      "video": "grave_bell",
+      "frame": 1770,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 1047.66,
+      "specular_glint_pct": 3.442,
+      "edge_density": 0.0609
+    },
+    {
+      "file": "idea_zone_f0015.png",
+      "video": "idea_zone",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 304.07,
+      "specular_glint_pct": 0.885,
+      "edge_density": 0.0317
+    },
+    {
+      "file": "idea_zone_f0049.png",
+      "video": "idea_zone",
+      "frame": 49,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 401.52,
+      "specular_glint_pct": 0.837,
+      "edge_density": 0.0354
+    },
+    {
+      "file": "idea_zone_f0084.png",
+      "video": "idea_zone",
+      "frame": 84,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 431.07,
+      "specular_glint_pct": 0.587,
+      "edge_density": 0.0344
+    },
+    {
+      "file": "idea_zone_f0118.png",
+      "video": "idea_zone",
+      "frame": 118,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 79.12,
+      "specular_glint_pct": 0.167,
+      "edge_density": 0.0281
+    },
+    {
+      "file": "idea_zone_f0153.png",
+      "video": "idea_zone",
+      "frame": 153,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 364.26,
+      "specular_glint_pct": 0.322,
+      "edge_density": 0.0365
+    },
+    {
+      "file": "idea_zone_f0188.png",
+      "video": "idea_zone",
+      "frame": 188,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 365.14,
+      "specular_glint_pct": 0.526,
+      "edge_density": 0.0354
+    },
+    {
+      "file": "idea_zone_f0222.png",
+      "video": "idea_zone",
+      "frame": 222,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 396.45,
+      "specular_glint_pct": 0.639,
+      "edge_density": 0.0356
+    },
+    {
+      "file": "idea_zone_f0257.png",
+      "video": "idea_zone",
+      "frame": 257,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 361.23,
+      "specular_glint_pct": 0.381,
+      "edge_density": 0.0339
+    },
+    {
+      "file": "idea_zone_f0291.png",
+      "video": "idea_zone",
+      "frame": 291,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 406.46,
+      "specular_glint_pct": 0.434,
+      "edge_density": 0.0342
+    },
+    {
+      "file": "idea_zone_f0326.png",
+      "video": "idea_zone",
+      "frame": 326,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 93.5,
+      "specular_glint_pct": 0.546,
+      "edge_density": 0.0259
+    },
+    {
+      "file": "idea_zone_f0361.png",
+      "video": "idea_zone",
+      "frame": 361,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 49.87,
+      "specular_glint_pct": 0.413,
+      "edge_density": 0.0069
+    },
+    {
+      "file": "idea_zone_f0395.png",
+      "video": "idea_zone",
+      "frame": 395,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 358.58,
+      "specular_glint_pct": 0.763,
+      "edge_density": 0.0344
+    },
+    {
+      "file": "idea_zone_f0430.png",
+      "video": "idea_zone",
+      "frame": 430,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 381.4,
+      "specular_glint_pct": 0.583,
+      "edge_density": 0.0341
+    },
+    {
+      "file": "idea_zone_f0464.png",
+      "video": "idea_zone",
+      "frame": 464,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 350.29,
+      "specular_glint_pct": 0.362,
+      "edge_density": 0.0341
+    },
+    {
+      "file": "idea_zone_f0499.png",
+      "video": "idea_zone",
+      "frame": 499,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 495.84,
+      "specular_glint_pct": 0.928,
+      "edge_density": 0.0398
+    },
+    {
+      "file": "idea_zone_f0534.png",
+      "video": "idea_zone",
+      "frame": 534,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 370.8,
+      "specular_glint_pct": 0.538,
+      "edge_density": 0.0425
+    },
+    {
+      "file": "idea_zone_f0568.png",
+      "video": "idea_zone",
+      "frame": 568,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 225.52,
+      "specular_glint_pct": 0.764,
+      "edge_density": 0.0247
+    },
+    {
+      "file": "idea_zone_f0603.png",
+      "video": "idea_zone",
+      "frame": 603,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 131.27,
+      "specular_glint_pct": 0.235,
+      "edge_density": 0.0116
+    },
+    {
+      "file": "idea_zone_f0637.png",
+      "video": "idea_zone",
+      "frame": 637,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 191.98,
+      "specular_glint_pct": 0.624,
+      "edge_density": 0.0281
+    },
+    {
+      "file": "idea_zone_f0672.png",
+      "video": "idea_zone",
+      "frame": 672,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 203.81,
+      "specular_glint_pct": 0.241,
+      "edge_density": 0.0311
+    },
+    {
+      "file": "idea_zone_f0707.png",
+      "video": "idea_zone",
+      "frame": 707,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 236.57,
+      "specular_glint_pct": 0.453,
+      "edge_density": 0.0338
+    },
+    {
+      "file": "idea_zone_f0741.png",
+      "video": "idea_zone",
+      "frame": 741,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 565.93,
+      "specular_glint_pct": 0.526,
+      "edge_density": 0.0208
+    },
+    {
+      "file": "idea_zone_f0776.png",
+      "video": "idea_zone",
+      "frame": 776,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 782.92,
+      "specular_glint_pct": 0.661,
+      "edge_density": 0.0307
+    },
+    {
+      "file": "idea_zone_f0810.png",
+      "video": "idea_zone",
+      "frame": 810,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 129.53,
+      "specular_glint_pct": 0.295,
+      "edge_density": 0.0396
+    },
+    {
+      "file": "idea_zone_f0845.png",
+      "video": "idea_zone",
+      "frame": 845,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 338.15,
+      "specular_glint_pct": 1.192,
+      "edge_density": 0.0406
+    },
+    {
+      "file": "idea_zone_f0880.png",
+      "video": "idea_zone",
+      "frame": 880,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 428.27,
+      "specular_glint_pct": 0.286,
+      "edge_density": 0.031
+    },
+    {
+      "file": "idea_zone_f0914.png",
+      "video": "idea_zone",
+      "frame": 914,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 721.8,
+      "specular_glint_pct": 0.372,
+      "edge_density": 0.0484
+    },
+    {
+      "file": "idea_zone_f0949.png",
+      "video": "idea_zone",
+      "frame": 949,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 629.52,
+      "specular_glint_pct": 1.374,
+      "edge_density": 0.0419
+    },
+    {
+      "file": "idea_zone_f0983.png",
+      "video": "idea_zone",
+      "frame": 983,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 422.38,
+      "specular_glint_pct": 0.325,
+      "edge_density": 0.0384
+    },
+    {
+      "file": "idea_zone_f1018.png",
+      "video": "idea_zone",
+      "frame": 1018,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 254.72,
+      "specular_glint_pct": 0.257,
+      "edge_density": 0.0386
+    },
+    {
+      "file": "idea_zone_f1053.png",
+      "video": "idea_zone",
+      "frame": 1053,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 760.66,
+      "specular_glint_pct": 1.628,
+      "edge_density": 0.0489
+    },
+    {
+      "file": "idea_zone_f1087.png",
+      "video": "idea_zone",
+      "frame": 1087,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1021.72,
+      "specular_glint_pct": 2.579,
+      "edge_density": 0.0582
+    },
+    {
+      "file": "idea_zone_f1122.png",
+      "video": "idea_zone",
+      "frame": 1122,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 255.67,
+      "specular_glint_pct": 0.641,
+      "edge_density": 0.0282
+    },
+    {
+      "file": "idea_zone_f1157.png",
+      "video": "idea_zone",
+      "frame": 1157,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 342.64,
+      "specular_glint_pct": 0.49,
+      "edge_density": 0.0336
+    },
+    {
+      "file": "japan_job_f0015.png",
+      "video": "japan_job",
+      "frame": 15,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 246.72,
+      "specular_glint_pct": 0.743,
+      "edge_density": 0.0256
+    },
+    {
+      "file": "japan_job_f0069.png",
+      "video": "japan_job",
+      "frame": 69,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 236.46,
+      "specular_glint_pct": 0.715,
+      "edge_density": 0.0231
+    },
+    {
+      "file": "japan_job_f0123.png",
+      "video": "japan_job",
+      "frame": 123,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 488.01,
+      "specular_glint_pct": 5.849,
+      "edge_density": 0.0378
+    },
+    {
+      "file": "japan_job_f0177.png",
+      "video": "japan_job",
+      "frame": 177,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 844.03,
+      "specular_glint_pct": 43.325,
+      "edge_density": 0.0413
+    },
+    {
+      "file": "japan_job_f0231.png",
+      "video": "japan_job",
+      "frame": 231,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1274.81,
+      "specular_glint_pct": 6.827,
+      "edge_density": 0.0532
+    },
+    {
+      "file": "japan_job_f0285.png",
+      "video": "japan_job",
+      "frame": 285,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 310.33,
+      "specular_glint_pct": 0.533,
+      "edge_density": 0.0316
+    },
+    {
+      "file": "japan_job_f0339.png",
+      "video": "japan_job",
+      "frame": 339,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 568.41,
+      "specular_glint_pct": 0.372,
+      "edge_density": 0.0448
+    },
+    {
+      "file": "japan_job_f0393.png",
+      "video": "japan_job",
+      "frame": 393,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 612.05,
+      "specular_glint_pct": 0.46,
+      "edge_density": 0.0511
+    },
+    {
+      "file": "japan_job_f0447.png",
+      "video": "japan_job",
+      "frame": 447,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 845.0,
+      "specular_glint_pct": 4.174,
+      "edge_density": 0.0436
+    },
+    {
+      "file": "japan_job_f0501.png",
+      "video": "japan_job",
+      "frame": 501,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 805.69,
+      "specular_glint_pct": 0.41,
+      "edge_density": 0.0566
+    },
+    {
+      "file": "japan_job_f0555.png",
+      "video": "japan_job",
+      "frame": 555,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 437.77,
+      "specular_glint_pct": 0.138,
+      "edge_density": 0.0367
+    },
+    {
+      "file": "japan_job_f0610.png",
+      "video": "japan_job",
+      "frame": 610,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 709.84,
+      "specular_glint_pct": 0.306,
+      "edge_density": 0.0462
+    },
+    {
+      "file": "japan_job_f0664.png",
+      "video": "japan_job",
+      "frame": 664,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1033.62,
+      "specular_glint_pct": 38.724,
+      "edge_density": 0.0482
+    },
+    {
+      "file": "japan_job_f0718.png",
+      "video": "japan_job",
+      "frame": 718,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 884.51,
+      "specular_glint_pct": 29.007,
+      "edge_density": 0.0533
+    },
+    {
+      "file": "japan_job_f0772.png",
+      "video": "japan_job",
+      "frame": 772,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 386.58,
+      "specular_glint_pct": 22.4,
+      "edge_density": 0.0375
+    },
+    {
+      "file": "japan_job_f0826.png",
+      "video": "japan_job",
+      "frame": 826,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 939.15,
+      "specular_glint_pct": 36.56,
+      "edge_density": 0.0423
+    },
+    {
+      "file": "japan_job_f0880.png",
+      "video": "japan_job",
+      "frame": 880,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 232.14,
+      "specular_glint_pct": 1.621,
+      "edge_density": 0.0101
+    },
+    {
+      "file": "japan_job_f0934.png",
+      "video": "japan_job",
+      "frame": 934,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 756.75,
+      "specular_glint_pct": 0.639,
+      "edge_density": 0.0365
+    },
+    {
+      "file": "japan_job_f0988.png",
+      "video": "japan_job",
+      "frame": 988,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 645.89,
+      "specular_glint_pct": 0.863,
+      "edge_density": 0.0292
+    },
+    {
+      "file": "japan_job_f1042.png",
+      "video": "japan_job",
+      "frame": 1042,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 394.35,
+      "specular_glint_pct": 0.295,
+      "edge_density": 0.0363
+    },
+    {
+      "file": "japan_job_f1096.png",
+      "video": "japan_job",
+      "frame": 1096,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 170.79,
+      "specular_glint_pct": 2.426,
+      "edge_density": 0.0376
+    },
+    {
+      "file": "japan_job_f1150.png",
+      "video": "japan_job",
+      "frame": 1150,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 617.3,
+      "specular_glint_pct": 0.218,
+      "edge_density": 0.0845
+    },
+    {
+      "file": "japan_job_f1205.png",
+      "video": "japan_job",
+      "frame": 1205,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 408.51,
+      "specular_glint_pct": 0.206,
+      "edge_density": 0.0476
+    },
+    {
+      "file": "japan_job_f1259.png",
+      "video": "japan_job",
+      "frame": 1259,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 526.37,
+      "specular_glint_pct": 0.299,
+      "edge_density": 0.0457
+    },
+    {
+      "file": "japan_job_f1313.png",
+      "video": "japan_job",
+      "frame": 1313,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 707.87,
+      "specular_glint_pct": 0.372,
+      "edge_density": 0.052
+    },
+    {
+      "file": "japan_job_f1367.png",
+      "video": "japan_job",
+      "frame": 1367,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 464.83,
+      "specular_glint_pct": 0.083,
+      "edge_density": 0.0492
+    },
+    {
+      "file": "japan_job_f1421.png",
+      "video": "japan_job",
+      "frame": 1421,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 369.75,
+      "specular_glint_pct": 0.183,
+      "edge_density": 0.0445
+    },
+    {
+      "file": "japan_job_f1475.png",
+      "video": "japan_job",
+      "frame": 1475,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 949.85,
+      "specular_glint_pct": 18.734,
+      "edge_density": 0.0427
+    },
+    {
+      "file": "japan_job_f1529.png",
+      "video": "japan_job",
+      "frame": 1529,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 247.64,
+      "specular_glint_pct": 0.323,
+      "edge_density": 0.0213
+    },
+    {
+      "file": "japan_job_f1583.png",
+      "video": "japan_job",
+      "frame": 1583,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 266.2,
+      "specular_glint_pct": 0.324,
+      "edge_density": 0.0241
+    },
+    {
+      "file": "japan_job_f1637.png",
+      "video": "japan_job",
+      "frame": 1637,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 631.19,
+      "specular_glint_pct": 3.091,
+      "edge_density": 0.0309
+    },
+    {
+      "file": "japan_job_f1691.png",
+      "video": "japan_job",
+      "frame": 1691,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 469.71,
+      "specular_glint_pct": 0.96,
+      "edge_density": 0.0315
+    },
+    {
+      "file": "japan_job_f1745.png",
+      "video": "japan_job",
+      "frame": 1745,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 461.66,
+      "specular_glint_pct": 0.378,
+      "edge_density": 0.0298
+    },
+    {
+      "file": "japan_job_f1800.png",
+      "video": "japan_job",
+      "frame": 1800,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 338.51,
+      "specular_glint_pct": 0.318,
+      "edge_density": 0.0374
+    },
+    {
+      "file": "storm_oil_f0015.png",
+      "video": "storm_oil",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 944.15,
+      "specular_glint_pct": 16.206,
+      "edge_density": 0.0602
+    },
+    {
+      "file": "storm_oil_f0072.png",
+      "video": "storm_oil",
+      "frame": 72,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 699.98,
+      "specular_glint_pct": 7.655,
+      "edge_density": 0.0522
+    },
+    {
+      "file": "storm_oil_f0130.png",
+      "video": "storm_oil",
+      "frame": 130,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 940.22,
+      "specular_glint_pct": 8.838,
+      "edge_density": 0.0572
+    },
+    {
+      "file": "storm_oil_f0188.png",
+      "video": "storm_oil",
+      "frame": 188,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 976.4,
+      "specular_glint_pct": 9.964,
+      "edge_density": 0.0732
+    },
+    {
+      "file": "storm_oil_f0246.png",
+      "video": "storm_oil",
+      "frame": 246,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1237.1,
+      "specular_glint_pct": 16.319,
+      "edge_density": 0.0762
+    },
+    {
+      "file": "storm_oil_f0303.png",
+      "video": "storm_oil",
+      "frame": 303,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1204.34,
+      "specular_glint_pct": 18.539,
+      "edge_density": 0.0734
+    },
+    {
+      "file": "storm_oil_f0361.png",
+      "video": "storm_oil",
+      "frame": 361,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1177.4,
+      "specular_glint_pct": 5.612,
+      "edge_density": 0.0791
+    },
+    {
+      "file": "storm_oil_f0419.png",
+      "video": "storm_oil",
+      "frame": 419,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 862.3,
+      "specular_glint_pct": 13.749,
+      "edge_density": 0.0536
+    },
+    {
+      "file": "storm_oil_f0477.png",
+      "video": "storm_oil",
+      "frame": 477,
+      "mood": "golden_or_warm_pool",
+      "micro_texture_var": 858.45,
+      "specular_glint_pct": 15.664,
+      "edge_density": 0.0496
+    },
+    {
+      "file": "storm_oil_f0535.png",
+      "video": "storm_oil",
+      "frame": 535,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1310.8,
+      "specular_glint_pct": 12.219,
+      "edge_density": 0.0888
+    },
+    {
+      "file": "storm_oil_f0592.png",
+      "video": "storm_oil",
+      "frame": 592,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1023.9,
+      "specular_glint_pct": 6.222,
+      "edge_density": 0.1057
+    },
+    {
+      "file": "storm_oil_f0650.png",
+      "video": "storm_oil",
+      "frame": 650,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1400.82,
+      "specular_glint_pct": 5.88,
+      "edge_density": 0.1033
+    },
+    {
+      "file": "storm_oil_f0708.png",
+      "video": "storm_oil",
+      "frame": 708,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1331.5,
+      "specular_glint_pct": 7.624,
+      "edge_density": 0.0606
+    },
+    {
+      "file": "storm_oil_f0766.png",
+      "video": "storm_oil",
+      "frame": 766,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 1064.35,
+      "specular_glint_pct": 6.401,
+      "edge_density": 0.0573
+    },
+    {
+      "file": "storm_oil_f0824.png",
+      "video": "storm_oil",
+      "frame": 824,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 238.8,
+      "specular_glint_pct": 0.442,
+      "edge_density": 0.0223
+    },
+    {
+      "file": "storm_oil_f0881.png",
+      "video": "storm_oil",
+      "frame": 881,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 212.49,
+      "specular_glint_pct": 0.21,
+      "edge_density": 0.0237
+    },
+    {
+      "file": "storm_oil_f0939.png",
+      "video": "storm_oil",
+      "frame": 939,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 708.02,
+      "specular_glint_pct": 4.707,
+      "edge_density": 0.0674
+    },
+    {
+      "file": "storm_oil_f0997.png",
+      "video": "storm_oil",
+      "frame": 997,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 878.09,
+      "specular_glint_pct": 5.813,
+      "edge_density": 0.0792
+    },
+    {
+      "file": "storm_oil_f1055.png",
+      "video": "storm_oil",
+      "frame": 1055,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 699.21,
+      "specular_glint_pct": 1.129,
+      "edge_density": 0.047
+    },
+    {
+      "file": "storm_oil_f1112.png",
+      "video": "storm_oil",
+      "frame": 1112,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 485.13,
+      "specular_glint_pct": 0.644,
+      "edge_density": 0.0556
+    },
+    {
+      "file": "storm_oil_f1170.png",
+      "video": "storm_oil",
+      "frame": 1170,
+      "mood": "night_or_dark_interior",
+      "micro_texture_var": 160.26,
+      "specular_glint_pct": 0.337,
+      "edge_density": 0.0351
+    },
+    {
+      "file": "storm_oil_f1228.png",
+      "video": "storm_oil",
+      "frame": 1228,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 69.53,
+      "specular_glint_pct": 0.233,
+      "edge_density": 0.012
+    },
+    {
+      "file": "storm_oil_f1286.png",
+      "video": "storm_oil",
+      "frame": 1286,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 140.89,
+      "specular_glint_pct": 0.162,
+      "edge_density": 0.0306
+    },
+    {
+      "file": "storm_oil_f1344.png",
+      "video": "storm_oil",
+      "frame": 1344,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 568.94,
+      "specular_glint_pct": 6.812,
+      "edge_density": 0.0606
+    },
+    {
+      "file": "storm_oil_f1401.png",
+      "video": "storm_oil",
+      "frame": 1401,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 882.61,
+      "specular_glint_pct": 16.44,
+      "edge_density": 0.0589
+    },
+    {
+      "file": "storm_oil_f1459.png",
+      "video": "storm_oil",
+      "frame": 1459,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 940.13,
+      "specular_glint_pct": 14.054,
+      "edge_density": 0.0613
+    },
+    {
+      "file": "storm_oil_f1517.png",
+      "video": "storm_oil",
+      "frame": 1517,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 596.07,
+      "specular_glint_pct": 19.082,
+      "edge_density": 0.025
+    },
+    {
+      "file": "storm_oil_f1575.png",
+      "video": "storm_oil",
+      "frame": 1575,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 161.94,
+      "specular_glint_pct": 0.588,
+      "edge_density": 0.0191
+    },
+    {
+      "file": "storm_oil_f1633.png",
+      "video": "storm_oil",
+      "frame": 1633,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 337.16,
+      "specular_glint_pct": 0.497,
+      "edge_density": 0.0389
+    },
+    {
+      "file": "storm_oil_f1690.png",
+      "video": "storm_oil",
+      "frame": 1690,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 342.31,
+      "specular_glint_pct": 0.228,
+      "edge_density": 0.031
+    },
+    {
+      "file": "storm_oil_f1748.png",
+      "video": "storm_oil",
+      "frame": 1748,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 441.99,
+      "specular_glint_pct": 0.305,
+      "edge_density": 0.0349
+    },
+    {
+      "file": "storm_oil_f1806.png",
+      "video": "storm_oil",
+      "frame": 1806,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 800.91,
+      "specular_glint_pct": 4.269,
+      "edge_density": 0.041
+    },
+    {
+      "file": "storm_oil_f1864.png",
+      "video": "storm_oil",
+      "frame": 1864,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 426.83,
+      "specular_glint_pct": 0.496,
+      "edge_density": 0.0407
+    },
+    {
+      "file": "storm_oil_f1922.png",
+      "video": "storm_oil",
+      "frame": 1922,
+      "mood": "daylight_or_bright",
+      "micro_texture_var": 737.91,
+      "specular_glint_pct": 0.976,
+      "edge_density": 0.0374
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "video": "emas_10s_v3.mp4",
+ "width": 1080,
+ "height": 1920,
+ "source_fps": 30.0,
+ "dur_s": 10.0,
+ "n_grid_frames": 240,
+ "shots_from": "automatic draft (shots.py rules)",
+ "n_shots": 3,
+ "caption_band_pct": [
+  38.0,
+  43.9
+ ],
+ "caption_band_peak_fraction": 0.0015,
+ "held_frames_noise": {
+  "floor_mad": 2.3375918865203857,
+  "T_px": 8.78921087595003,
+  "flag": ""
+ },
+ "n_pairs_held_total": 297,
+ "held_share_no_change": 0.6498,
+ "transcript": "not requested",
+ "open_luma_step": 1.18,
+ "open_edge_speed_median": 8.12,
+ "end_edge_speed_median": 8.84,
+ "end_luma_step": 0.23,
+ "fades": [],
+ "lufs_integrated": -15.0,
+ "lra_lu": 1.5,
+ "true_peak_dbtp": -1.5,
+ "momentary_within_3lu_share": 0.711340206185567,
+ "audio": true,
+ "sample_rate_hz": 48000,
+ "channels": 2,
+ "level_median_50ms_dbfs": -19.49,
+ "sound_onset_s": 0.0,
+ "tail_after_last_loud_s": 0.0,
+ "bed_min_50ms_dbfs": -36.91,
+ "bed_share_10ms_below_m40": 0.0,
+ "stereo_corr_lr": 0.9994,
+ "stereo_side_minus_mid_db": -35.28
+}

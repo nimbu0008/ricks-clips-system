@@ -1,0 +1,110 @@
+{
+  "videos_analyzed": 6,
+  "global_summary": {
+    "median_active_motion_pct": 58.9,
+    "speed_720p_px_per_f": {
+      "median": 0.45,
+      "p75": 1.85,
+      "p95": 7.53
+    }
+  },
+  "deterministic_camera_rules": {
+    "lens": {
+      "focal_length_mm": "35-50mm (default 40mm)",
+      "vertical_fov_deg": "38-45 deg (24mm only for crane/speed)",
+      "safe_zone": "Y=15%-60%, X=15%-85%"
+    },
+    "motion_curves": {
+      "glides": "Symmetric smootherstep (18-40f, ~23f median, peak 14-16 px/f at 720p, max <=25 px/f)",
+      "whip_zooms": "Exponential ease-out peaking within +/-1f of stressed word",
+      "creeping_holds": "0.14-0.35%/f push-in (0.6%/f on punch words) - NEVER dead-still holds >=4f",
+      "impact_kicks": "Damped sine shake over 6-8f, max +/-1.5 deg roll, zero Z-jitter",
+      "dutch_rolls": "4-5 deg over >=18f"
+    },
+    "signature_moves": [
+      "Z-axis fly-throughs (doorways, windows, portholes, bars)",
+      "Crane rises & overhead tilts for scale",
+      "Orbital arcs 30-90 deg with cylindrical-billboarded 2D cast (yaw only)",
+      "Object-locked tracking (bullets, ropes, falling objects, pouring oil)",
+      "Pupil / circular match-cuts (zoom into 100% black pupil -> pull out of round prop)",
+      "Sub-surface cutaway split-screen (above-ground + underground/underwater)",
+      "Diegetic reflection framing (zoom into wine/water reflection)"
+    ],
+    "vector_alternation": "Never repeat same camera axis consecutively (Z push -> X dolly -> Y crane -> Orbit)",
+    "onetake_carry_rule": "Every shot transition must name the physical object, zoom path, or Z-portal carrying shot A -> shot B (do NOT copy onetake dead-still holds)."
+  },
+  "per_video_stats": {
+    "idea_zone": {
+      "total_frames_30fps": 1172,
+      "active_motion_pct_gt_03px": 31.5,
+      "glide_burst_pct_gt_2px": 7.7,
+      "speed_720p_px_per_f": {
+        "p25": 0.01,
+        "median": 0.1,
+        "p75": 0.38,
+        "p95": 3.19,
+        "max": 9.0
+      }
+    },
+    "storm_oil": {
+      "total_frames_30fps": 1937,
+      "active_motion_pct_gt_03px": 58.1,
+      "glide_burst_pct_gt_2px": 29.2,
+      "speed_720p_px_per_f": {
+        "p25": 0.08,
+        "median": 0.55,
+        "p75": 2.69,
+        "p95": 9.81,
+        "max": 25.0
+      }
+    },
+    "grave_bell": {
+      "total_frames_30fps": 1785,
+      "active_motion_pct_gt_03px": 66.8,
+      "glide_burst_pct_gt_2px": 31.3,
+      "speed_720p_px_per_f": {
+        "p25": 0.15,
+        "median": 0.73,
+        "p75": 2.86,
+        "p95": 9.14,
+        "max": 25.05
+      }
+    },
+    "gambling_law": {
+      "total_frames_30fps": 1351,
+      "active_motion_pct_gt_03px": 59.7,
+      "glide_burst_pct_gt_2px": 12.1,
+      "speed_720p_px_per_f": {
+        "p25": 0.13,
+        "median": 0.38,
+        "p75": 1.01,
+        "p95": 3.54,
+        "max": 5.94
+      }
+    },
+    "japan_job": {
+      "total_frames_30fps": 1815,
+      "active_motion_pct_gt_03px": 55.6,
+      "glide_burst_pct_gt_2px": 26.6,
+      "speed_720p_px_per_f": {
+        "p25": 0.05,
+        "median": 0.41,
+        "p75": 2.19,
+        "p95": 7.98,
+        "max": 22.34
+      }
+    },
+    "ancient_jar": {
+      "total_frames_30fps": 1945,
+      "active_motion_pct_gt_03px": 65.1,
+      "glide_burst_pct_gt_2px": 27.4,
+      "speed_720p_px_per_f": {
+        "p25": 0.11,
+        "median": 0.83,
+        "p75": 2.28,
+        "p95": 7.24,
+        "max": 20.23
+      }
+    }
+  }
+}

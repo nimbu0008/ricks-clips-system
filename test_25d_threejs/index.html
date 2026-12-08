@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>2.5D Painted Parallax Demo — Three.js</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #070d1f;
+    }
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+<script type="module">
+  import * as THREE from './lib/three.module.js';
+
+  // --- Renderer & Scene ---
+  const width = window.innerWidth || 1080;
+  const height = window.innerHeight || 1920;
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  renderer.setSize(width, height);
+  renderer.setPixelRatio(1);
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  document.body.appendChild(renderer.domElement);
+
+  const scene = new THREE.Scene();
+  const fogColor = new THREE.Color(0x162b5c);
+  scene.background = fogColor;
+  // Atmospheric haze: pushes deeper 2D layers back into the night mist
+  scene.fog = new THREE.FogExp2(0x1b346e, 0.022);
+
+  const camera = new THREE.PerspectiveCamera(42, width / height, 0.1, 150);
+  camera.position.set(0, 2.2, 8.5);
+  camera.lookAt(0, 1.8, -12);
+
+  // Helper to build a 2D painted CanvasTexture
+  function makeCanvas(w, h, drawFn) {
+    const c = document.createElement('canvas');
+    c.width = w;
+    c.height = h;
+    const ctx = c.getContext('2d');
+    drawFn(ctx, w, h);
+    const tex = new THREE.CanvasTexture(c);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    tex.needsUpdate = true;
+    return tex;
+  }
+
+  function addLayer(tex, w, h, x, y, z, opts = {}) {
+    const mat = new THREE.MeshBasicMaterial({
+      map: tex,
+      transparent: true,
+      depthWrite: opts.depthWrite ?? false,
+      fog: opts.fog ?? true,
+      opacity: opts.opacity ?? 1.0,
+    });
+    const mesh = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat);
+    mesh.position.set(x, y, z);
+    if (opts.rotX) mesh.rotation.x = opts.rotX;
+    scene.add(mesh);
+    return mesh;
+  }
+
+  // ==========================================================
+  // LAYER 1 (Z = -48): Night Sky, Moon, Stars & Painted Clouds
+  // ==========================================================
+  const skyTex = makeCanvas(1024, 1536, (ctx, w, h) => {
+    const grad = ctx.createLinearGradient(0, 0, 0, h);
+    grad.addColorStop(0.0, '#07102a');
+    grad.addColorStop(0.45, '#12285a');
+    grad.addColorStop(0.85, '#254a8a');
+    grad.addColorStop(1.0, '#3a66a8');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+
+    // Stars
+    for (let i = 0; i < 160; i++) {
+      const sx = Math.sin(i * 12.9898) * 43758.5453;
+      const sy = Math.cos(i * 78.233) * 23421.631;
+      const x = (sx - Math.floor(sx)) * w;
+      const y = (sy - Math.floor(sy)) * (h * 0.65);
+      const r = (i % 5 === 0) ? 2.6 : 1.3;
+      ctx.fillStyle = `rgba(235, 245, 255, ${0.35 + (i % 4) * 0.15})`;
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // Moon glow
+    const mx = w * 0.36, my = h * 0.32;
+    const halo = ctx.createRadialGradient(mx, my, 25, mx, my, 240);
+    halo.addColorStop(0, 'rgba(255, 252, 225, 0.95)');
+    halo.addColorStop(0.22, 'rgba(210, 232, 255, 0.45)');
+    halo.addColorStop(1, 'rgba(37, 74, 138, 0)');
+    ctx.fillStyle = halo;
+    ctx.fillRect(0, 0, w, h);
+
+    // Moon disc
+    ctx.fillStyle = '#fffce8';
+    ctx.beginPath();
+    ctx.arc(mx, my, 52, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Soft painted clouds
+    ctx.filter = 'blur(6px)';
+    ctx.fillStyle = 'rgba(130, 175, 235, 0.22)';
+    const clouds = [[220, 420, 240, 28], [760, 360, 280, 34], [520, 560, 320, 26]];
+    for (const [cx, cy, cw, ch] of clouds) {
+      ctx.beginPath();
+      ctx.ellipse(cx, cy, cw, ch, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.filter = 'none';
+  });
+  addLayer(skyTex, 48, 72, 0, 5, -48, { fog: false });
+
+  // ==========================================================
+  // LAYER 2 (Z = -34): Distant Jagged Mountains (Lens-Blurred)
+  // ==========================================================
+  const mountainTex = makeCanvas(1400, 700, (ctx, w, h) => {
+    ctx.filter = 'blur(3.5px)'; // Atmospheric / lens softness
+    const grad = ctx.createLinearGradient(0, 120, 0, h);
+    grad.addColorStop(0, '#2a4b85');
+    grad.addColorStop(1, '#182f5c');
+    ctx.fillStyle = grad;
+
+    ctx.beginPath();
+    ctx.moveTo(0, h);
+    const peaks = [
+      [0, 440], [130, 250], [260, 380], [410, 190], [560, 350],
+      [710, 210], [860, 370], [1030, 160], [1190, 330], [1320, 240], [1400, 360]
+    ];
+    for (const [px, py] of peaks) ctx.lineTo(px, py);
+    ctx.lineTo(w, h);
+    ctx.closePath();
+    ctx.fill();
+
+    // Moonlit ridge highlights (baked 3D illusion)
+    ctx.strokeStyle = 'rgba(165, 205, 255, 0.35)';
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    for (let i = 0; i < peaks.length - 1; i += 2) {
+      ctx.moveTo(peaks[i][0], peaks[i][1]);
+      ctx.lineTo(peaks[i + 1][0], peaks[i + 1][1]);
+    }
+    ctx.stroke();
+    ctx.filter = 'none';
+  });
+  addLayer(mountainTex, 40, 20, 0, 5.2, -34);
+
+  // ==========================================================
+  // LAYER 3 (Z = -23): Mid-Far Hills & Lit Imperial Castle
+  // ==========================================================
+  const castleHillsTex = makeCanvas(1400, 800, (ctx, w, h) => {
+    ctx.filter = 'blur(1.2px)';
+    // Rolling hills
+    const hillGrad = ctx.createLinearGradient(0, 360, 0, h);
+    hillGrad.addColorStop(0, '#1e3c6b');
+    hillGrad.addColorStop(1, '#102242');
+    ctx.fillStyle = hillGrad;
+    ctx.beginPath();
+    ctx.moveTo(0, h);
+    ctx.quadraticCurveTo(320, 360, 700, 430);
+    ctx.quadraticCurveTo(1080, 500, w, 380);
+    ctx.lineTo(w, h);
+    ctx.closePath();
+    ctx.fill();
+
+    // Distant Castle Silhouette + Baked Rim Light + Warm Windows
+    const cx = 560, cy = 415;
+    ctx.fillStyle = '#182b4d';
+    ctx.strokeStyle = '#0c162b';
+    ctx.lineWidth = 3;
+
+    // Keep towers
+    const towers = [
+      [cx - 80, cy - 110, 44, 120],
+      [cx - 25, cy - 155, 58, 165],
+      [cx + 42, cy - 125, 48, 135],
+      [cx + 95, cy - 90, 40, 100],
+    ];
+    for (const [tx, ty, tw, th] of towers) {
+      ctx.fillStyle = '#1d345c';
+      ctx.fillRect(tx, ty, tw, th);
+      // Moonlit left rim
+      ctx.fillStyle = 'rgba(150, 195, 255, 0.28)';
+      ctx.fillRect(tx, ty, 6, th);
+      ctx.strokeRect(tx, ty, tw, th);
+
+      // Conical roof
+      ctx.fillStyle = '#263f6e';
+      ctx.beginPath();
+      ctx.moveTo(tx - 6, ty);
+      ctx.lineTo(tx + tw / 2, ty - 38);
+      ctx.lineTo(tx + tw + 6, ty);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // Warm glowing windows
+      ctx.fillStyle = '#ffd27d';
+      ctx.shadowColor = '#ffaa33';
+      ctx.shadowBlur = 10;
+      for (let wy = ty + 18; wy < ty + th - 25; wy += 24) {
+        ctx.fillRect(tx + tw * 0.3, wy, 8, 12);
+        if (tw > 46) ctx.fillRect(tx + tw * 0.62, wy, 8, 12);
+      }
+      ctx.shadowBlur = 0;
+    }
+    ctx.filter = 'none';
+  });
+  addLayer(castleHillsTex, 30, 17, 0, 3.2, -23);
+
+  // ==========================================================
+  // GROUND PLANE (1-Point Perspective Path + Grass Texture)
+  // ==========================================================
+  const groundTex = makeCanvas(1024, 1024, (ctx, w, h) => {
+    const g = ctx.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, '#13284a');
+    g.addColorStop(1, '#1d443e');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+
+    // Grass texture strokes
+    for (let i = 0; i < 900; i++) {
+      const gx = (Math.sin(i * 45.12) * 0.5 + 0.5) * w;
+      const gy = (Math.cos(i * 91.73) * 0.5 + 0.5) * h;
+      ctx.fillStyle = i % 2 === 0 ? 'rgba(65, 130, 95, 0.28)' : 'rgba(20, 45, 65, 0.35)';
+      ctx.fillRect(gx, gy, 4, 14);
+    }
+
+    // Winding stone path in center
+    ctx.fillStyle = '#2d3f5e';
+    ctx.beginPath();
+    ctx.moveTo(w * 0.44, 0);
+    ctx.quadraticCurveTo(w * 0.55, h * 0.5, w * 0.48, h);
+    ctx.lineTo(w * 0.62, h);
+    ctx.quadraticCurveTo(w * 0.66, h * 0.5, w * 0.51, 0);
+    ctx.closePath();
+    ctx.fill();
+
+    // Baked Ambient Occlusion + Directional Moonlight Cast Shadow (moon is top-left -> shadow stretches bottom-right)
+    ctx.save();
+    ctx.translate(w * 0.54, h * 0.65);
+    ctx.rotate(0.45);
+    const cast = ctx.createRadialGradient(0, 0, 10, 0, 0, 175);
+    cast.addColorStop(0, 'rgba(3, 7, 18, 0.88)');
+    cast.addColorStop(0.55, 'rgba(5, 11, 28, 0.52)');
+    cast.addColorStop(1, 'rgba(5, 11, 28, 0)');
+    ctx.fillStyle = cast;
+    ctx.scale(1.6, 0.75);
+    ctx.beginPath();
+    ctx.arc(0, 0, 175, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+
+    // Tight contact shadow directly under the jar & toads
+    const ao = ctx.createRadialGradient(w * 0.5, h * 0.62, 12, w * 0.5, h * 0.62, 105);
+    ao.addColorStop(0, 'rgba(2, 5, 14, 0.95)');
+    ao.addColorStop(1, 'rgba(2, 5, 14, 0)');
+    ctx.fillStyle = ao;
+    ctx.fillRect(0, 0, w, h);
+  });
+  const ground = addLayer(groundTex, 26, 28, 0, -1.6, -12, { rotX: -Math.PI / 2, depthWrite: true });
+
+  // ==========================================================
+  // LAYER 4 (Z = -14): Mid-ground Bushes & Stone Wall Silhouette
+  // ==========================================================
+  const midFoliageTex = makeCanvas(1200, 500, (ctx, w, h) => {
+    ctx.fillStyle = '#122745';
+    ctx.strokeStyle = '#091529';
+    ctx.lineWidth = 4;
+    const blobs = [[110, 380, 120], [230, 340, 100], [980, 360, 130], [1100, 390, 110]];
+    for (const [bx, by, br] of blobs) {
+      ctx.beginPath();
+      ctx.arc(bx, by, br, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      // Moonlight rim
+      ctx.strokeStyle = 'rgba(135, 185, 255, 0.25)';
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.arc(bx, by, br - 3, Math.PI * 1.05, Math.PI * 1.65);
+      ctx.stroke();
+      ctx.strokeStyle = '#091529';
+      ctx.lineWidth = 4;
+    }
+  });
+  addLayer(midFoliageTex, 18, 7.5, 0, 0.6, -14);
+
+  // ==========================================================
+  // LAYER 5 (Z = -6.5): HERO 2D ILLUSTRATED SEISMOSCOPE JAR
+  // (Flat 2D plane with uploaded gold texture + baked 3D shading)
+  // ==========================================================
+  const jarPatternImg = await new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => resolve(img);
+    img.onerror = reject;
+    img.src = './assets/jar_texture.jpg';
+  });
+
+  const jarTex = makeCanvas(900, 1100, (ctx, w, h) => {
+    const cx = w * 0.5;
+
+    // Subtle moonlight halo behind the jar to integrate it into the night air
+    const backHalo = ctx.createRadialGradient(cx - 80, 420, 40, cx, 520, 340);
+    backHalo.addColorStop(0, 'rgba(130, 175, 245, 0.24)');
+    backHalo.addColorStop(1, 'rgba(20, 40, 85, 0)');
+    ctx.fillStyle = backHalo;
+    ctx.fillRect(0, 0, w, h);
+
+    // Directional 3D cylindrical night shading (Moon is TOP-LEFT -> bright cool rim left, deep indigo shadow bottom-right)
+    const shadeGrad = ctx.createLinearGradient(cx - 215, 280, cx + 220, 920);
+    shadeGrad.addColorStop(0.0, 'rgba(185, 220, 255, 0.48)'); // strong moonlight key
+    shadeGrad.addColorStop(0.24, 'rgba(95, 135, 205, 0.14)');
+    shadeGrad.addColorStop(0.58, 'rgba(18, 32, 68, 0.52)');  // cool night mid-shadow
+    shadeGrad.addColorStop(1.0, 'rgba(6, 12, 30, 0.88)');    // deep night core shadow
+
+    function fillWithTexture(drawPathFn, x, y, drawW, drawH, rimOffset = 0) {
+      ctx.save();
+      drawPathFn();
+      ctx.clip();
+
+      // 1. Base texture
+      ctx.drawImage(jarPatternImg, x, y, drawW, drawH);
+
+      // 2. Night environment color grading (cool blue multiply so gold sits naturally in moonlight)
+      ctx.globalCompositeOperation = 'multiply';
+      ctx.fillStyle = '#6c8cc7';
+      ctx.fillRect(0, 0, w, h);
+
+      // 3. Directional cylindrical light + core shadow
+      ctx.globalCompositeOperation = 'source-over';
+      ctx.fillStyle = shadeGrad;
+      ctx.fillRect(0, 0, w, h);
+
+      // 4. Crisp moonlit rim highlight along left edge
+      if (rimOffset > 0) {
+        ctx.strokeStyle = 'rgba(205, 232, 255, 0.65)';
+        ctx.lineWidth = rimOffset;
+        ctx.save();
+        ctx.translate(6, 3);
+        drawPathFn();
+        ctx.stroke();
+        ctx.restore();
+      }
+      ctx.restore();
+
+      // Crisp 2D ink outline
+      ctx.strokeStyle = '#0b101c';
+      ctx.lineWidth = 7;
+      drawPathFn();
+      ctx.stroke();
+    }
+
+    // Main urn silhouette
+    fillWithTexture(() => {
+      ctx.beginPath();
+      ctx.moveTo(cx - 130, 260);
+      ctx.bezierCurveTo(cx - 230, 380, cx - 220, 740, cx - 150, 900);
+      ctx.quadraticCurveTo(cx, 955, cx + 150, 900);
+      ctx.bezierCurveTo(cx + 220, 740, cx + 230, 380, cx + 130, 260);
+      ctx.closePath();
+    }, cx - 235, 255, 470, 705, 10);
+
+    // Ambient occlusion shadow under the lid overhang
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(cx - 130, 260);
+    ctx.bezierCurveTo(cx - 230, 380, cx - 220, 740, cx - 150, 900);
+    ctx.quadraticCurveTo(cx, 955, cx + 150, 900);
+    ctx.bezierCurveTo(cx + 220, 740, cx + 230, 380, cx + 130, 260);
+    ctx.closePath();
+    ctx.clip();
+    const lidAO = ctx.createLinearGradient(0, 265, 0, 335);
+    lidAO.addColorStop(0, 'rgba(4, 8, 20, 0.85)');
+    lidAO.addColorStop(1, 'rgba(4, 8, 20, 0)');
+    ctx.fillStyle = lidAO;
+    ctx.fillRect(cx - 180, 260, 360, 80);
+    ctx.restore();
+
+    // Lid
+    fillWithTexture(() => {
+      ctx.beginPath();
+      ctx.ellipse(cx, 255, 145, 34, 0, 0, Math.PI * 2);
+    }, cx - 150, 215, 300, 80, 5);
+
+    fillWithTexture(() => {
+      ctx.beginPath();
+      ctx.arc(cx, 210, 34, 0, Math.PI * 2);
+    }, cx - 40, 170, 80, 80, 4);
+
+    // Golden Dragon Heads (2D illustrated with metallic shading)
+    function drawDragon(dx, dy, dir) {
+      ctx.save();
+      ctx.translate(dx, dy);
+      ctx.scale(dir, 1);
+
+      const gold = ctx.createLinearGradient(-20, -40, 90, 40);
+      gold.addColorStop(0, '#ffe48f');
+      gold.addColorStop(0.5, '#d99b26');
+      gold.addColorStop(1, '#7a4d0c');
+
+      // Socket shadow
+      ctx.fillStyle = '#1e2536';
+      ctx.beginPath();
+      ctx.ellipse(-10, 0, 20, 28, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Snout & Jaw (with uploaded gold texture + shading)
+      ctx.beginPath();
+      ctx.moveTo(-10, -22);
+      ctx.quadraticCurveTo(55, -45, 110, -10);
+      ctx.lineTo(105, 12);
+      ctx.lineTo(50, 8);
+      ctx.lineTo(85, 38);
+      ctx.lineTo(35, 36);
+      ctx.quadraticCurveTo(5, 22, -10, 18);
+      ctx.closePath();
+      ctx.save();
+      ctx.clip();
+      ctx.drawImage(jarPatternImg, -20, -50, 140, 110);
+      ctx.globalCompositeOperation = 'multiply';
+      ctx.fillStyle = '#6c8cc7';
+      ctx.fillRect(-20, -50, 140, 110);
+      ctx.globalCompositeOperation = 'source-over';
+      const dGrad = ctx.createLinearGradient(0, -40, 20, 40);
+      dGrad.addColorStop(0, 'rgba(195, 225, 255, 0.42)');
+      dGrad.addColorStop(0.5, 'rgba(18, 30, 62, 0.32)');
+      dGrad.addColorStop(1, 'rgba(6, 12, 28, 0.78)');
+      ctx.fillStyle = dGrad;
+      ctx.fillRect(-20, -50, 140, 110);
+      ctx.restore();
+      ctx.strokeStyle = '#0b101c';
+      ctx.lineWidth = 5;
+      ctx.stroke();
+
+      // Horns
+      ctx.beginPath();
+      ctx.moveTo(15, -24);
+      ctx.lineTo(-15, -62);
+      ctx.lineTo(35, -30);
+      ctx.fill();
+      ctx.stroke();
+
+      // Glowing Bronze Ball in mouth
+      const ball = ctx.createRadialGradient(84, 18, 2, 88, 22, 16);
+      ball.addColorStop(0, '#fff3c4');
+      ball.addColorStop(0.5, '#d68924');
+      ball.addColorStop(1, '#5e3406');
+      ctx.fillStyle = ball;
+      ctx.beginPath();
+      ctx.arc(88, 22, 14, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.restore();
+    }
+
+    drawDragon(cx - 175, 420, -1);
+    drawDragon(cx + 175, 420, 1);
+    drawDragon(cx, 445, 1);
+
+    // Base Toads (also textured with the uploaded gold pattern + ambient occlusion)
+    function drawToad(tx, ty) {
+      ctx.save();
+      ctx.translate(tx, ty);
+      ctx.beginPath();
+      ctx.ellipse(0, 10, 56, 46, 0, 0, Math.PI * 2);
+      ctx.save();
+      ctx.clip();
+      ctx.drawImage(jarPatternImg, -70, -50, 140, 140);
+      ctx.globalCompositeOperation = 'multiply';
+      ctx.fillStyle = '#6c8cc7';
+      ctx.fillRect(-70, -50, 140, 140);
+      ctx.globalCompositeOperation = 'source-over';
+      const tGrad = ctx.createRadialGradient(-22, -26, 6, 0, 8, 72);
+      tGrad.addColorStop(0, 'rgba(195, 225, 255, 0.42)');
+      tGrad.addColorStop(0.55, 'rgba(16, 28, 60, 0.45)');
+      tGrad.addColorStop(1, 'rgba(5, 10, 24, 0.88)');
+      ctx.fillStyle = tGrad;
+      ctx.fillRect(-70, -50, 140, 140);
+      ctx.restore();
+
+      ctx.strokeStyle = '#0b101c';
+      ctx.lineWidth = 5;
+      ctx.stroke();
+
+      // Open mouth looking up
+      ctx.fillStyle = '#18140d';
+      ctx.beginPath();
+      ctx.ellipse(0, -12, 34, 18, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+    }
+    drawToad(cx - 135, 925);
+    drawToad(cx + 135, 925);
+  });
+  addLayer(jarTex, 6.2, 7.6, 0, 1.35, -6.5);
+
+  // ==========================================================
+  // LAYER 6 (Z = -2.2): Foreground Tree Branch & Leaves (Lens Blur!)
+  // ==========================================================
+  const fgBranchTex = makeCanvas(1024, 1024, (ctx, w, h) => {
+    ctx.filter = 'blur(5px)'; // Shallow depth-of-field foreground bokeh!
+    ctx.fillStyle = '#0b1529';
+
+    // Overhanging branch from top-right
+    ctx.beginPath();
+    ctx.moveTo(w, 120);
+    ctx.quadraticCurveTo(w * 0.62, 240, w * 0.35, 180);
+    ctx.lineTo(w * 0.38, 220);
+    ctx.quadraticCurveTo(w * 0.68, 285, w, 195);
+    ctx.closePath();
+    ctx.fill();
+
+    // Leaf clusters
+    const clusters = [[420, 175, 95], [560, 210, 120], [720, 165, 130], [890, 140, 140]];
+    for (const [lx, ly, lr] of clusters) {
+      ctx.fillStyle = '#0e203b';
+      ctx.beginPath();
+      ctx.arc(lx, ly, lr, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.filter = 'none';
+  });
+  addLayer(fgBranchTex, 8.5, 8.5, 0.8, 3.6, -2.2);
+
+  // Foreground grass & flowers (Z = -3.8) for near-plane depth
+  const fgGrassTex = makeCanvas(1024, 320, (ctx, w, h) => {
+    ctx.filter = 'blur(2px)';
+    for (let i = 0; i < 48; i++) {
+      const gx = (i / 47) * w;
+      const gh = 70 + (i % 5) * 28;
+      ctx.fillStyle = i % 2 === 0 ? '#112a30' : '#183b3a';
+      ctx.beginPath();
+      ctx.moveTo(gx - 14, h);
+      ctx.quadraticCurveTo(gx + ((i % 3) - 1) * 18, h - gh * 0.6, gx + ((i % 2) ? 8 : -8), h - gh);
+      ctx.quadraticCurveTo(gx + 10, h - gh * 0.5, gx + 16, h);
+      ctx.closePath();
+      ctx.fill();
+      if (i % 6 === 0) {
+        ctx.fillStyle = '#d9e3ff';
+        ctx.beginPath();
+        ctx.arc(gx, h - gh + 10, 6, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+    ctx.filter = 'none';
+  });
+  addLayer(fgGrassTex, 7.5, 2.3, 0, -1.0, -3.8);
+
+  // ==========================================================
+  // ATMOSPHERIC FLOATING DUST / FIREFLIES (Between Z layers)
+  // ==========================================================
+  const glowTex = makeCanvas(64, 64, (ctx, w, h) => {
+    const g = ctx.createRadialGradient(w / 2, h / 2, 2, w / 2, h / 2, w / 2);
+    g.addColorStop(0, 'rgba(255, 235, 165, 1)');
+    g.addColorStop(0.4, 'rgba(255, 215, 120, 0.5)');
+    g.addColorStop(1, 'rgba(255, 215, 120, 0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+  });
+
+  const particleCount = 60;
+  const pGeo = new THREE.BufferGeometry();
+  const pPos = new Float32Array(particleCount * 3);
+  for (let i = 0; i < particleCount; i++) {
+    pPos[i * 3] = (Math.random() - 0.5) * 14;
+    pPos[i * 3 + 1] = Math.random() * 7 - 0.8;
+    pPos[i * 3 + 2] = -2.5 - Math.random() * 18;
+  }
+  pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+  const pMat = new THREE.PointsMaterial({
+    map: glowTex,
+    size: 0.28,
+    transparent: true,
+    opacity: 0.85,
+    depthWrite: false,
+    blending: THREE.AdditiveBlending,
+  });
+  const particles = new THREE.Points(pGeo, pMat);
+  scene.add(particles);
+
+  // ==========================================================
+  // ANIMATION LOOP: Subtle 3D Camera Drift (Parallax Proof)
+  // ==========================================================
+  const startTime = performance.now();
+  function animate(now) {
+    const t = (now - startTime) * 0.001;
+    // Gentle sinusoidal camera drift reveals Z-layer parallax
+    camera.position.x = Math.sin(t * 0.55) * 0.55;
+    camera.position.y = 2.2 + Math.cos(t * 0.4) * 0.22;
+    camera.lookAt(0, 1.8, -12);
+
+    particles.position.y = Math.sin(t * 0.7) * 0.15;
+    renderer.render(scene, camera);
+    window.__READY__ = true;
+    requestAnimationFrame(animate);
+  }
+  requestAnimationFrame(animate);
+</script>
+</body>
+</html>

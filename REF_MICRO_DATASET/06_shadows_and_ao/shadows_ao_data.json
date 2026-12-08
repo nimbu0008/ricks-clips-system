@@ -1,0 +1,3306 @@
+{
+  "total_frames_analyzed": 204,
+  "global_stats": {
+    "deep_ao_pct": {
+      "min": 0.14,
+      "p25": 0.5825,
+      "median": 2.95,
+      "p75": 10.8825,
+      "max": 64.01
+    },
+    "shadow_area_pct": {
+      "min": 19.73,
+      "p25": 24.99,
+      "median": 25.0,
+      "p75": 25.02,
+      "max": 25.37
+    },
+    "shadow_edge_grad": {
+      "min": 0.88,
+      "p25": 13.3575,
+      "median": 21.63,
+      "p75": 36.9725,
+      "max": 169.97
+    }
+  },
+  "per_mood_stats": {
+    "golden_or_warm_pool": {
+      "deep_ao_pct": {
+        "min": 0.22,
+        "p25": 0.55,
+        "median": 1.05,
+        "p75": 4.36,
+        "max": 15.42
+      },
+      "shadow_area_pct": {
+        "min": 24.49,
+        "p25": 25.0,
+        "median": 25.0,
+        "p75": 25.0,
+        "max": 25.11
+      },
+      "shadow_edge_grad": {
+        "min": 9.3,
+        "p25": 19.16,
+        "median": 23.12,
+        "p75": 36.89,
+        "max": 137.35
+      }
+    },
+    "daylight_or_bright": {
+      "deep_ao_pct": {
+        "min": 0.14,
+        "p25": 0.49,
+        "median": 1.51,
+        "p75": 6.3525,
+        "max": 64.01
+      },
+      "shadow_area_pct": {
+        "min": 19.73,
+        "p25": 24.99,
+        "median": 25.0,
+        "p75": 25.02,
+        "max": 25.28
+      },
+      "shadow_edge_grad": {
+        "min": 0.88,
+        "p25": 15.305,
+        "median": 26.58,
+        "p75": 40.6975,
+        "max": 169.97
+      }
+    },
+    "night_or_dark_interior": {
+      "deep_ao_pct": {
+        "min": 3.63,
+        "p25": 9.47,
+        "median": 11.57,
+        "p75": 25.35,
+        "max": 47.72
+      },
+      "shadow_area_pct": {
+        "min": 21.24,
+        "p25": 24.96,
+        "median": 24.99,
+        "p75": 25.02,
+        "max": 25.37
+      },
+      "shadow_edge_grad": {
+        "min": 5.32,
+        "p25": 10.16,
+        "median": 13.37,
+        "p75": 17.48,
+        "max": 61.79
+      }
+    }
+  },
+  "per_video_stats": {
+    "ancient_jar": {
+      "deep_ao_pct": {
+        "min": 0.14,
+        "p25": 0.25,
+        "median": 0.49,
+        "p75": 1.165,
+        "max": 14.88
+      },
+      "shadow_area_pct": {
+        "min": 24.5,
+        "p25": 24.99,
+        "median": 25.0,
+        "p75": 25.0075,
+        "max": 25.28
+      },
+      "shadow_edge_grad": {
+        "min": 10.8,
+        "p25": 27.94,
+        "median": 33.155,
+        "p75": 51.5125,
+        "max": 169.97
+      }
+    },
+    "gambling_law": {
+      "deep_ao_pct": {
+        "min": 0.38,
+        "p25": 4.285,
+        "median": 9.0,
+        "p75": 11.44,
+        "max": 25.15
+      },
+      "shadow_area_pct": {
+        "min": 24.8,
+        "p25": 24.99,
+        "median": 25.0,
+        "p75": 25.01,
+        "max": 25.15
+      },
+      "shadow_edge_grad": {
+        "min": 7.47,
+        "p25": 12.335,
+        "median": 18.075,
+        "p75": 37.76,
+        "max": 68.88
+      }
+    },
+    "grave_bell": {
+      "deep_ao_pct": {
+        "min": 0.22,
+        "p25": 0.4825,
+        "median": 1.235,
+        "p75": 8.345,
+        "max": 30.24
+      },
+      "shadow_area_pct": {
+        "min": 23.72,
+        "p25": 24.99,
+        "median": 25.0,
+        "p75": 25.01,
+        "max": 25.09
+      },
+      "shadow_edge_grad": {
+        "min": 7.54,
+        "p25": 16.465,
+        "median": 28.38,
+        "p75": 39.22,
+        "max": 61.41
+      }
+    },
+    "idea_zone": {
+      "deep_ao_pct": {
+        "min": 0.14,
+        "p25": 4.76,
+        "median": 15.035,
+        "p75": 32.3275,
+        "max": 64.01
+      },
+      "shadow_area_pct": {
+        "min": 19.73,
+        "p25": 24.9375,
+        "median": 25.0,
+        "p75": 25.03,
+        "max": 25.26
+      },
+      "shadow_edge_grad": {
+        "min": 0.88,
+        "p25": 9.1175,
+        "median": 12.955,
+        "p75": 15.255,
+        "max": 27.32
+      }
+    },
+    "japan_job": {
+      "deep_ao_pct": {
+        "min": 0.31,
+        "p25": 0.54,
+        "median": 1.705,
+        "p75": 2.81,
+        "max": 17.64
+      },
+      "shadow_area_pct": {
+        "min": 24.26,
+        "p25": 25.0,
+        "median": 25.0,
+        "p75": 25.0,
+        "max": 25.37
+      },
+      "shadow_edge_grad": {
+        "min": 9.24,
+        "p25": 15.59,
+        "median": 20.255,
+        "p75": 29.91,
+        "max": 137.35
+      }
+    },
+    "storm_oil": {
+      "deep_ao_pct": {
+        "min": 0.19,
+        "p25": 2.21,
+        "median": 5.88,
+        "p75": 10.715,
+        "max": 42.58
+      },
+      "shadow_area_pct": {
+        "min": 24.85,
+        "p25": 24.9925,
+        "median": 25.0,
+        "p75": 25.0275,
+        "max": 25.26
+      },
+      "shadow_edge_grad": {
+        "min": 6.57,
+        "p25": 13.0775,
+        "median": 22.985,
+        "p75": 35.47,
+        "max": 65.13
+      }
+    }
+  },
+  "measured_reference_specs": {
+    "contact_blob": {
+      "radius": "~0.5",
+      "sun_tail": true
+    },
+    "rule": "Cool blue-violet shadows (B > R), never muddy brown or pure #000000"
+  },
+  "all_frames": [
+    {
+      "file": "ancient_jar_f0015.png",
+      "video": "ancient_jar",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.25,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 32.02,
+      "shadow_rgb": [
+        0.2386,
+        0.1922,
+        0.2723
+      ],
+      "shadow_hex": "#3c3145"
+    },
+    {
+      "file": "ancient_jar_f0073.png",
+      "video": "ancient_jar",
+      "frame": 73,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.17,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 30.68,
+      "shadow_rgb": [
+        0.2975,
+        0.149,
+        0.1602
+      ],
+      "shadow_hex": "#4b2528"
+    },
+    {
+      "file": "ancient_jar_f0131.png",
+      "video": "ancient_jar",
+      "frame": 131,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.15,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 29.38,
+      "shadow_rgb": [
+        0.2182,
+        0.1855,
+        0.2621
+      ],
+      "shadow_hex": "#372f42"
+    },
+    {
+      "file": "ancient_jar_f0189.png",
+      "video": "ancient_jar",
+      "frame": 189,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.54,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 29.96,
+      "shadow_rgb": [
+        0.2246,
+        0.0983,
+        0.1344
+      ],
+      "shadow_hex": "#391922"
+    },
+    {
+      "file": "ancient_jar_f0247.png",
+      "video": "ancient_jar",
+      "frame": 247,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.85,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 30.26,
+      "shadow_rgb": [
+        0.1564,
+        0.1143,
+        0.1676
+      ],
+      "shadow_hex": "#271d2a"
+    },
+    {
+      "file": "ancient_jar_f0305.png",
+      "video": "ancient_jar",
+      "frame": 305,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.64,
+      "shadow_area_pct": 25.03,
+      "shadow_edge_grad": 32.68,
+      "shadow_rgb": [
+        0.1534,
+        0.1087,
+        0.1652
+      ],
+      "shadow_hex": "#271b2a"
+    },
+    {
+      "file": "ancient_jar_f0363.png",
+      "video": "ancient_jar",
+      "frame": 363,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.63,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 12.5,
+      "shadow_rgb": [
+        0.2144,
+        0.168,
+        0.2019
+      ],
+      "shadow_hex": "#362a33"
+    },
+    {
+      "file": "ancient_jar_f0421.png",
+      "video": "ancient_jar",
+      "frame": 421,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.27,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 89.21,
+      "shadow_rgb": [
+        0.3488,
+        0.175,
+        0.2545
+      ],
+      "shadow_hex": "#582c40"
+    },
+    {
+      "file": "ancient_jar_f0479.png",
+      "video": "ancient_jar",
+      "frame": 479,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.33,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 169.97,
+      "shadow_rgb": [
+        0.3877,
+        0.252,
+        0.277
+      ],
+      "shadow_hex": "#624046"
+    },
+    {
+      "file": "ancient_jar_f0537.png",
+      "video": "ancient_jar",
+      "frame": 537,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.25,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 44.02,
+      "shadow_rgb": [
+        0.2662,
+        0.1966,
+        0.2826
+      ],
+      "shadow_hex": "#433248"
+    },
+    {
+      "file": "ancient_jar_f0595.png",
+      "video": "ancient_jar",
+      "frame": 595,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.55,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 47.08,
+      "shadow_rgb": [
+        0.1885,
+        0.1527,
+        0.2362
+      ],
+      "shadow_hex": "#30263c"
+    },
+    {
+      "file": "ancient_jar_f0653.png",
+      "video": "ancient_jar",
+      "frame": 653,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.48,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 27.46,
+      "shadow_rgb": [
+        0.2022,
+        0.1119,
+        0.1507
+      ],
+      "shadow_hex": "#331c26"
+    },
+    {
+      "file": "ancient_jar_f0711.png",
+      "video": "ancient_jar",
+      "frame": 711,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.88,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 32.0,
+      "shadow_rgb": [
+        0.2073,
+        0.1323,
+        0.1619
+      ],
+      "shadow_hex": "#342129"
+    },
+    {
+      "file": "ancient_jar_f0769.png",
+      "video": "ancient_jar",
+      "frame": 769,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 3.06,
+      "shadow_area_pct": 25.03,
+      "shadow_edge_grad": 25.88,
+      "shadow_rgb": [
+        0.1954,
+        0.0901,
+        0.1161
+      ],
+      "shadow_hex": "#31161d"
+    },
+    {
+      "file": "ancient_jar_f0827.png",
+      "video": "ancient_jar",
+      "frame": 827,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.3,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 85.8,
+      "shadow_rgb": [
+        0.432,
+        0.3051,
+        0.271
+      ],
+      "shadow_hex": "#6e4d45"
+    },
+    {
+      "file": "ancient_jar_f0885.png",
+      "video": "ancient_jar",
+      "frame": 885,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.19,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 84.75,
+      "shadow_rgb": [
+        0.4538,
+        0.3134,
+        0.2826
+      ],
+      "shadow_hex": "#734f48"
+    },
+    {
+      "file": "ancient_jar_f0943.png",
+      "video": "ancient_jar",
+      "frame": 943,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 14.88,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 32.51,
+      "shadow_rgb": [
+        0.1698,
+        0.0478,
+        0.1394
+      ],
+      "shadow_hex": "#2b0c23"
+    },
+    {
+      "file": "ancient_jar_f1001.png",
+      "video": "ancient_jar",
+      "frame": 1001,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.78,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 40.75,
+      "shadow_rgb": [
+        0.1452,
+        0.1325,
+        0.2978
+      ],
+      "shadow_hex": "#25214b"
+    },
+    {
+      "file": "ancient_jar_f1059.png",
+      "video": "ancient_jar",
+      "frame": 1059,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.89,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 33.63,
+      "shadow_rgb": [
+        0.1291,
+        0.1504,
+        0.3247
+      ],
+      "shadow_hex": "#202652"
+    },
+    {
+      "file": "ancient_jar_f1117.png",
+      "video": "ancient_jar",
+      "frame": 1117,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.28,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 34.05,
+      "shadow_rgb": [
+        0.1593,
+        0.182,
+        0.3652
+      ],
+      "shadow_hex": "#282e5d"
+    },
+    {
+      "file": "ancient_jar_f1175.png",
+      "video": "ancient_jar",
+      "frame": 1175,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.8,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 63.32,
+      "shadow_rgb": [
+        0.1777,
+        0.1345,
+        0.2555
+      ],
+      "shadow_hex": "#2d2241"
+    },
+    {
+      "file": "ancient_jar_f1233.png",
+      "video": "ancient_jar",
+      "frame": 1233,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.24,
+      "shadow_area_pct": 24.93,
+      "shadow_edge_grad": 47.07,
+      "shadow_rgb": [
+        0.1759,
+        0.1603,
+        0.3343
+      ],
+      "shadow_hex": "#2c2855"
+    },
+    {
+      "file": "ancient_jar_f1291.png",
+      "video": "ancient_jar",
+      "frame": 1291,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.78,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 40.88,
+      "shadow_rgb": [
+        0.1675,
+        0.1602,
+        0.3403
+      ],
+      "shadow_hex": "#2a2856"
+    },
+    {
+      "file": "ancient_jar_f1349.png",
+      "video": "ancient_jar",
+      "frame": 1349,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.49,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 40.21,
+      "shadow_rgb": [
+        0.155,
+        0.1669,
+        0.4011
+      ],
+      "shadow_hex": "#272a66"
+    },
+    {
+      "file": "ancient_jar_f1407.png",
+      "video": "ancient_jar",
+      "frame": 1407,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.42,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 80.24,
+      "shadow_rgb": [
+        0.3986,
+        0.3271,
+        0.2476
+      ],
+      "shadow_hex": "#65533f"
+    },
+    {
+      "file": "ancient_jar_f1465.png",
+      "video": "ancient_jar",
+      "frame": 1465,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.22,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 19.9,
+      "shadow_rgb": [
+        0.4915,
+        0.3761,
+        0.3125
+      ],
+      "shadow_hex": "#7d5f4f"
+    },
+    {
+      "file": "ancient_jar_f1523.png",
+      "video": "ancient_jar",
+      "frame": 1523,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.19,
+      "shadow_area_pct": 24.5,
+      "shadow_edge_grad": 19.38,
+      "shadow_rgb": [
+        0.2332,
+        0.2084,
+        0.2482
+      ],
+      "shadow_hex": "#3b353f"
+    },
+    {
+      "file": "ancient_jar_f1581.png",
+      "video": "ancient_jar",
+      "frame": 1581,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.49,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 27.08,
+      "shadow_rgb": [
+        0.2113,
+        0.1956,
+        0.2357
+      ],
+      "shadow_hex": "#35313c"
+    },
+    {
+      "file": "ancient_jar_f1639.png",
+      "video": "ancient_jar",
+      "frame": 1639,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.18,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 17.7,
+      "shadow_rgb": [
+        0.2261,
+        0.2149,
+        0.2564
+      ],
+      "shadow_hex": "#393641"
+    },
+    {
+      "file": "ancient_jar_f1697.png",
+      "video": "ancient_jar",
+      "frame": 1697,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.94,
+      "shadow_area_pct": 24.81,
+      "shadow_edge_grad": 20.51,
+      "shadow_rgb": [
+        0.3982,
+        0.2862,
+        0.2221
+      ],
+      "shadow_hex": "#654838"
+    },
+    {
+      "file": "ancient_jar_f1755.png",
+      "video": "ancient_jar",
+      "frame": 1755,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.14,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 10.8,
+      "shadow_rgb": [
+        0.6807,
+        0.5067,
+        0.561
+      ],
+      "shadow_hex": "#ad818f"
+    },
+    {
+      "file": "ancient_jar_f1813.png",
+      "video": "ancient_jar",
+      "frame": 1813,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.16,
+      "shadow_area_pct": 25.28,
+      "shadow_edge_grad": 52.99,
+      "shadow_rgb": [
+        0.3436,
+        0.3153,
+        0.2221
+      ],
+      "shadow_hex": "#575038"
+    },
+    {
+      "file": "ancient_jar_f1871.png",
+      "video": "ancient_jar",
+      "frame": 1871,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.42,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 72.19,
+      "shadow_rgb": [
+        0.3864,
+        0.2163,
+        0.3566
+      ],
+      "shadow_hex": "#62375a"
+    },
+    {
+      "file": "ancient_jar_f1930.png",
+      "video": "ancient_jar",
+      "frame": 1930,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.54,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 70.38,
+      "shadow_rgb": [
+        0.2659,
+        0.0959,
+        0.3005
+      ],
+      "shadow_hex": "#43184c"
+    },
+    {
+      "file": "gambling_law_f0015.png",
+      "video": "gambling_law",
+      "frame": 15,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 18.28,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 18.04,
+      "shadow_rgb": [
+        0.0762,
+        0.0537,
+        0.1628
+      ],
+      "shadow_hex": "#130d29"
+    },
+    {
+      "file": "gambling_law_f0055.png",
+      "video": "gambling_law",
+      "frame": 55,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 4.9,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 16.76,
+      "shadow_rgb": [
+        0.1304,
+        0.0779,
+        0.1989
+      ],
+      "shadow_hex": "#211332"
+    },
+    {
+      "file": "gambling_law_f0095.png",
+      "video": "gambling_law",
+      "frame": 95,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 10.88,
+      "shadow_area_pct": 24.95,
+      "shadow_edge_grad": 10.18,
+      "shadow_rgb": [
+        0.0493,
+        0.0761,
+        0.1937
+      ],
+      "shadow_hex": "#0c1331"
+    },
+    {
+      "file": "gambling_law_f0135.png",
+      "video": "gambling_law",
+      "frame": 135,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 12.58,
+      "shadow_area_pct": 25.15,
+      "shadow_edge_grad": 13.37,
+      "shadow_rgb": [
+        0.0421,
+        0.0722,
+        0.1819
+      ],
+      "shadow_hex": "#0a122e"
+    },
+    {
+      "file": "gambling_law_f0175.png",
+      "video": "gambling_law",
+      "frame": 175,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 4.08,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 55.14,
+      "shadow_rgb": [
+        0.2625,
+        0.0753,
+        0.0771
+      ],
+      "shadow_hex": "#421313"
+    },
+    {
+      "file": "gambling_law_f0215.png",
+      "video": "gambling_law",
+      "frame": 215,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 12.5,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 37.22,
+      "shadow_rgb": [
+        0.201,
+        0.0398,
+        0.0537
+      ],
+      "shadow_hex": "#330a0d"
+    },
+    {
+      "file": "gambling_law_f0255.png",
+      "video": "gambling_law",
+      "frame": 255,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 18.22,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 32.69,
+      "shadow_rgb": [
+        0.1881,
+        0.0312,
+        0.0377
+      ],
+      "shadow_hex": "#2f0709"
+    },
+    {
+      "file": "gambling_law_f0295.png",
+      "video": "gambling_law",
+      "frame": 295,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 10.44,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 32.5,
+      "shadow_rgb": [
+        0.2,
+        0.0564,
+        0.0636
+      ],
+      "shadow_hex": "#330e10"
+    },
+    {
+      "file": "gambling_law_f0335.png",
+      "video": "gambling_law",
+      "frame": 335,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 17.59,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 14.31,
+      "shadow_rgb": [
+        0.0858,
+        0.0472,
+        0.1741
+      ],
+      "shadow_hex": "#150c2c"
+    },
+    {
+      "file": "gambling_law_f0375.png",
+      "video": "gambling_law",
+      "frame": 375,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 14.94,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 13.79,
+      "shadow_rgb": [
+        0.0723,
+        0.0566,
+        0.164
+      ],
+      "shadow_hex": "#120e29"
+    },
+    {
+      "file": "gambling_law_f0415.png",
+      "video": "gambling_law",
+      "frame": 415,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 3.09,
+      "shadow_area_pct": 25.06,
+      "shadow_edge_grad": 15.69,
+      "shadow_rgb": [
+        0.1362,
+        0.1001,
+        0.1529
+      ],
+      "shadow_hex": "#221926"
+    },
+    {
+      "file": "gambling_law_f0455.png",
+      "video": "gambling_law",
+      "frame": 455,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 25.15,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 23.09,
+      "shadow_rgb": [
+        0.1432,
+        0.0278,
+        0.0396
+      ],
+      "shadow_hex": "#24070a"
+    },
+    {
+      "file": "gambling_law_f0495.png",
+      "video": "gambling_law",
+      "frame": 495,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.44,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 37.94,
+      "shadow_rgb": [
+        0.3004,
+        0.0916,
+        0.0869
+      ],
+      "shadow_hex": "#4c1716"
+    },
+    {
+      "file": "gambling_law_f0535.png",
+      "video": "gambling_law",
+      "frame": 535,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.38,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 62.81,
+      "shadow_rgb": [
+        0.3358,
+        0.1035,
+        0.0807
+      ],
+      "shadow_hex": "#551a14"
+    },
+    {
+      "file": "gambling_law_f0575.png",
+      "video": "gambling_law",
+      "frame": 575,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.43,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 66.77,
+      "shadow_rgb": [
+        0.3544,
+        0.1484,
+        0.1031
+      ],
+      "shadow_hex": "#5a251a"
+    },
+    {
+      "file": "gambling_law_f0615.png",
+      "video": "gambling_law",
+      "frame": 615,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.59,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 65.79,
+      "shadow_rgb": [
+        0.3466,
+        0.1542,
+        0.1139
+      ],
+      "shadow_hex": "#58271d"
+    },
+    {
+      "file": "gambling_law_f0655.png",
+      "video": "gambling_law",
+      "frame": 655,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.56,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 60.63,
+      "shadow_rgb": [
+        0.3326,
+        0.1513,
+        0.1082
+      ],
+      "shadow_hex": "#54261b"
+    },
+    {
+      "file": "gambling_law_f0695.png",
+      "video": "gambling_law",
+      "frame": 695,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.5,
+      "shadow_area_pct": 24.96,
+      "shadow_edge_grad": 50.19,
+      "shadow_rgb": [
+        0.3153,
+        0.1511,
+        0.1119
+      ],
+      "shadow_hex": "#50261c"
+    },
+    {
+      "file": "gambling_law_f0735.png",
+      "video": "gambling_law",
+      "frame": 735,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 8.26,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 68.88,
+      "shadow_rgb": [
+        0.2705,
+        0.0537,
+        0.0602
+      ],
+      "shadow_hex": "#440d0f"
+    },
+    {
+      "file": "gambling_law_f0775.png",
+      "video": "gambling_law",
+      "frame": 775,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.12,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 48.74,
+      "shadow_rgb": [
+        0.2208,
+        0.1447,
+        0.2521
+      ],
+      "shadow_hex": "#382440"
+    },
+    {
+      "file": "gambling_law_f0815.png",
+      "video": "gambling_law",
+      "frame": 815,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 7.71,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 18.11,
+      "shadow_rgb": [
+        0.1086,
+        0.069,
+        0.2144
+      ],
+      "shadow_hex": "#1b1136"
+    },
+    {
+      "file": "gambling_law_f0855.png",
+      "video": "gambling_law",
+      "frame": 855,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 8.39,
+      "shadow_area_pct": 25.03,
+      "shadow_edge_grad": 17.48,
+      "shadow_rgb": [
+        0.1032,
+        0.0707,
+        0.1882
+      ],
+      "shadow_hex": "#1a122f"
+    },
+    {
+      "file": "gambling_law_f0895.png",
+      "video": "gambling_law",
+      "frame": 895,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 9.88,
+      "shadow_area_pct": 24.8,
+      "shadow_edge_grad": 24.01,
+      "shadow_rgb": [
+        0.1108,
+        0.0697,
+        0.1947
+      ],
+      "shadow_hex": "#1c1131"
+    },
+    {
+      "file": "gambling_law_f0935.png",
+      "video": "gambling_law",
+      "frame": 935,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 11.57,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 18.27,
+      "shadow_rgb": [
+        0.0977,
+        0.0677,
+        0.17
+      ],
+      "shadow_hex": "#18112b"
+    },
+    {
+      "file": "gambling_law_f0975.png",
+      "video": "gambling_law",
+      "frame": 975,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 7.03,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 8.2,
+      "shadow_rgb": [
+        0.0957,
+        0.085,
+        0.1907
+      ],
+      "shadow_hex": "#181530"
+    },
+    {
+      "file": "gambling_law_f1015.png",
+      "video": "gambling_law",
+      "frame": 1015,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 8.26,
+      "shadow_area_pct": 24.9,
+      "shadow_edge_grad": 11.09,
+      "shadow_rgb": [
+        0.0964,
+        0.0811,
+        0.1752
+      ],
+      "shadow_hex": "#18142c"
+    },
+    {
+      "file": "gambling_law_f1055.png",
+      "video": "gambling_law",
+      "frame": 1055,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 9.48,
+      "shadow_area_pct": 24.87,
+      "shadow_edge_grad": 11.3,
+      "shadow_rgb": [
+        0.0949,
+        0.0775,
+        0.1623
+      ],
+      "shadow_hex": "#181329"
+    },
+    {
+      "file": "gambling_law_f1095.png",
+      "video": "gambling_law",
+      "frame": 1095,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 9.47,
+      "shadow_area_pct": 25.1,
+      "shadow_edge_grad": 12.22,
+      "shadow_rgb": [
+        0.0948,
+        0.0802,
+        0.1642
+      ],
+      "shadow_hex": "#181429"
+    },
+    {
+      "file": "gambling_law_f1135.png",
+      "video": "gambling_law",
+      "frame": 1135,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 13.88,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 10.74,
+      "shadow_rgb": [
+        0.0737,
+        0.0674,
+        0.1983
+      ],
+      "shadow_hex": "#121132"
+    },
+    {
+      "file": "gambling_law_f1175.png",
+      "video": "gambling_law",
+      "frame": 1175,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 10.48,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 12.03,
+      "shadow_rgb": [
+        0.0834,
+        0.0707,
+        0.2003
+      ],
+      "shadow_hex": "#151233"
+    },
+    {
+      "file": "gambling_law_f1215.png",
+      "video": "gambling_law",
+      "frame": 1215,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 7.9,
+      "shadow_area_pct": 25.04,
+      "shadow_edge_grad": 12.68,
+      "shadow_rgb": [
+        0.0978,
+        0.0744,
+        0.1923
+      ],
+      "shadow_hex": "#181231"
+    },
+    {
+      "file": "gambling_law_f1255.png",
+      "video": "gambling_law",
+      "frame": 1255,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 8.53,
+      "shadow_area_pct": 24.83,
+      "shadow_edge_grad": 7.47,
+      "shadow_rgb": [
+        0.0888,
+        0.0813,
+        0.2036
+      ],
+      "shadow_hex": "#161433"
+    },
+    {
+      "file": "gambling_law_f1295.png",
+      "video": "gambling_law",
+      "frame": 1295,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 11.05,
+      "shadow_area_pct": 24.9,
+      "shadow_edge_grad": 7.74,
+      "shadow_rgb": [
+        0.0765,
+        0.0646,
+        0.2132
+      ],
+      "shadow_hex": "#131036"
+    },
+    {
+      "file": "gambling_law_f1336.png",
+      "video": "gambling_law",
+      "frame": 1336,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 10.89,
+      "shadow_area_pct": 24.96,
+      "shadow_edge_grad": 22.83,
+      "shadow_rgb": [
+        0.0852,
+        0.0644,
+        0.2068
+      ],
+      "shadow_hex": "#151034"
+    },
+    {
+      "file": "grave_bell_f0015.png",
+      "video": "grave_bell",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.47,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 37.87,
+      "shadow_rgb": [
+        0.3639,
+        0.1567,
+        0.1156
+      ],
+      "shadow_hex": "#5c271d"
+    },
+    {
+      "file": "grave_bell_f0068.png",
+      "video": "grave_bell",
+      "frame": 68,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.59,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 28.38,
+      "shadow_rgb": [
+        0.3144,
+        0.1382,
+        0.0941
+      ],
+      "shadow_hex": "#502317"
+    },
+    {
+      "file": "grave_bell_f0121.png",
+      "video": "grave_bell",
+      "frame": 121,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.4,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 53.23,
+      "shadow_rgb": [
+        0.2296,
+        0.1326,
+        0.1995
+      ],
+      "shadow_hex": "#3a2132"
+    },
+    {
+      "file": "grave_bell_f0174.png",
+      "video": "grave_bell",
+      "frame": 174,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 3.59,
+      "shadow_area_pct": 25.09,
+      "shadow_edge_grad": 31.47,
+      "shadow_rgb": [
+        0.1474,
+        0.1339,
+        0.2195
+      ],
+      "shadow_hex": "#252237"
+    },
+    {
+      "file": "grave_bell_f0227.png",
+      "video": "grave_bell",
+      "frame": 227,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 4.7,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 35.71,
+      "shadow_rgb": [
+        0.1347,
+        0.1327,
+        0.2193
+      ],
+      "shadow_hex": "#222137"
+    },
+    {
+      "file": "grave_bell_f0280.png",
+      "video": "grave_bell",
+      "frame": 280,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.95,
+      "shadow_area_pct": 24.89,
+      "shadow_edge_grad": 36.89,
+      "shadow_rgb": [
+        0.1565,
+        0.1302,
+        0.2107
+      ],
+      "shadow_hex": "#272135"
+    },
+    {
+      "file": "grave_bell_f0334.png",
+      "video": "grave_bell",
+      "frame": 334,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.9,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 24.64,
+      "shadow_rgb": [
+        0.052,
+        0.0804,
+        0.3301
+      ],
+      "shadow_hex": "#0d1454"
+    },
+    {
+      "file": "grave_bell_f0387.png",
+      "video": "grave_bell",
+      "frame": 387,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.88,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 18.49,
+      "shadow_rgb": [
+        0.0514,
+        0.0952,
+        0.399
+      ],
+      "shadow_hex": "#0d1865"
+    },
+    {
+      "file": "grave_bell_f0440.png",
+      "video": "grave_bell",
+      "frame": 440,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 11.51,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 22.72,
+      "shadow_rgb": [
+        0.1133,
+        0.0652,
+        0.1616
+      ],
+      "shadow_hex": "#1c1029"
+    },
+    {
+      "file": "grave_bell_f0493.png",
+      "video": "grave_bell",
+      "frame": 493,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 5.15,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 28.38,
+      "shadow_rgb": [
+        0.1447,
+        0.087,
+        0.195
+      ],
+      "shadow_hex": "#241631"
+    },
+    {
+      "file": "grave_bell_f0546.png",
+      "video": "grave_bell",
+      "frame": 546,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.24,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 40.54,
+      "shadow_rgb": [
+        0.0869,
+        0.1773,
+        0.5592
+      ],
+      "shadow_hex": "#162d8e"
+    },
+    {
+      "file": "grave_bell_f0600.png",
+      "video": "grave_bell",
+      "frame": 600,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.27,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 50.21,
+      "shadow_rgb": [
+        0.3687,
+        0.1602,
+        0.2234
+      ],
+      "shadow_hex": "#5e2838"
+    },
+    {
+      "file": "grave_bell_f0653.png",
+      "video": "grave_bell",
+      "frame": 653,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.39,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 52.2,
+      "shadow_rgb": [
+        0.3616,
+        0.1629,
+        0.2383
+      ],
+      "shadow_hex": "#5c293c"
+    },
+    {
+      "file": "grave_bell_f0706.png",
+      "video": "grave_bell",
+      "frame": 706,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.07,
+      "shadow_area_pct": 25.04,
+      "shadow_edge_grad": 13.87,
+      "shadow_rgb": [
+        0.0758,
+        0.1354,
+        0.4657
+      ],
+      "shadow_hex": "#132276"
+    },
+    {
+      "file": "grave_bell_f0759.png",
+      "video": "grave_bell",
+      "frame": 759,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.22,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 48.1,
+      "shadow_rgb": [
+        0.2671,
+        0.2056,
+        0.3677
+      ],
+      "shadow_hex": "#44345d"
+    },
+    {
+      "file": "grave_bell_f0812.png",
+      "video": "grave_bell",
+      "frame": 812,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.23,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 61.41,
+      "shadow_rgb": [
+        0.2872,
+        0.2128,
+        0.3759
+      ],
+      "shadow_hex": "#49365f"
+    },
+    {
+      "file": "grave_bell_f0865.png",
+      "video": "grave_bell",
+      "frame": 865,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 30.24,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 20.59,
+      "shadow_rgb": [
+        0.0294,
+        0.0343,
+        0.2138
+      ],
+      "shadow_hex": "#070836"
+    },
+    {
+      "file": "grave_bell_f0919.png",
+      "video": "grave_bell",
+      "frame": 919,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 19.78,
+      "shadow_area_pct": 23.72,
+      "shadow_edge_grad": 9.58,
+      "shadow_rgb": [
+        0.0905,
+        0.0461,
+        0.1776
+      ],
+      "shadow_hex": "#170b2d"
+    },
+    {
+      "file": "grave_bell_f0972.png",
+      "video": "grave_bell",
+      "frame": 972,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 10.7,
+      "shadow_area_pct": 24.97,
+      "shadow_edge_grad": 13.96,
+      "shadow_rgb": [
+        0.137,
+        0.0556,
+        0.1945
+      ],
+      "shadow_hex": "#220e31"
+    },
+    {
+      "file": "grave_bell_f1025.png",
+      "video": "grave_bell",
+      "frame": 1025,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 12.43,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 15.15,
+      "shadow_rgb": [
+        0.1326,
+        0.0547,
+        0.1882
+      ],
+      "shadow_hex": "#210d2f"
+    },
+    {
+      "file": "grave_bell_f1078.png",
+      "video": "grave_bell",
+      "frame": 1078,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 9.41,
+      "shadow_area_pct": 24.93,
+      "shadow_edge_grad": 15.79,
+      "shadow_rgb": [
+        0.1267,
+        0.0614,
+        0.1775
+      ],
+      "shadow_hex": "#200f2d"
+    },
+    {
+      "file": "grave_bell_f1131.png",
+      "video": "grave_bell",
+      "frame": 1131,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.11,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 24.98,
+      "shadow_rgb": [
+        0.2294,
+        0.1374,
+        0.1602
+      ],
+      "shadow_hex": "#3a2328"
+    },
+    {
+      "file": "grave_bell_f1185.png",
+      "video": "grave_bell",
+      "frame": 1185,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.8,
+      "shadow_area_pct": 25.06,
+      "shadow_edge_grad": 47.89,
+      "shadow_rgb": [
+        0.271,
+        0.3113,
+        0.2988
+      ],
+      "shadow_hex": "#454f4c"
+    },
+    {
+      "file": "grave_bell_f1238.png",
+      "video": "grave_bell",
+      "frame": 1238,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.27,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 39.67,
+      "shadow_rgb": [
+        0.3327,
+        0.1861,
+        0.1403
+      ],
+      "shadow_hex": "#542f23"
+    },
+    {
+      "file": "grave_bell_f1291.png",
+      "video": "grave_bell",
+      "frame": 1291,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.01,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 34.25,
+      "shadow_rgb": [
+        0.3339,
+        0.1474,
+        0.2236
+      ],
+      "shadow_hex": "#552539"
+    },
+    {
+      "file": "grave_bell_f1344.png",
+      "video": "grave_bell",
+      "frame": 1344,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.41,
+      "shadow_area_pct": 25.08,
+      "shadow_edge_grad": 39.91,
+      "shadow_rgb": [
+        0.2769,
+        0.1206,
+        0.2076
+      ],
+      "shadow_hex": "#461e34"
+    },
+    {
+      "file": "grave_bell_f1397.png",
+      "video": "grave_bell",
+      "frame": 1397,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 27.65,
+      "shadow_area_pct": 24.57,
+      "shadow_edge_grad": 7.54,
+      "shadow_rgb": [
+        0.0934,
+        0.0438,
+        0.16
+      ],
+      "shadow_hex": "#170b28"
+    },
+    {
+      "file": "grave_bell_f1450.png",
+      "video": "grave_bell",
+      "frame": 1450,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 12.0,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 13.77,
+      "shadow_rgb": [
+        0.1357,
+        0.0525,
+        0.2043
+      ],
+      "shadow_hex": "#220d34"
+    },
+    {
+      "file": "grave_bell_f1504.png",
+      "video": "grave_bell",
+      "frame": 1504,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 10.71,
+      "shadow_area_pct": 25.05,
+      "shadow_edge_grad": 12.41,
+      "shadow_rgb": [
+        0.1268,
+        0.0551,
+        0.2171
+      ],
+      "shadow_hex": "#200e37"
+    },
+    {
+      "file": "grave_bell_f1557.png",
+      "video": "grave_bell",
+      "frame": 1557,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 3.63,
+      "shadow_area_pct": 25.06,
+      "shadow_edge_grad": 10.16,
+      "shadow_rgb": [
+        0.1527,
+        0.076,
+        0.2508
+      ],
+      "shadow_hex": "#26133f"
+    },
+    {
+      "file": "grave_bell_f1610.png",
+      "video": "grave_bell",
+      "frame": 1610,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.52,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 35.67,
+      "shadow_rgb": [
+        0.4558,
+        0.3031,
+        0.4172
+      ],
+      "shadow_hex": "#744d6a"
+    },
+    {
+      "file": "grave_bell_f1663.png",
+      "video": "grave_bell",
+      "frame": 1663,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.56,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 29.71,
+      "shadow_rgb": [
+        0.5493,
+        0.36,
+        0.4769
+      ],
+      "shadow_hex": "#8c5b79"
+    },
+    {
+      "file": "grave_bell_f1716.png",
+      "video": "grave_bell",
+      "frame": 1716,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.42,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 21.45,
+      "shadow_rgb": [
+        0.5666,
+        0.3766,
+        0.4171
+      ],
+      "shadow_hex": "#90606a"
+    },
+    {
+      "file": "grave_bell_f1770.png",
+      "video": "grave_bell",
+      "frame": 1770,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.38,
+      "shadow_area_pct": 24.49,
+      "shadow_edge_grad": 23.12,
+      "shadow_rgb": [
+        0.3663,
+        0.2378,
+        0.4266
+      ],
+      "shadow_hex": "#5d3c6c"
+    },
+    {
+      "file": "idea_zone_f0015.png",
+      "video": "idea_zone",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 9.88,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 12.89,
+      "shadow_rgb": [
+        0.1033,
+        0.0762,
+        0.0681
+      ],
+      "shadow_hex": "#1a1311"
+    },
+    {
+      "file": "idea_zone_f0049.png",
+      "video": "idea_zone",
+      "frame": 49,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 21.84,
+      "shadow_area_pct": 25.05,
+      "shadow_edge_grad": 12.92,
+      "shadow_rgb": [
+        0.0614,
+        0.0451,
+        0.0462
+      ],
+      "shadow_hex": "#0f0b0b"
+    },
+    {
+      "file": "idea_zone_f0084.png",
+      "video": "idea_zone",
+      "frame": 84,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 14.72,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 13.9,
+      "shadow_rgb": [
+        0.086,
+        0.0649,
+        0.0599
+      ],
+      "shadow_hex": "#15100f"
+    },
+    {
+      "file": "idea_zone_f0118.png",
+      "video": "idea_zone",
+      "frame": 118,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.14,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 8.3,
+      "shadow_rgb": [
+        0.1794,
+        0.1472,
+        0.1291
+      ],
+      "shadow_hex": "#2d2520"
+    },
+    {
+      "file": "idea_zone_f0153.png",
+      "video": "idea_zone",
+      "frame": 153,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 13.69,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 12.5,
+      "shadow_rgb": [
+        0.0996,
+        0.0687,
+        0.0567
+      ],
+      "shadow_hex": "#19110e"
+    },
+    {
+      "file": "idea_zone_f0188.png",
+      "video": "idea_zone",
+      "frame": 188,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 11.63,
+      "shadow_area_pct": 24.92,
+      "shadow_edge_grad": 13.03,
+      "shadow_rgb": [
+        0.1004,
+        0.0725,
+        0.063
+      ],
+      "shadow_hex": "#191210"
+    },
+    {
+      "file": "idea_zone_f0222.png",
+      "video": "idea_zone",
+      "frame": 222,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 15.35,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 12.81,
+      "shadow_rgb": [
+        0.0877,
+        0.0629,
+        0.0575
+      ],
+      "shadow_hex": "#16100e"
+    },
+    {
+      "file": "idea_zone_f0257.png",
+      "video": "idea_zone",
+      "frame": 257,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 14.43,
+      "shadow_area_pct": 25.03,
+      "shadow_edge_grad": 13.32,
+      "shadow_rgb": [
+        0.0893,
+        0.0665,
+        0.0606
+      ],
+      "shadow_hex": "#16100f"
+    },
+    {
+      "file": "idea_zone_f0291.png",
+      "video": "idea_zone",
+      "frame": 291,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 6.26,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 13.3,
+      "shadow_rgb": [
+        0.1155,
+        0.082,
+        0.0718
+      ],
+      "shadow_hex": "#1d1412"
+    },
+    {
+      "file": "idea_zone_f0326.png",
+      "video": "idea_zone",
+      "frame": 326,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 21.79,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 10.39,
+      "shadow_rgb": [
+        0.0746,
+        0.0374,
+        0.052
+      ],
+      "shadow_hex": "#13090d"
+    },
+    {
+      "file": "idea_zone_f0361.png",
+      "video": "idea_zone",
+      "frame": 361,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 64.01,
+      "shadow_area_pct": 19.73,
+      "shadow_edge_grad": 0.88,
+      "shadow_rgb": [
+        0.0477,
+        0.022,
+        0.0424
+      ],
+      "shadow_hex": "#0c050a"
+    },
+    {
+      "file": "idea_zone_f0395.png",
+      "video": "idea_zone",
+      "frame": 395,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 47.72,
+      "shadow_area_pct": 25.09,
+      "shadow_edge_grad": 5.5,
+      "shadow_rgb": [
+        0.0239,
+        0.0128,
+        0.0284
+      ],
+      "shadow_hex": "#060307"
+    },
+    {
+      "file": "idea_zone_f0430.png",
+      "video": "idea_zone",
+      "frame": 430,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 45.72,
+      "shadow_area_pct": 24.52,
+      "shadow_edge_grad": 6.22,
+      "shadow_rgb": [
+        0.0276,
+        0.015,
+        0.0305
+      ],
+      "shadow_hex": "#070307"
+    },
+    {
+      "file": "idea_zone_f0464.png",
+      "video": "idea_zone",
+      "frame": 464,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 44.35,
+      "shadow_area_pct": 21.7,
+      "shadow_edge_grad": 5.84,
+      "shadow_rgb": [
+        0.0304,
+        0.0168,
+        0.0326
+      ],
+      "shadow_hex": "#070408"
+    },
+    {
+      "file": "idea_zone_f0499.png",
+      "video": "idea_zone",
+      "frame": 499,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 44.16,
+      "shadow_area_pct": 21.24,
+      "shadow_edge_grad": 6.54,
+      "shadow_rgb": [
+        0.0307,
+        0.017,
+        0.0327
+      ],
+      "shadow_hex": "#070408"
+    },
+    {
+      "file": "idea_zone_f0534.png",
+      "video": "idea_zone",
+      "frame": 534,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 41.47,
+      "shadow_area_pct": 24.97,
+      "shadow_edge_grad": 8.91,
+      "shadow_rgb": [
+        0.0329,
+        0.0194,
+        0.0347
+      ],
+      "shadow_hex": "#080408"
+    },
+    {
+      "file": "idea_zone_f0568.png",
+      "video": "idea_zone",
+      "frame": 568,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 6.33,
+      "shadow_area_pct": 24.96,
+      "shadow_edge_grad": 9.74,
+      "shadow_rgb": [
+        0.1181,
+        0.0842,
+        0.077
+      ],
+      "shadow_hex": "#1e1513"
+    },
+    {
+      "file": "idea_zone_f0603.png",
+      "video": "idea_zone",
+      "frame": 603,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.71,
+      "shadow_area_pct": 25.07,
+      "shadow_edge_grad": 6.6,
+      "shadow_rgb": [
+        0.1587,
+        0.1093,
+        0.0943
+      ],
+      "shadow_hex": "#281b18"
+    },
+    {
+      "file": "idea_zone_f0637.png",
+      "video": "idea_zone",
+      "frame": 637,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 17.89,
+      "shadow_area_pct": 25.18,
+      "shadow_edge_grad": 12.99,
+      "shadow_rgb": [
+        0.1169,
+        0.0466,
+        0.0225
+      ],
+      "shadow_hex": "#1d0b05"
+    },
+    {
+      "file": "idea_zone_f0672.png",
+      "video": "idea_zone",
+      "frame": 672,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 29.86,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 12.79,
+      "shadow_rgb": [
+        0.0933,
+        0.0275,
+        0.0108
+      ],
+      "shadow_hex": "#170702"
+    },
+    {
+      "file": "idea_zone_f0707.png",
+      "video": "idea_zone",
+      "frame": 707,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 25.52,
+      "shadow_area_pct": 24.79,
+      "shadow_edge_grad": 14.46,
+      "shadow_rgb": [
+        0.0968,
+        0.0309,
+        0.0133
+      ],
+      "shadow_hex": "#180703"
+    },
+    {
+      "file": "idea_zone_f0741.png",
+      "video": "idea_zone",
+      "frame": 741,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 33.15,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 5.32,
+      "shadow_rgb": [
+        0.027,
+        0.0368,
+        0.0919
+      ],
+      "shadow_hex": "#060917"
+    },
+    {
+      "file": "idea_zone_f0776.png",
+      "video": "idea_zone",
+      "frame": 776,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 29.61,
+      "shadow_area_pct": 25.07,
+      "shadow_edge_grad": 15.52,
+      "shadow_rgb": [
+        0.0159,
+        0.0335,
+        0.0924
+      ],
+      "shadow_hex": "#040817"
+    },
+    {
+      "file": "idea_zone_f0810.png",
+      "video": "idea_zone",
+      "frame": 810,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.28,
+      "shadow_area_pct": 25.04,
+      "shadow_edge_grad": 20.87,
+      "shadow_rgb": [
+        0.13,
+        0.1718,
+        0.3123
+      ],
+      "shadow_hex": "#212b4f"
+    },
+    {
+      "file": "idea_zone_f0845.png",
+      "video": "idea_zone",
+      "frame": 845,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.53,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 27.32,
+      "shadow_rgb": [
+        0.1382,
+        0.1809,
+        0.2934
+      ],
+      "shadow_hex": "#232e4a"
+    },
+    {
+      "file": "idea_zone_f0880.png",
+      "video": "idea_zone",
+      "frame": 880,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.77,
+      "shadow_area_pct": 25.26,
+      "shadow_edge_grad": 23.61,
+      "shadow_rgb": [
+        0.4255,
+        0.2251,
+        0.1145
+      ],
+      "shadow_hex": "#6c391d"
+    },
+    {
+      "file": "idea_zone_f0914.png",
+      "video": "idea_zone",
+      "frame": 914,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.11,
+      "shadow_area_pct": 25.19,
+      "shadow_edge_grad": 26.23,
+      "shadow_rgb": [
+        0.4195,
+        0.2171,
+        0.109
+      ],
+      "shadow_hex": "#6a371b"
+    },
+    {
+      "file": "idea_zone_f0949.png",
+      "video": "idea_zone",
+      "frame": 949,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 4.2,
+      "shadow_area_pct": 24.96,
+      "shadow_edge_grad": 17.23,
+      "shadow_rgb": [
+        0.1765,
+        0.0726,
+        0.0544
+      ],
+      "shadow_hex": "#2d120d"
+    },
+    {
+      "file": "idea_zone_f0983.png",
+      "video": "idea_zone",
+      "frame": 983,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 34.75,
+      "shadow_area_pct": 23.59,
+      "shadow_edge_grad": 16.54,
+      "shadow_rgb": [
+        0.0459,
+        0.0191,
+        0.0299
+      ],
+      "shadow_hex": "#0b0407"
+    },
+    {
+      "file": "idea_zone_f1018.png",
+      "video": "idea_zone",
+      "frame": 1018,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 43.28,
+      "shadow_area_pct": 24.82,
+      "shadow_edge_grad": 12.1,
+      "shadow_rgb": [
+        0.0488,
+        0.0232,
+        0.0352
+      ],
+      "shadow_hex": "#0c0508"
+    },
+    {
+      "file": "idea_zone_f1053.png",
+      "video": "idea_zone",
+      "frame": 1053,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 4.26,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 17.82,
+      "shadow_rgb": [
+        0.1737,
+        0.0724,
+        0.0526
+      ],
+      "shadow_hex": "#2c120d"
+    },
+    {
+      "file": "idea_zone_f1087.png",
+      "video": "idea_zone",
+      "frame": 1087,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 3.03,
+      "shadow_area_pct": 24.93,
+      "shadow_edge_grad": 21.3,
+      "shadow_rgb": [
+        0.1792,
+        0.0735,
+        0.0634
+      ],
+      "shadow_hex": "#2d1210"
+    },
+    {
+      "file": "idea_zone_f1122.png",
+      "video": "idea_zone",
+      "frame": 1122,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 12.88,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 13.82,
+      "shadow_rgb": [
+        0.0981,
+        0.068,
+        0.066
+      ],
+      "shadow_hex": "#191110"
+    },
+    {
+      "file": "idea_zone_f1157.png",
+      "video": "idea_zone",
+      "frame": 1157,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 23.03,
+      "shadow_area_pct": 25.03,
+      "shadow_edge_grad": 13.25,
+      "shadow_rgb": [
+        0.0614,
+        0.0402,
+        0.0441
+      ],
+      "shadow_hex": "#0f0a0b"
+    },
+    {
+      "file": "japan_job_f0015.png",
+      "video": "japan_job",
+      "frame": 15,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.41,
+      "shadow_area_pct": 25.09,
+      "shadow_edge_grad": 16.8,
+      "shadow_rgb": [
+        0.1442,
+        0.1696,
+        0.2579
+      ],
+      "shadow_hex": "#242b41"
+    },
+    {
+      "file": "japan_job_f0069.png",
+      "video": "japan_job",
+      "frame": 69,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.46,
+      "shadow_area_pct": 25.03,
+      "shadow_edge_grad": 15.22,
+      "shadow_rgb": [
+        0.1262,
+        0.1832,
+        0.2799
+      ],
+      "shadow_hex": "#202e47"
+    },
+    {
+      "file": "japan_job_f0123.png",
+      "video": "japan_job",
+      "frame": 123,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.51,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 18.27,
+      "shadow_rgb": [
+        0.2076,
+        0.101,
+        0.1498
+      ],
+      "shadow_hex": "#341926"
+    },
+    {
+      "file": "japan_job_f0177.png",
+      "video": "japan_job",
+      "frame": 177,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.5,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 48.15,
+      "shadow_rgb": [
+        0.2688,
+        0.3285,
+        0.589
+      ],
+      "shadow_hex": "#445396"
+    },
+    {
+      "file": "japan_job_f0231.png",
+      "video": "japan_job",
+      "frame": 231,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.76,
+      "shadow_area_pct": 24.97,
+      "shadow_edge_grad": 38.49,
+      "shadow_rgb": [
+        0.3324,
+        0.4807,
+        0.6812
+      ],
+      "shadow_hex": "#547aad"
+    },
+    {
+      "file": "japan_job_f0285.png",
+      "video": "japan_job",
+      "frame": 285,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.31,
+      "shadow_area_pct": 24.97,
+      "shadow_edge_grad": 15.97,
+      "shadow_rgb": [
+        0.4403,
+        0.4565,
+        0.3909
+      ],
+      "shadow_hex": "#707463"
+    },
+    {
+      "file": "japan_job_f0339.png",
+      "video": "japan_job",
+      "frame": 339,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 1.05,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 30.03,
+      "shadow_rgb": [
+        0.3249,
+        0.3583,
+        0.4538
+      ],
+      "shadow_hex": "#525b73"
+    },
+    {
+      "file": "japan_job_f0393.png",
+      "video": "japan_job",
+      "frame": 393,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 1.89,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 23.12,
+      "shadow_rgb": [
+        0.2728,
+        0.3319,
+        0.4618
+      ],
+      "shadow_hex": "#455475"
+    },
+    {
+      "file": "japan_job_f0447.png",
+      "video": "japan_job",
+      "frame": 447,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.15,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 123.55,
+      "shadow_rgb": [
+        0.1835,
+        0.1709,
+        0.4768
+      ],
+      "shadow_hex": "#2e2b79"
+    },
+    {
+      "file": "japan_job_f0501.png",
+      "video": "japan_job",
+      "frame": 501,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 4.27,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 54.82,
+      "shadow_rgb": [
+        0.2026,
+        0.2372,
+        0.3841
+      ],
+      "shadow_hex": "#333c61"
+    },
+    {
+      "file": "japan_job_f0555.png",
+      "video": "japan_job",
+      "frame": 555,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.6,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 11.03,
+      "shadow_rgb": [
+        0.33,
+        0.4078,
+        0.575
+      ],
+      "shadow_hex": "#546792"
+    },
+    {
+      "file": "japan_job_f0610.png",
+      "video": "japan_job",
+      "frame": 610,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.61,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 19.16,
+      "shadow_rgb": [
+        0.2974,
+        0.3727,
+        0.5194
+      ],
+      "shadow_hex": "#4b5f84"
+    },
+    {
+      "file": "japan_job_f0664.png",
+      "video": "japan_job",
+      "frame": 664,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.8,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 28.15,
+      "shadow_rgb": [
+        0.1358,
+        0.2295,
+        0.5688
+      ],
+      "shadow_hex": "#223a91"
+    },
+    {
+      "file": "japan_job_f0718.png",
+      "video": "japan_job",
+      "frame": 718,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.5,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 25.95,
+      "shadow_rgb": [
+        0.1466,
+        0.2167,
+        0.5172
+      ],
+      "shadow_hex": "#253783"
+    },
+    {
+      "file": "japan_job_f0772.png",
+      "video": "japan_job",
+      "frame": 772,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.52,
+      "shadow_area_pct": 25.09,
+      "shadow_edge_grad": 16.9,
+      "shadow_rgb": [
+        0.4677,
+        0.3184,
+        0.2629
+      ],
+      "shadow_hex": "#775143"
+    },
+    {
+      "file": "japan_job_f0826.png",
+      "video": "japan_job",
+      "frame": 826,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.45,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 15.56,
+      "shadow_rgb": [
+        0.1265,
+        0.2607,
+        0.6811
+      ],
+      "shadow_hex": "#2042ad"
+    },
+    {
+      "file": "japan_job_f0880.png",
+      "video": "japan_job",
+      "frame": 880,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.34,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 9.24,
+      "shadow_rgb": [
+        0.5276,
+        0.4375,
+        0.2234
+      ],
+      "shadow_hex": "#866f38"
+    },
+    {
+      "file": "japan_job_f0934.png",
+      "video": "japan_job",
+      "frame": 934,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 2.63,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 105.26,
+      "shadow_rgb": [
+        0.1365,
+        0.1504,
+        0.3755
+      ],
+      "shadow_hex": "#22265f"
+    },
+    {
+      "file": "japan_job_f0988.png",
+      "video": "japan_job",
+      "frame": 988,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 2.31,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 137.35,
+      "shadow_rgb": [
+        0.1224,
+        0.1261,
+        0.3399
+      ],
+      "shadow_hex": "#1f2056"
+    },
+    {
+      "file": "japan_job_f1042.png",
+      "video": "japan_job",
+      "frame": 1042,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.87,
+      "shadow_area_pct": 24.86,
+      "shadow_edge_grad": 26.6,
+      "shadow_rgb": [
+        0.3444,
+        0.2926,
+        0.321
+      ],
+      "shadow_hex": "#574a51"
+    },
+    {
+      "file": "japan_job_f1096.png",
+      "video": "japan_job",
+      "frame": 1096,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.4,
+      "shadow_area_pct": 24.88,
+      "shadow_edge_grad": 9.3,
+      "shadow_rgb": [
+        0.0897,
+        0.1141,
+        0.4067
+      ],
+      "shadow_hex": "#161d67"
+    },
+    {
+      "file": "japan_job_f1150.png",
+      "video": "japan_job",
+      "frame": 1150,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 5.12,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 29.55,
+      "shadow_rgb": [
+        0.041,
+        0.0852,
+        0.3757
+      ],
+      "shadow_hex": "#0a155f"
+    },
+    {
+      "file": "japan_job_f1205.png",
+      "video": "japan_job",
+      "frame": 1205,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 0.76,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 21.81,
+      "shadow_rgb": [
+        0.2623,
+        0.2897,
+        0.5112
+      ],
+      "shadow_hex": "#424982"
+    },
+    {
+      "file": "japan_job_f1259.png",
+      "video": "japan_job",
+      "frame": 1259,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 3.35,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 63.61,
+      "shadow_rgb": [
+        0.1497,
+        0.1001,
+        0.2012
+      ],
+      "shadow_hex": "#261933"
+    },
+    {
+      "file": "japan_job_f1313.png",
+      "video": "japan_job",
+      "frame": 1313,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.65,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 42.61,
+      "shadow_rgb": [
+        0.2217,
+        0.3114,
+        0.57
+      ],
+      "shadow_hex": "#384f91"
+    },
+    {
+      "file": "japan_job_f1367.png",
+      "video": "japan_job",
+      "frame": 1367,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.28,
+      "shadow_area_pct": 25.06,
+      "shadow_edge_grad": 18.37,
+      "shadow_rgb": [
+        0.1553,
+        0.1941,
+        0.3637
+      ],
+      "shadow_hex": "#27315c"
+    },
+    {
+      "file": "japan_job_f1421.png",
+      "video": "japan_job",
+      "frame": 1421,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.2,
+      "shadow_area_pct": 24.26,
+      "shadow_edge_grad": 17.21,
+      "shadow_rgb": [
+        0.1699,
+        0.182,
+        0.3429
+      ],
+      "shadow_hex": "#2b2e57"
+    },
+    {
+      "file": "japan_job_f1475.png",
+      "video": "japan_job",
+      "frame": 1475,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.84,
+      "shadow_area_pct": 24.98,
+      "shadow_edge_grad": 13.39,
+      "shadow_rgb": [
+        0.4899,
+        0.6209,
+        0.6891
+      ],
+      "shadow_hex": "#7c9eaf"
+    },
+    {
+      "file": "japan_job_f1529.png",
+      "video": "japan_job",
+      "frame": 1529,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 5.83,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 21.35,
+      "shadow_rgb": [
+        0.2213,
+        0.174,
+        0.4046
+      ],
+      "shadow_hex": "#382c67"
+    },
+    {
+      "file": "japan_job_f1583.png",
+      "video": "japan_job",
+      "frame": 1583,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 15.42,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 13.25,
+      "shadow_rgb": [
+        0.0356,
+        0.0505,
+        0.4004
+      ],
+      "shadow_hex": "#090c66"
+    },
+    {
+      "file": "japan_job_f1637.png",
+      "video": "japan_job",
+      "frame": 1637,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 6.61,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 22.64,
+      "shadow_rgb": [
+        0.1326,
+        0.1106,
+        0.2416
+      ],
+      "shadow_hex": "#211c3d"
+    },
+    {
+      "file": "japan_job_f1691.png",
+      "video": "japan_job",
+      "frame": 1691,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 15.01,
+      "shadow_area_pct": 24.97,
+      "shadow_edge_grad": 15.31,
+      "shadow_rgb": [
+        0.0341,
+        0.0509,
+        0.4039
+      ],
+      "shadow_hex": "#080c66"
+    },
+    {
+      "file": "japan_job_f1745.png",
+      "video": "japan_job",
+      "frame": 1745,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 17.64,
+      "shadow_area_pct": 25.37,
+      "shadow_edge_grad": 14.96,
+      "shadow_rgb": [
+        0.0281,
+        0.0473,
+        0.4191
+      ],
+      "shadow_hex": "#070c6a"
+    },
+    {
+      "file": "japan_job_f1800.png",
+      "video": "japan_job",
+      "frame": 1800,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.99,
+      "shadow_area_pct": 25.05,
+      "shadow_edge_grad": 15.68,
+      "shadow_rgb": [
+        0.1512,
+        0.1672,
+        0.4859
+      ],
+      "shadow_hex": "#262a7b"
+    },
+    {
+      "file": "storm_oil_f0015.png",
+      "video": "storm_oil",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 5.4,
+      "shadow_area_pct": 25.25,
+      "shadow_edge_grad": 23.2,
+      "shadow_rgb": [
+        0.2239,
+        0.1397,
+        0.1858
+      ],
+      "shadow_hex": "#39232f"
+    },
+    {
+      "file": "storm_oil_f0072.png",
+      "video": "storm_oil",
+      "frame": 72,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 11.14,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 45.09,
+      "shadow_rgb": [
+        0.2664,
+        0.0554,
+        0.0668
+      ],
+      "shadow_hex": "#430e11"
+    },
+    {
+      "file": "storm_oil_f0130.png",
+      "video": "storm_oil",
+      "frame": 130,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 25.35,
+      "shadow_area_pct": 24.97,
+      "shadow_edge_grad": 31.56,
+      "shadow_rgb": [
+        0.0834,
+        0.0239,
+        0.091
+      ],
+      "shadow_hex": "#150617"
+    },
+    {
+      "file": "storm_oil_f0188.png",
+      "video": "storm_oil",
+      "frame": 188,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 13.77,
+      "shadow_area_pct": 24.96,
+      "shadow_edge_grad": 34.45,
+      "shadow_rgb": [
+        0.1617,
+        0.0494,
+        0.0589
+      ],
+      "shadow_hex": "#290c0f"
+    },
+    {
+      "file": "storm_oil_f0246.png",
+      "video": "storm_oil",
+      "frame": 246,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 8.31,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 50.11,
+      "shadow_rgb": [
+        0.2087,
+        0.0651,
+        0.0704
+      ],
+      "shadow_hex": "#351011"
+    },
+    {
+      "file": "storm_oil_f0303.png",
+      "video": "storm_oil",
+      "frame": 303,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 4.52,
+      "shadow_area_pct": 25.04,
+      "shadow_edge_grad": 35.59,
+      "shadow_rgb": [
+        0.2028,
+        0.1228,
+        0.135
+      ],
+      "shadow_hex": "#331f22"
+    },
+    {
+      "file": "storm_oil_f0361.png",
+      "video": "storm_oil",
+      "frame": 361,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 7.8,
+      "shadow_area_pct": 25.03,
+      "shadow_edge_grad": 22.77,
+      "shadow_rgb": [
+        0.1406,
+        0.0782,
+        0.1655
+      ],
+      "shadow_hex": "#23132a"
+    },
+    {
+      "file": "storm_oil_f0419.png",
+      "video": "storm_oil",
+      "frame": 419,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 3.89,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 18.54,
+      "shadow_rgb": [
+        0.1955,
+        0.1234,
+        0.215
+      ],
+      "shadow_hex": "#311f36"
+    },
+    {
+      "file": "storm_oil_f0477.png",
+      "video": "storm_oil",
+      "frame": 477,
+      "mood": "golden_or_warm_pool",
+      "deep_ao_pct": 4.36,
+      "shadow_area_pct": 25.11,
+      "shadow_edge_grad": 13.61,
+      "shadow_rgb": [
+        0.1641,
+        0.1306,
+        0.2577
+      ],
+      "shadow_hex": "#292141"
+    },
+    {
+      "file": "storm_oil_f0535.png",
+      "video": "storm_oil",
+      "frame": 535,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 4.21,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 37.74,
+      "shadow_rgb": [
+        0.1763,
+        0.1506,
+        0.1451
+      ],
+      "shadow_hex": "#2c2625"
+    },
+    {
+      "file": "storm_oil_f0592.png",
+      "video": "storm_oil",
+      "frame": 592,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.12,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 52.45,
+      "shadow_rgb": [
+        0.2033,
+        0.1295,
+        0.1811
+      ],
+      "shadow_hex": "#33212e"
+    },
+    {
+      "file": "storm_oil_f0650.png",
+      "video": "storm_oil",
+      "frame": 650,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 16.24,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 65.13,
+      "shadow_rgb": [
+        0.0965,
+        0.054,
+        0.1454
+      ],
+      "shadow_hex": "#180d25"
+    },
+    {
+      "file": "storm_oil_f0708.png",
+      "video": "storm_oil",
+      "frame": 708,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 12.17,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 57.26,
+      "shadow_rgb": [
+        0.1425,
+        0.0555,
+        0.1334
+      ],
+      "shadow_hex": "#240e22"
+    },
+    {
+      "file": "storm_oil_f0766.png",
+      "video": "storm_oil",
+      "frame": 766,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 6.36,
+      "shadow_area_pct": 25.04,
+      "shadow_edge_grad": 35.11,
+      "shadow_rgb": [
+        0.2065,
+        0.0672,
+        0.1407
+      ],
+      "shadow_hex": "#341123"
+    },
+    {
+      "file": "storm_oil_f0824.png",
+      "video": "storm_oil",
+      "frame": 824,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.37,
+      "shadow_area_pct": 25.26,
+      "shadow_edge_grad": 6.57,
+      "shadow_rgb": [
+        0.1812,
+        0.2031,
+        0.6318
+      ],
+      "shadow_hex": "#2e33a1"
+    },
+    {
+      "file": "storm_oil_f0881.png",
+      "video": "storm_oil",
+      "frame": 881,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 10.34,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 12.86,
+      "shadow_rgb": [
+        0.0481,
+        0.0652,
+        0.4533
+      ],
+      "shadow_hex": "#0c1073"
+    },
+    {
+      "file": "storm_oil_f0939.png",
+      "video": "storm_oil",
+      "frame": 939,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 10.93,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 40.41,
+      "shadow_rgb": [
+        0.1782,
+        0.0774,
+        0.1287
+      ],
+      "shadow_hex": "#2d1320"
+    },
+    {
+      "file": "storm_oil_f0997.png",
+      "video": "storm_oil",
+      "frame": 997,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 28.45,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 61.79,
+      "shadow_rgb": [
+        0.0656,
+        0.0043,
+        0.075
+      ],
+      "shadow_hex": "#100113"
+    },
+    {
+      "file": "storm_oil_f1055.png",
+      "video": "storm_oil",
+      "frame": 1055,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 8.66,
+      "shadow_area_pct": 24.97,
+      "shadow_edge_grad": 16.7,
+      "shadow_rgb": [
+        0.1937,
+        0.0544,
+        0.2807
+      ],
+      "shadow_hex": "#310d47"
+    },
+    {
+      "file": "storm_oil_f1112.png",
+      "video": "storm_oil",
+      "frame": 1112,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 42.58,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 31.78,
+      "shadow_rgb": [
+        0.0239,
+        0.0006,
+        0.14
+      ],
+      "shadow_hex": "#060023"
+    },
+    {
+      "file": "storm_oil_f1170.png",
+      "video": "storm_oil",
+      "frame": 1170,
+      "mood": "night_or_dark_interior",
+      "deep_ao_pct": 4.34,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 11.37,
+      "shadow_rgb": [
+        0.0799,
+        0.0781,
+        0.4378
+      ],
+      "shadow_hex": "#14136f"
+    },
+    {
+      "file": "storm_oil_f1228.png",
+      "video": "storm_oil",
+      "frame": 1228,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.19,
+      "shadow_area_pct": 25.12,
+      "shadow_edge_grad": 6.85,
+      "shadow_rgb": [
+        0.1403,
+        0.1547,
+        0.5882
+      ],
+      "shadow_hex": "#232795"
+    },
+    {
+      "file": "storm_oil_f1286.png",
+      "video": "storm_oil",
+      "frame": 1286,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.18,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 14.33,
+      "shadow_rgb": [
+        0.1548,
+        0.1257,
+        0.3419
+      ],
+      "shadow_hex": "#272057"
+    },
+    {
+      "file": "storm_oil_f1344.png",
+      "video": "storm_oil",
+      "frame": 1344,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 10.84,
+      "shadow_area_pct": 24.94,
+      "shadow_edge_grad": 23.62,
+      "shadow_rgb": [
+        0.2068,
+        0.0515,
+        0.0601
+      ],
+      "shadow_hex": "#340d0f"
+    },
+    {
+      "file": "storm_oil_f1401.png",
+      "video": "storm_oil",
+      "frame": 1401,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 9.31,
+      "shadow_area_pct": 25.01,
+      "shadow_edge_grad": 26.56,
+      "shadow_rgb": [
+        0.2255,
+        0.0697,
+        0.0672
+      ],
+      "shadow_hex": "#391111"
+    },
+    {
+      "file": "storm_oil_f1459.png",
+      "video": "storm_oil",
+      "frame": 1459,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 10.25,
+      "shadow_area_pct": 24.85,
+      "shadow_edge_grad": 24.41,
+      "shadow_rgb": [
+        0.2273,
+        0.0748,
+        0.0691
+      ],
+      "shadow_hex": "#391311"
+    },
+    {
+      "file": "storm_oil_f1517.png",
+      "video": "storm_oil",
+      "frame": 1517,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.95,
+      "shadow_area_pct": 25.07,
+      "shadow_edge_grad": 8.22,
+      "shadow_rgb": [
+        0.8727,
+        0.511,
+        0.2111
+      ],
+      "shadow_hex": "#de8235"
+    },
+    {
+      "file": "storm_oil_f1575.png",
+      "video": "storm_oil",
+      "frame": 1575,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.41,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 11.44,
+      "shadow_rgb": [
+        0.4959,
+        0.4312,
+        0.511
+      ],
+      "shadow_hex": "#7e6d82"
+    },
+    {
+      "file": "storm_oil_f1633.png",
+      "video": "storm_oil",
+      "frame": 1633,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.06,
+      "shadow_area_pct": 24.99,
+      "shadow_edge_grad": 13.83,
+      "shadow_rgb": [
+        0.1382,
+        0.1381,
+        0.5513
+      ],
+      "shadow_hex": "#23238c"
+    },
+    {
+      "file": "storm_oil_f1690.png",
+      "video": "storm_oil",
+      "frame": 1690,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 8.94,
+      "shadow_area_pct": 24.95,
+      "shadow_edge_grad": 12.3,
+      "shadow_rgb": [
+        0.0408,
+        0.0607,
+        0.5126
+      ],
+      "shadow_hex": "#0a0f82"
+    },
+    {
+      "file": "storm_oil_f1748.png",
+      "video": "storm_oil",
+      "frame": 1748,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 2.3,
+      "shadow_area_pct": 25.11,
+      "shadow_edge_grad": 12.9,
+      "shadow_rgb": [
+        0.0976,
+        0.1006,
+        0.5219
+      ],
+      "shadow_hex": "#181985"
+    },
+    {
+      "file": "storm_oil_f1806.png",
+      "video": "storm_oil",
+      "frame": 1806,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 1.64,
+      "shadow_area_pct": 25.02,
+      "shadow_edge_grad": 19.07,
+      "shadow_rgb": [
+        0.1363,
+        0.1728,
+        0.6195
+      ],
+      "shadow_hex": "#222c9d"
+    },
+    {
+      "file": "storm_oil_f1864.png",
+      "video": "storm_oil",
+      "frame": 1864,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 0.74,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 13.61,
+      "shadow_rgb": [
+        0.0554,
+        0.0761,
+        0.5696
+      ],
+      "shadow_hex": "#0e1391"
+    },
+    {
+      "file": "storm_oil_f1922.png",
+      "video": "storm_oil",
+      "frame": 1922,
+      "mood": "daylight_or_bright",
+      "deep_ao_pct": 3.59,
+      "shadow_area_pct": 25.0,
+      "shadow_edge_grad": 11.24,
+      "shadow_rgb": [
+        0.0407,
+        0.067,
+        0.5594
+      ],
+      "shadow_hex": "#0a118e"
+    }
+  ]
+}

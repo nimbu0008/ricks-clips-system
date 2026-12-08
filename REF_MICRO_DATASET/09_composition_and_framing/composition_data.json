@@ -1,0 +1,3903 @@
+{
+  "total_frames_analyzed": 204,
+  "global_stats": {},
+  "per_mood_stats": {
+    "golden_or_warm_pool": {},
+    "daylight_or_bright": {},
+    "night_or_dark_interior": {}
+  },
+  "per_video_stats": {
+    "ancient_jar": {},
+    "gambling_law": {},
+    "grave_bell": {},
+    "idea_zone": {},
+    "japan_job": {},
+    "storm_oil": {}
+  },
+  "measured_reference_specs": {
+    "foreground_prop": {
+      "coverage_pct": "10-25%",
+      "focus_mult": "0.3-0.5x",
+      "min_lens_dist_m": 2.0
+    },
+    "rail_rule": "Camera ~2.5 m up so rails cross legs, never torsos/faces"
+  },
+  "all_frames": [
+    {
+      "file": "ancient_jar_f0015.png",
+      "video": "ancient_jar",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0327,
+        "mid": 0.0653,
+        "bot": 0.0486
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0283,
+        "right_15pct": 0.0253
+      },
+      "subject_com_pct": {
+        "x": 51.1,
+        "y": 54.0
+      }
+    },
+    {
+      "file": "ancient_jar_f0073.png",
+      "video": "ancient_jar",
+      "frame": 73,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0553,
+        "mid": 0.0888,
+        "bot": 0.0285
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0477,
+        "right_15pct": 0.0509
+      },
+      "subject_com_pct": {
+        "x": 51.8,
+        "y": 44.2
+      }
+    },
+    {
+      "file": "ancient_jar_f0131.png",
+      "video": "ancient_jar",
+      "frame": 131,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0046,
+        "mid": 0.0542,
+        "bot": 0.0377
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0104,
+        "right_15pct": 0.0163
+      },
+      "subject_com_pct": {
+        "x": 54.1,
+        "y": 61.1
+      }
+    },
+    {
+      "file": "ancient_jar_f0189.png",
+      "video": "ancient_jar",
+      "frame": 189,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1076,
+        "mid": 0.1283,
+        "bot": 0.0554
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1107,
+        "right_15pct": 0.0904
+      },
+      "subject_com_pct": {
+        "x": 49.2,
+        "y": 44.4
+      }
+    },
+    {
+      "file": "ancient_jar_f0247.png",
+      "video": "ancient_jar",
+      "frame": 247,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1188,
+        "mid": 0.1261,
+        "bot": 0.0486
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1215,
+        "right_15pct": 0.1036
+      },
+      "subject_com_pct": {
+        "x": 47.3,
+        "y": 41.3
+      }
+    },
+    {
+      "file": "ancient_jar_f0305.png",
+      "video": "ancient_jar",
+      "frame": 305,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1382,
+        "mid": 0.1101,
+        "bot": 0.0571
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1052,
+        "right_15pct": 0.0761
+      },
+      "subject_com_pct": {
+        "x": 50.1,
+        "y": 40.8
+      }
+    },
+    {
+      "file": "ancient_jar_f0363.png",
+      "video": "ancient_jar",
+      "frame": 363,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1095,
+        "mid": 0.0468,
+        "bot": 0.0297
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0321,
+        "right_15pct": 0.1351
+      },
+      "subject_com_pct": {
+        "x": 63.2,
+        "y": 34.8
+      }
+    },
+    {
+      "file": "ancient_jar_f0421.png",
+      "video": "ancient_jar",
+      "frame": 421,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0055,
+        "mid": 0.1212,
+        "bot": 0.0814
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0032,
+        "right_15pct": 0.0651
+      },
+      "subject_com_pct": {
+        "x": 59.3,
+        "y": 61.1
+      }
+    },
+    {
+      "file": "ancient_jar_f0479.png",
+      "video": "ancient_jar",
+      "frame": 479,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0853,
+        "mid": 0.2775,
+        "bot": 0.2069
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1683,
+        "right_15pct": 0.1953
+      },
+      "subject_com_pct": {
+        "x": 51.5,
+        "y": 58.0
+      }
+    },
+    {
+      "file": "ancient_jar_f0537.png",
+      "video": "ancient_jar",
+      "frame": 537,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0921,
+        "mid": 0.1375,
+        "bot": 0.078
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1016,
+        "right_15pct": 0.0753
+      },
+      "subject_com_pct": {
+        "x": 48.6,
+        "y": 48.0
+      }
+    },
+    {
+      "file": "ancient_jar_f0595.png",
+      "video": "ancient_jar",
+      "frame": 595,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.1438,
+        "mid": 0.1145,
+        "bot": 0.0607
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1162,
+        "right_15pct": 0.0898
+      },
+      "subject_com_pct": {
+        "x": 50.8,
+        "y": 39.8
+      }
+    },
+    {
+      "file": "ancient_jar_f0653.png",
+      "video": "ancient_jar",
+      "frame": 653,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0945,
+        "mid": 0.0774,
+        "bot": 0.0553
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0844,
+        "right_15pct": 0.0873
+      },
+      "subject_com_pct": {
+        "x": 48.5,
+        "y": 43.3
+      }
+    },
+    {
+      "file": "ancient_jar_f0711.png",
+      "video": "ancient_jar",
+      "frame": 711,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1161,
+        "mid": 0.162,
+        "bot": 0.0282
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1055,
+        "right_15pct": 0.0762
+      },
+      "subject_com_pct": {
+        "x": 47.3,
+        "y": 39.3
+      }
+    },
+    {
+      "file": "ancient_jar_f0769.png",
+      "video": "ancient_jar",
+      "frame": 769,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0982,
+        "mid": 0.0987,
+        "bot": 0.0705
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0967,
+        "right_15pct": 0.0909
+      },
+      "subject_com_pct": {
+        "x": 48.3,
+        "y": 46.4
+      }
+    },
+    {
+      "file": "ancient_jar_f0827.png",
+      "video": "ancient_jar",
+      "frame": 827,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1566,
+        "mid": 0.1705,
+        "bot": 0.0638
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1345,
+        "right_15pct": 0.1383
+      },
+      "subject_com_pct": {
+        "x": 50.6,
+        "y": 41.8
+      }
+    },
+    {
+      "file": "ancient_jar_f0885.png",
+      "video": "ancient_jar",
+      "frame": 885,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1581,
+        "mid": 0.1619,
+        "bot": 0.0537
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1272,
+        "right_15pct": 0.1195
+      },
+      "subject_com_pct": {
+        "x": 50.3,
+        "y": 40.4
+      }
+    },
+    {
+      "file": "ancient_jar_f0943.png",
+      "video": "ancient_jar",
+      "frame": 943,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0047,
+        "mid": 0.0261,
+        "bot": 0.0355
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0186,
+        "right_15pct": 0.012
+      },
+      "subject_com_pct": {
+        "x": 45.4,
+        "y": 62.3
+      }
+    },
+    {
+      "file": "ancient_jar_f1001.png",
+      "video": "ancient_jar",
+      "frame": 1001,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0468,
+        "mid": 0.0934,
+        "bot": 0.039
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0332,
+        "right_15pct": 0.0918
+      },
+      "subject_com_pct": {
+        "x": 60.1,
+        "y": 48.3
+      }
+    },
+    {
+      "file": "ancient_jar_f1059.png",
+      "video": "ancient_jar",
+      "frame": 1059,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0525,
+        "mid": 0.1042,
+        "bot": 0.0505
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0755,
+        "right_15pct": 0.0839
+      },
+      "subject_com_pct": {
+        "x": 51.1,
+        "y": 46.7
+      }
+    },
+    {
+      "file": "ancient_jar_f1117.png",
+      "video": "ancient_jar",
+      "frame": 1117,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0696,
+        "mid": 0.129,
+        "bot": 0.0652
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0961,
+        "right_15pct": 0.0795
+      },
+      "subject_com_pct": {
+        "x": 47.6,
+        "y": 48.6
+      }
+    },
+    {
+      "file": "ancient_jar_f1175.png",
+      "video": "ancient_jar",
+      "frame": 1175,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0871,
+        "mid": 0.1018,
+        "bot": 0.0975
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1177,
+        "right_15pct": 0.0604
+      },
+      "subject_com_pct": {
+        "x": 45.9,
+        "y": 51.6
+      }
+    },
+    {
+      "file": "ancient_jar_f1233.png",
+      "video": "ancient_jar",
+      "frame": 1233,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0488,
+        "mid": 0.1381,
+        "bot": 0.0552
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0979,
+        "right_15pct": 0.0408
+      },
+      "subject_com_pct": {
+        "x": 41.7,
+        "y": 50.4
+      }
+    },
+    {
+      "file": "ancient_jar_f1291.png",
+      "video": "ancient_jar",
+      "frame": 1291,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0561,
+        "mid": 0.1358,
+        "bot": 0.0647
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1068,
+        "right_15pct": 0.0466
+      },
+      "subject_com_pct": {
+        "x": 42.2,
+        "y": 50.5
+      }
+    },
+    {
+      "file": "ancient_jar_f1349.png",
+      "video": "ancient_jar",
+      "frame": 1349,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0989,
+        "mid": 0.1607,
+        "bot": 0.0484
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0758,
+        "right_15pct": 0.1211
+      },
+      "subject_com_pct": {
+        "x": 53.0,
+        "y": 44.8
+      }
+    },
+    {
+      "file": "ancient_jar_f1407.png",
+      "video": "ancient_jar",
+      "frame": 1407,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0502,
+        "mid": 0.1063,
+        "bot": 0.1794
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1116,
+        "right_15pct": 0.1222
+      },
+      "subject_com_pct": {
+        "x": 50.0,
+        "y": 65.5
+      }
+    },
+    {
+      "file": "ancient_jar_f1465.png",
+      "video": "ancient_jar",
+      "frame": 1465,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0273,
+        "mid": 0.0706,
+        "bot": 0.0491
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0458,
+        "right_15pct": 0.0487
+      },
+      "subject_com_pct": {
+        "x": 50.2,
+        "y": 53.8
+      }
+    },
+    {
+      "file": "ancient_jar_f1523.png",
+      "video": "ancient_jar",
+      "frame": 1523,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.052,
+        "mid": 0.0908,
+        "bot": 0.0454
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0603,
+        "right_15pct": 0.0314
+      },
+      "subject_com_pct": {
+        "x": 44.4,
+        "y": 48.2
+      }
+    },
+    {
+      "file": "ancient_jar_f1581.png",
+      "video": "ancient_jar",
+      "frame": 1581,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0443,
+        "mid": 0.0847,
+        "bot": 0.0642
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0671,
+        "right_15pct": 0.03
+      },
+      "subject_com_pct": {
+        "x": 44.5,
+        "y": 53.2
+      }
+    },
+    {
+      "file": "ancient_jar_f1639.png",
+      "video": "ancient_jar",
+      "frame": 1639,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0368,
+        "mid": 0.0458,
+        "bot": 0.0443
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.041,
+        "right_15pct": 0.0211
+      },
+      "subject_com_pct": {
+        "x": 44.6,
+        "y": 51.7
+      }
+    },
+    {
+      "file": "ancient_jar_f1697.png",
+      "video": "ancient_jar",
+      "frame": 1697,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0899,
+        "mid": 0.0721,
+        "bot": 0.0337
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1427,
+        "right_15pct": 0.0139
+      },
+      "subject_com_pct": {
+        "x": 35.8,
+        "y": 41.0
+      }
+    },
+    {
+      "file": "ancient_jar_f1755.png",
+      "video": "ancient_jar",
+      "frame": 1755,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0045,
+        "mid": 0.038,
+        "bot": 0.0071
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.003,
+        "right_15pct": 0.0021
+      },
+      "subject_com_pct": {
+        "x": 53.9,
+        "y": 49.7
+      }
+    },
+    {
+      "file": "ancient_jar_f1813.png",
+      "video": "ancient_jar",
+      "frame": 1813,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0441,
+        "mid": 0.1556,
+        "bot": 0.1717
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1095,
+        "right_15pct": 0.1288
+      },
+      "subject_com_pct": {
+        "x": 52.3,
+        "y": 61.9
+      }
+    },
+    {
+      "file": "ancient_jar_f1871.png",
+      "video": "ancient_jar",
+      "frame": 1871,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0036,
+        "mid": 0.165,
+        "bot": 0.0892
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0835,
+        "right_15pct": 0.0842
+      },
+      "subject_com_pct": {
+        "x": 50.0,
+        "y": 57.6
+      }
+    },
+    {
+      "file": "ancient_jar_f1930.png",
+      "video": "ancient_jar",
+      "frame": 1930,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0712,
+        "mid": 0.1293,
+        "bot": 0.0487
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0768,
+        "right_15pct": 0.0714
+      },
+      "subject_com_pct": {
+        "x": 49.8,
+        "y": 48.3
+      }
+    },
+    {
+      "file": "gambling_law_f0015.png",
+      "video": "gambling_law",
+      "frame": 15,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0523,
+        "mid": 0.0798,
+        "bot": 0.007
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0354,
+        "right_15pct": 0.009
+      },
+      "subject_com_pct": {
+        "x": 50.3,
+        "y": 39.0
+      }
+    },
+    {
+      "file": "gambling_law_f0055.png",
+      "video": "gambling_law",
+      "frame": 55,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0402,
+        "mid": 0.0898,
+        "bot": 0.0227
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0272,
+        "right_15pct": 0.0426
+      },
+      "subject_com_pct": {
+        "x": 57.3,
+        "y": 45.7
+      }
+    },
+    {
+      "file": "gambling_law_f0095.png",
+      "video": "gambling_law",
+      "frame": 95,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0543,
+        "mid": 0.0702,
+        "bot": 0.0095
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0312,
+        "right_15pct": 0.0275
+      },
+      "subject_com_pct": {
+        "x": 50.0,
+        "y": 37.9
+      }
+    },
+    {
+      "file": "gambling_law_f0135.png",
+      "video": "gambling_law",
+      "frame": 135,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0541,
+        "mid": 0.0957,
+        "bot": 0.0415
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0319,
+        "right_15pct": 0.0438
+      },
+      "subject_com_pct": {
+        "x": 50.2,
+        "y": 48.2
+      }
+    },
+    {
+      "file": "gambling_law_f0175.png",
+      "video": "gambling_law",
+      "frame": 175,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0116,
+        "mid": 0.1444,
+        "bot": 0.0961
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0638,
+        "right_15pct": 0.066
+      },
+      "subject_com_pct": {
+        "x": 49.2,
+        "y": 61.6
+      }
+    },
+    {
+      "file": "gambling_law_f0215.png",
+      "video": "gambling_law",
+      "frame": 215,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0487,
+        "mid": 0.1727,
+        "bot": 0.0986
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0742,
+        "right_15pct": 0.1232
+      },
+      "subject_com_pct": {
+        "x": 53.5,
+        "y": 55.4
+      }
+    },
+    {
+      "file": "gambling_law_f0255.png",
+      "video": "gambling_law",
+      "frame": 255,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0315,
+        "mid": 0.1418,
+        "bot": 0.0723
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0989,
+        "right_15pct": 0.0855
+      },
+      "subject_com_pct": {
+        "x": 49.6,
+        "y": 54.8
+      }
+    },
+    {
+      "file": "gambling_law_f0295.png",
+      "video": "gambling_law",
+      "frame": 295,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0124,
+        "mid": 0.1139,
+        "bot": 0.0795
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0818,
+        "right_15pct": 0.0832
+      },
+      "subject_com_pct": {
+        "x": 49.7,
+        "y": 60.9
+      }
+    },
+    {
+      "file": "gambling_law_f0335.png",
+      "video": "gambling_law",
+      "frame": 335,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0463,
+        "mid": 0.0635,
+        "bot": 0.0108
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0193,
+        "right_15pct": 0.01
+      },
+      "subject_com_pct": {
+        "x": 51.7,
+        "y": 39.8
+      }
+    },
+    {
+      "file": "gambling_law_f0375.png",
+      "video": "gambling_law",
+      "frame": 375,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0452,
+        "mid": 0.0897,
+        "bot": 0.0125
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0043,
+        "right_15pct": 0.0349
+      },
+      "subject_com_pct": {
+        "x": 55.3,
+        "y": 42.4
+      }
+    },
+    {
+      "file": "gambling_law_f0415.png",
+      "video": "gambling_law",
+      "frame": 415,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0724,
+        "mid": 0.1057,
+        "bot": 0.0331
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0387,
+        "right_15pct": 0.0686
+      },
+      "subject_com_pct": {
+        "x": 53.5,
+        "y": 43.8
+      }
+    },
+    {
+      "file": "gambling_law_f0455.png",
+      "video": "gambling_law",
+      "frame": 455,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0582,
+        "mid": 0.1105,
+        "bot": 0.0759
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0531,
+        "right_15pct": 0.1068
+      },
+      "subject_com_pct": {
+        "x": 54.6,
+        "y": 52.1
+      }
+    },
+    {
+      "file": "gambling_law_f0495.png",
+      "video": "gambling_law",
+      "frame": 495,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0493,
+        "mid": 0.1367,
+        "bot": 0.0297
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0506,
+        "right_15pct": 0.0523
+      },
+      "subject_com_pct": {
+        "x": 52.7,
+        "y": 48.2
+      }
+    },
+    {
+      "file": "gambling_law_f0535.png",
+      "video": "gambling_law",
+      "frame": 535,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.072,
+        "mid": 0.1287,
+        "bot": 0.11
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0538,
+        "right_15pct": 0.1183
+      },
+      "subject_com_pct": {
+        "x": 55.1,
+        "y": 53.3
+      }
+    },
+    {
+      "file": "gambling_law_f0575.png",
+      "video": "gambling_law",
+      "frame": 575,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0552,
+        "mid": 0.1,
+        "bot": 0.1081
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0523,
+        "right_15pct": 0.104
+      },
+      "subject_com_pct": {
+        "x": 55.5,
+        "y": 56.6
+      }
+    },
+    {
+      "file": "gambling_law_f0615.png",
+      "video": "gambling_law",
+      "frame": 615,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.059,
+        "mid": 0.1048,
+        "bot": 0.1013
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0477,
+        "right_15pct": 0.1082
+      },
+      "subject_com_pct": {
+        "x": 56.2,
+        "y": 55.1
+      }
+    },
+    {
+      "file": "gambling_law_f0655.png",
+      "video": "gambling_law",
+      "frame": 655,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0653,
+        "mid": 0.1028,
+        "bot": 0.0857
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0452,
+        "right_15pct": 0.1046
+      },
+      "subject_com_pct": {
+        "x": 55.7,
+        "y": 52.6
+      }
+    },
+    {
+      "file": "gambling_law_f0695.png",
+      "video": "gambling_law",
+      "frame": 695,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.068,
+        "mid": 0.0981,
+        "bot": 0.0839
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0499,
+        "right_15pct": 0.102
+      },
+      "subject_com_pct": {
+        "x": 54.5,
+        "y": 53.2
+      }
+    },
+    {
+      "file": "gambling_law_f0735.png",
+      "video": "gambling_law",
+      "frame": 735,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.06,
+        "mid": 0.0928,
+        "bot": 0.1305
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0784,
+        "right_15pct": 0.1138
+      },
+      "subject_com_pct": {
+        "x": 54.4,
+        "y": 58.2
+      }
+    },
+    {
+      "file": "gambling_law_f0775.png",
+      "video": "gambling_law",
+      "frame": 775,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0676,
+        "mid": 0.0886,
+        "bot": 0.123
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0632,
+        "right_15pct": 0.1221
+      },
+      "subject_com_pct": {
+        "x": 54.1,
+        "y": 56.5
+      }
+    },
+    {
+      "file": "gambling_law_f0815.png",
+      "video": "gambling_law",
+      "frame": 815,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0718,
+        "mid": 0.0888,
+        "bot": 0.0099
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0666,
+        "right_15pct": 0.0283
+      },
+      "subject_com_pct": {
+        "x": 46.2,
+        "y": 38.9
+      }
+    },
+    {
+      "file": "gambling_law_f0855.png",
+      "video": "gambling_law",
+      "frame": 855,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0618,
+        "mid": 0.0767,
+        "bot": 0.0256
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.016,
+        "right_15pct": 0.023
+      },
+      "subject_com_pct": {
+        "x": 51.9,
+        "y": 42.7
+      }
+    },
+    {
+      "file": "gambling_law_f0895.png",
+      "video": "gambling_law",
+      "frame": 895,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0595,
+        "mid": 0.0757,
+        "bot": 0.0333
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0276,
+        "right_15pct": 0.0535
+      },
+      "subject_com_pct": {
+        "x": 56.8,
+        "y": 44.9
+      }
+    },
+    {
+      "file": "gambling_law_f0935.png",
+      "video": "gambling_law",
+      "frame": 935,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0166,
+        "mid": 0.0607,
+        "bot": 0.0304
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.012,
+        "right_15pct": 0.0195
+      },
+      "subject_com_pct": {
+        "x": 54.9,
+        "y": 54.3
+      }
+    },
+    {
+      "file": "gambling_law_f0975.png",
+      "video": "gambling_law",
+      "frame": 975,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0101,
+        "mid": 0.0498,
+        "bot": 0.0077
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0,
+        "right_15pct": 0.0041
+      },
+      "subject_com_pct": {
+        "x": 58.7,
+        "y": 49.0
+      }
+    },
+    {
+      "file": "gambling_law_f1015.png",
+      "video": "gambling_law",
+      "frame": 1015,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0092,
+        "mid": 0.056,
+        "bot": 0.0116
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0,
+        "right_15pct": 0.0046
+      },
+      "subject_com_pct": {
+        "x": 56.2,
+        "y": 50.2
+      }
+    },
+    {
+      "file": "gambling_law_f1055.png",
+      "video": "gambling_law",
+      "frame": 1055,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0067,
+        "mid": 0.064,
+        "bot": 0.0105
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0021,
+        "right_15pct": 0.0069
+      },
+      "subject_com_pct": {
+        "x": 56.7,
+        "y": 49.4
+      }
+    },
+    {
+      "file": "gambling_law_f1095.png",
+      "video": "gambling_law",
+      "frame": 1095,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0095,
+        "mid": 0.0711,
+        "bot": 0.008
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0031,
+        "right_15pct": 0.0092
+      },
+      "subject_com_pct": {
+        "x": 53.2,
+        "y": 47.9
+      }
+    },
+    {
+      "file": "gambling_law_f1135.png",
+      "video": "gambling_law",
+      "frame": 1135,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0198,
+        "mid": 0.0927,
+        "bot": 0.0055
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0541,
+        "right_15pct": 0.0015
+      },
+      "subject_com_pct": {
+        "x": 36.3,
+        "y": 47.5
+      }
+    },
+    {
+      "file": "gambling_law_f1175.png",
+      "video": "gambling_law",
+      "frame": 1175,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0185,
+        "mid": 0.0848,
+        "bot": 0.0105
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0382,
+        "right_15pct": 0.004
+      },
+      "subject_com_pct": {
+        "x": 43.4,
+        "y": 48.3
+      }
+    },
+    {
+      "file": "gambling_law_f1215.png",
+      "video": "gambling_law",
+      "frame": 1215,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0187,
+        "mid": 0.0702,
+        "bot": 0.0128
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0141,
+        "right_15pct": 0.0181
+      },
+      "subject_com_pct": {
+        "x": 55.2,
+        "y": 48.1
+      }
+    },
+    {
+      "file": "gambling_law_f1255.png",
+      "video": "gambling_law",
+      "frame": 1255,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0163,
+        "mid": 0.0819,
+        "bot": 0.0104
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.005,
+        "right_15pct": 0.0215
+      },
+      "subject_com_pct": {
+        "x": 57.4,
+        "y": 47.5
+      }
+    },
+    {
+      "file": "gambling_law_f1295.png",
+      "video": "gambling_law",
+      "frame": 1295,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0163,
+        "mid": 0.0841,
+        "bot": 0.009
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0056,
+        "right_15pct": 0.0367
+      },
+      "subject_com_pct": {
+        "x": 60.2,
+        "y": 47.4
+      }
+    },
+    {
+      "file": "gambling_law_f1336.png",
+      "video": "gambling_law",
+      "frame": 1336,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0376,
+        "mid": 0.0697,
+        "bot": 0.058
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0252,
+        "right_15pct": 0.043
+      },
+      "subject_com_pct": {
+        "x": 54.1,
+        "y": 52.6
+      }
+    },
+    {
+      "file": "grave_bell_f0015.png",
+      "video": "grave_bell",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0725,
+        "mid": 0.0983,
+        "bot": 0.0428
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0356,
+        "right_15pct": 0.0773
+      },
+      "subject_com_pct": {
+        "x": 54.2,
+        "y": 44.0
+      }
+    },
+    {
+      "file": "grave_bell_f0068.png",
+      "video": "grave_bell",
+      "frame": 68,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0425,
+        "mid": 0.0539,
+        "bot": 0.0701
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0525,
+        "right_15pct": 0.0345
+      },
+      "subject_com_pct": {
+        "x": 42.3,
+        "y": 53.4
+      }
+    },
+    {
+      "file": "grave_bell_f0121.png",
+      "video": "grave_bell",
+      "frame": 121,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0701,
+        "mid": 0.0386,
+        "bot": 0.0556
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0388,
+        "right_15pct": 0.0349
+      },
+      "subject_com_pct": {
+        "x": 42.8,
+        "y": 46.9
+      }
+    },
+    {
+      "file": "grave_bell_f0174.png",
+      "video": "grave_bell",
+      "frame": 174,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0552,
+        "mid": 0.0794,
+        "bot": 0.0584
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0523,
+        "right_15pct": 0.061
+      },
+      "subject_com_pct": {
+        "x": 48.4,
+        "y": 50.8
+      }
+    },
+    {
+      "file": "grave_bell_f0227.png",
+      "video": "grave_bell",
+      "frame": 227,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0537,
+        "mid": 0.0809,
+        "bot": 0.0639
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0503,
+        "right_15pct": 0.0648
+      },
+      "subject_com_pct": {
+        "x": 48.2,
+        "y": 51.8
+      }
+    },
+    {
+      "file": "grave_bell_f0280.png",
+      "video": "grave_bell",
+      "frame": 280,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.037,
+        "mid": 0.0712,
+        "bot": 0.0568
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0434,
+        "right_15pct": 0.0333
+      },
+      "subject_com_pct": {
+        "x": 47.9,
+        "y": 51.9
+      }
+    },
+    {
+      "file": "grave_bell_f0334.png",
+      "video": "grave_bell",
+      "frame": 334,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0242,
+        "mid": 0.1242,
+        "bot": 0.0274
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0543,
+        "right_15pct": 0.0623
+      },
+      "subject_com_pct": {
+        "x": 47.1,
+        "y": 53.3
+      }
+    },
+    {
+      "file": "grave_bell_f0387.png",
+      "video": "grave_bell",
+      "frame": 387,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0028,
+        "mid": 0.1338,
+        "bot": 0.0187
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0662,
+        "right_15pct": 0.0439
+      },
+      "subject_com_pct": {
+        "x": 46.9,
+        "y": 51.9
+      }
+    },
+    {
+      "file": "grave_bell_f0440.png",
+      "video": "grave_bell",
+      "frame": 440,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0286,
+        "mid": 0.0839,
+        "bot": 0.0353
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0343,
+        "right_15pct": 0.0524
+      },
+      "subject_com_pct": {
+        "x": 54.0,
+        "y": 51.4
+      }
+    },
+    {
+      "file": "grave_bell_f0493.png",
+      "video": "grave_bell",
+      "frame": 493,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0247,
+        "mid": 0.0836,
+        "bot": 0.0535
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0468,
+        "right_15pct": 0.049
+      },
+      "subject_com_pct": {
+        "x": 52.4,
+        "y": 56.7
+      }
+    },
+    {
+      "file": "grave_bell_f0546.png",
+      "video": "grave_bell",
+      "frame": 546,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0298,
+        "mid": 0.1088,
+        "bot": 0.0066
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0609,
+        "right_15pct": 0.0574
+      },
+      "subject_com_pct": {
+        "x": 50.3,
+        "y": 42.9
+      }
+    },
+    {
+      "file": "grave_bell_f0600.png",
+      "video": "grave_bell",
+      "frame": 600,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1091,
+        "mid": 0.0946,
+        "bot": 0.0729
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0701,
+        "right_15pct": 0.0714
+      },
+      "subject_com_pct": {
+        "x": 50.4,
+        "y": 44.8
+      }
+    },
+    {
+      "file": "grave_bell_f0653.png",
+      "video": "grave_bell",
+      "frame": 653,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1048,
+        "mid": 0.1152,
+        "bot": 0.0753
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0804,
+        "right_15pct": 0.0989
+      },
+      "subject_com_pct": {
+        "x": 50.2,
+        "y": 45.9
+      }
+    },
+    {
+      "file": "grave_bell_f0706.png",
+      "video": "grave_bell",
+      "frame": 706,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0193,
+        "mid": 0.1124,
+        "bot": 0.0149
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0416,
+        "right_15pct": 0.0349
+      },
+      "subject_com_pct": {
+        "x": 47.1,
+        "y": 47.3
+      }
+    },
+    {
+      "file": "grave_bell_f0759.png",
+      "video": "grave_bell",
+      "frame": 759,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0809,
+        "mid": 0.0698,
+        "bot": 0.0181
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0475,
+        "right_15pct": 0.0503
+      },
+      "subject_com_pct": {
+        "x": 50.3,
+        "y": 36.5
+      }
+    },
+    {
+      "file": "grave_bell_f0812.png",
+      "video": "grave_bell",
+      "frame": 812,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0769,
+        "mid": 0.0853,
+        "bot": 0.0193
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0537,
+        "right_15pct": 0.0537
+      },
+      "subject_com_pct": {
+        "x": 52.2,
+        "y": 38.4
+      }
+    },
+    {
+      "file": "grave_bell_f0865.png",
+      "video": "grave_bell",
+      "frame": 865,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.029,
+        "mid": 0.041,
+        "bot": 0.0151
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0366,
+        "right_15pct": 0.0304
+      },
+      "subject_com_pct": {
+        "x": 50.2,
+        "y": 43.2
+      }
+    },
+    {
+      "file": "grave_bell_f0919.png",
+      "video": "grave_bell",
+      "frame": 919,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0288,
+        "mid": 0.036,
+        "bot": 0.0125
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0326,
+        "right_15pct": 0.0109
+      },
+      "subject_com_pct": {
+        "x": 37.5,
+        "y": 41.0
+      }
+    },
+    {
+      "file": "grave_bell_f0972.png",
+      "video": "grave_bell",
+      "frame": 972,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0034,
+        "mid": 0.0375,
+        "bot": 0.0252
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0265,
+        "right_15pct": 0.0004
+      },
+      "subject_com_pct": {
+        "x": 40.2,
+        "y": 60.4
+      }
+    },
+    {
+      "file": "grave_bell_f1025.png",
+      "video": "grave_bell",
+      "frame": 1025,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0075,
+        "mid": 0.0373,
+        "bot": 0.0282
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0269,
+        "right_15pct": 0.0066
+      },
+      "subject_com_pct": {
+        "x": 42.4,
+        "y": 56.8
+      }
+    },
+    {
+      "file": "grave_bell_f1078.png",
+      "video": "grave_bell",
+      "frame": 1078,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.017,
+        "mid": 0.0366,
+        "bot": 0.0257
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0388,
+        "right_15pct": 0.001
+      },
+      "subject_com_pct": {
+        "x": 39.1,
+        "y": 53.1
+      }
+    },
+    {
+      "file": "grave_bell_f1131.png",
+      "video": "grave_bell",
+      "frame": 1131,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0207,
+        "mid": 0.0386,
+        "bot": 0.0342
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0333,
+        "right_15pct": 0.0188
+      },
+      "subject_com_pct": {
+        "x": 49.2,
+        "y": 53.2
+      }
+    },
+    {
+      "file": "grave_bell_f1185.png",
+      "video": "grave_bell",
+      "frame": 1185,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.055,
+        "mid": 0.1944,
+        "bot": 0.1558
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1369,
+        "right_15pct": 0.1126
+      },
+      "subject_com_pct": {
+        "x": 48.7,
+        "y": 58.2
+      }
+    },
+    {
+      "file": "grave_bell_f1238.png",
+      "video": "grave_bell",
+      "frame": 1238,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0347,
+        "mid": 0.0627,
+        "bot": 0.0793
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0622,
+        "right_15pct": 0.0413
+      },
+      "subject_com_pct": {
+        "x": 48.0,
+        "y": 57.1
+      }
+    },
+    {
+      "file": "grave_bell_f1291.png",
+      "video": "grave_bell",
+      "frame": 1291,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0876,
+        "mid": 0.1793,
+        "bot": 0.0642
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1272,
+        "right_15pct": 0.1084
+      },
+      "subject_com_pct": {
+        "x": 51.4,
+        "y": 46.1
+      }
+    },
+    {
+      "file": "grave_bell_f1344.png",
+      "video": "grave_bell",
+      "frame": 1344,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1092,
+        "mid": 0.1285,
+        "bot": 0.034
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1097,
+        "right_15pct": 0.0853
+      },
+      "subject_com_pct": {
+        "x": 48.6,
+        "y": 38.9
+      }
+    },
+    {
+      "file": "grave_bell_f1397.png",
+      "video": "grave_bell",
+      "frame": 1397,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0372,
+        "mid": 0.0201,
+        "bot": 0.0046
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0432,
+        "right_15pct": 0.0032
+      },
+      "subject_com_pct": {
+        "x": 32.8,
+        "y": 30.2
+      }
+    },
+    {
+      "file": "grave_bell_f1450.png",
+      "video": "grave_bell",
+      "frame": 1450,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0034,
+        "mid": 0.0296,
+        "bot": 0.0356
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0162,
+        "right_15pct": 0.0023
+      },
+      "subject_com_pct": {
+        "x": 47.1,
+        "y": 64.7
+      }
+    },
+    {
+      "file": "grave_bell_f1504.png",
+      "video": "grave_bell",
+      "frame": 1504,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.014,
+        "mid": 0.0255,
+        "bot": 0.015
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0042,
+        "right_15pct": 0.0047
+      },
+      "subject_com_pct": {
+        "x": 48.9,
+        "y": 50.4
+      }
+    },
+    {
+      "file": "grave_bell_f1557.png",
+      "video": "grave_bell",
+      "frame": 1557,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0085,
+        "mid": 0.0393,
+        "bot": 0.0077
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0061,
+        "right_15pct": 0.0067
+      },
+      "subject_com_pct": {
+        "x": 47.9,
+        "y": 49.4
+      }
+    },
+    {
+      "file": "grave_bell_f1610.png",
+      "video": "grave_bell",
+      "frame": 1610,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0194,
+        "mid": 0.1062,
+        "bot": 0.0289
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0572,
+        "right_15pct": 0.0451
+      },
+      "subject_com_pct": {
+        "x": 46.3,
+        "y": 50.3
+      }
+    },
+    {
+      "file": "grave_bell_f1663.png",
+      "video": "grave_bell",
+      "frame": 1663,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0251,
+        "mid": 0.0988,
+        "bot": 0.016
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0543,
+        "right_15pct": 0.0269
+      },
+      "subject_com_pct": {
+        "x": 44.6,
+        "y": 45.2
+      }
+    },
+    {
+      "file": "grave_bell_f1716.png",
+      "video": "grave_bell",
+      "frame": 1716,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0758,
+        "mid": 0.0552,
+        "bot": 0.0106
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0568,
+        "right_15pct": 0.0302
+      },
+      "subject_com_pct": {
+        "x": 45.2,
+        "y": 36.0
+      }
+    },
+    {
+      "file": "grave_bell_f1770.png",
+      "video": "grave_bell",
+      "frame": 1770,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.014,
+        "mid": 0.1284,
+        "bot": 0.0402
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1094,
+        "right_15pct": 0.0489
+      },
+      "subject_com_pct": {
+        "x": 39.9,
+        "y": 55.8
+      }
+    },
+    {
+      "file": "idea_zone_f0015.png",
+      "video": "idea_zone",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0057,
+        "mid": 0.0141,
+        "bot": 0.0754
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.022,
+        "right_15pct": 0.0298
+      },
+      "subject_com_pct": {
+        "x": 52.4,
+        "y": 74.6
+      }
+    },
+    {
+      "file": "idea_zone_f0049.png",
+      "video": "idea_zone",
+      "frame": 49,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0116,
+        "mid": 0.0365,
+        "bot": 0.0581
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0256,
+        "right_15pct": 0.0237
+      },
+      "subject_com_pct": {
+        "x": 50.1,
+        "y": 64.9
+      }
+    },
+    {
+      "file": "idea_zone_f0084.png",
+      "video": "idea_zone",
+      "frame": 84,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0088,
+        "mid": 0.0216,
+        "bot": 0.0727
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.024,
+        "right_15pct": 0.0276
+      },
+      "subject_com_pct": {
+        "x": 50.4,
+        "y": 69.5
+      }
+    },
+    {
+      "file": "idea_zone_f0118.png",
+      "video": "idea_zone",
+      "frame": 118,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0082,
+        "mid": 0.0268,
+        "bot": 0.0493
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0165,
+        "right_15pct": 0.0168
+      },
+      "subject_com_pct": {
+        "x": 49.1,
+        "y": 66.6
+      }
+    },
+    {
+      "file": "idea_zone_f0153.png",
+      "video": "idea_zone",
+      "frame": 153,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0084,
+        "mid": 0.0496,
+        "bot": 0.0516
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0188,
+        "right_15pct": 0.0235
+      },
+      "subject_com_pct": {
+        "x": 49.5,
+        "y": 63.2
+      }
+    },
+    {
+      "file": "idea_zone_f0188.png",
+      "video": "idea_zone",
+      "frame": 188,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0064,
+        "mid": 0.0414,
+        "bot": 0.0583
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0257,
+        "right_15pct": 0.0247
+      },
+      "subject_com_pct": {
+        "x": 48.8,
+        "y": 65.6
+      }
+    },
+    {
+      "file": "idea_zone_f0222.png",
+      "video": "idea_zone",
+      "frame": 222,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0078,
+        "mid": 0.0344,
+        "bot": 0.0647
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0254,
+        "right_15pct": 0.0292
+      },
+      "subject_com_pct": {
+        "x": 49.7,
+        "y": 66.6
+      }
+    },
+    {
+      "file": "idea_zone_f0257.png",
+      "video": "idea_zone",
+      "frame": 257,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0081,
+        "mid": 0.0286,
+        "bot": 0.065
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0227,
+        "right_15pct": 0.0276
+      },
+      "subject_com_pct": {
+        "x": 49.8,
+        "y": 67.0
+      }
+    },
+    {
+      "file": "idea_zone_f0291.png",
+      "video": "idea_zone",
+      "frame": 291,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0093,
+        "mid": 0.0131,
+        "bot": 0.0802
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0286,
+        "right_15pct": 0.0319
+      },
+      "subject_com_pct": {
+        "x": 51.0,
+        "y": 72.8
+      }
+    },
+    {
+      "file": "idea_zone_f0326.png",
+      "video": "idea_zone",
+      "frame": 326,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0175,
+        "mid": 0.0469,
+        "bot": 0.0132
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0227,
+        "right_15pct": 0.0236
+      },
+      "subject_com_pct": {
+        "x": 50.4,
+        "y": 49.4
+      }
+    },
+    {
+      "file": "idea_zone_f0361.png",
+      "video": "idea_zone",
+      "frame": 361,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0,
+        "mid": 0.0137,
+        "bot": 0.007
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.007,
+        "right_15pct": 0.0065
+      },
+      "subject_com_pct": {
+        "x": 48.3,
+        "y": 59.3
+      }
+    },
+    {
+      "file": "idea_zone_f0395.png",
+      "video": "idea_zone",
+      "frame": 395,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0059,
+        "mid": 0.0275,
+        "bot": 0.0699
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0157,
+        "right_15pct": 0.0127
+      },
+      "subject_com_pct": {
+        "x": 45.5,
+        "y": 68.0
+      }
+    },
+    {
+      "file": "idea_zone_f0430.png",
+      "video": "idea_zone",
+      "frame": 430,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.009,
+        "mid": 0.0246,
+        "bot": 0.0688
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0159,
+        "right_15pct": 0.0125
+      },
+      "subject_com_pct": {
+        "x": 45.9,
+        "y": 67.3
+      }
+    },
+    {
+      "file": "idea_zone_f0464.png",
+      "video": "idea_zone",
+      "frame": 464,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0121,
+        "mid": 0.0253,
+        "bot": 0.065
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0163,
+        "right_15pct": 0.0122
+      },
+      "subject_com_pct": {
+        "x": 46.5,
+        "y": 65.1
+      }
+    },
+    {
+      "file": "idea_zone_f0499.png",
+      "video": "idea_zone",
+      "frame": 499,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0123,
+        "mid": 0.0253,
+        "bot": 0.0818
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0163,
+        "right_15pct": 0.0131
+      },
+      "subject_com_pct": {
+        "x": 46.4,
+        "y": 67.1
+      }
+    },
+    {
+      "file": "idea_zone_f0534.png",
+      "video": "idea_zone",
+      "frame": 534,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0044,
+        "mid": 0.0413,
+        "bot": 0.0817
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0226,
+        "right_15pct": 0.0238
+      },
+      "subject_com_pct": {
+        "x": 49.4,
+        "y": 70.0
+      }
+    },
+    {
+      "file": "idea_zone_f0568.png",
+      "video": "idea_zone",
+      "frame": 568,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0023,
+        "mid": 0.0206,
+        "bot": 0.0511
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0188,
+        "right_15pct": 0.0095
+      },
+      "subject_com_pct": {
+        "x": 48.3,
+        "y": 73.3
+      }
+    },
+    {
+      "file": "idea_zone_f0603.png",
+      "video": "idea_zone",
+      "frame": 603,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0023,
+        "mid": 0.0158,
+        "bot": 0.0166
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0082,
+        "right_15pct": 0.0127
+      },
+      "subject_com_pct": {
+        "x": 52.8,
+        "y": 63.5
+      }
+    },
+    {
+      "file": "idea_zone_f0637.png",
+      "video": "idea_zone",
+      "frame": 637,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.022,
+        "mid": 0.028,
+        "bot": 0.0341
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0192,
+        "right_15pct": 0.0148
+      },
+      "subject_com_pct": {
+        "x": 48.7,
+        "y": 55.4
+      }
+    },
+    {
+      "file": "idea_zone_f0672.png",
+      "video": "idea_zone",
+      "frame": 672,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.024,
+        "mid": 0.0332,
+        "bot": 0.0362
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0114,
+        "right_15pct": 0.017
+      },
+      "subject_com_pct": {
+        "x": 52.4,
+        "y": 52.4
+      }
+    },
+    {
+      "file": "idea_zone_f0707.png",
+      "video": "idea_zone",
+      "frame": 707,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0235,
+        "mid": 0.0341,
+        "bot": 0.0438
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0252,
+        "right_15pct": 0.0181
+      },
+      "subject_com_pct": {
+        "x": 49.0,
+        "y": 56.2
+      }
+    },
+    {
+      "file": "idea_zone_f0741.png",
+      "video": "idea_zone",
+      "frame": 741,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0206,
+        "mid": 0.02,
+        "bot": 0.0218
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.009,
+        "right_15pct": 0.0082
+      },
+      "subject_com_pct": {
+        "x": 44.1,
+        "y": 53.1
+      }
+    },
+    {
+      "file": "idea_zone_f0776.png",
+      "video": "idea_zone",
+      "frame": 776,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0349,
+        "mid": 0.0334,
+        "bot": 0.0239
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0084,
+        "right_15pct": 0.0114
+      },
+      "subject_com_pct": {
+        "x": 52.7,
+        "y": 45.9
+      }
+    },
+    {
+      "file": "idea_zone_f0810.png",
+      "video": "idea_zone",
+      "frame": 810,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0341,
+        "mid": 0.0295,
+        "bot": 0.0552
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0258,
+        "right_15pct": 0.0195
+      },
+      "subject_com_pct": {
+        "x": 47.5,
+        "y": 57.3
+      }
+    },
+    {
+      "file": "idea_zone_f0845.png",
+      "video": "idea_zone",
+      "frame": 845,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0332,
+        "mid": 0.0322,
+        "bot": 0.0564
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0245,
+        "right_15pct": 0.0214
+      },
+      "subject_com_pct": {
+        "x": 48.6,
+        "y": 56.0
+      }
+    },
+    {
+      "file": "idea_zone_f0880.png",
+      "video": "idea_zone",
+      "frame": 880,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0331,
+        "mid": 0.035,
+        "bot": 0.025
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0455,
+        "right_15pct": 0.034
+      },
+      "subject_com_pct": {
+        "x": 47.9,
+        "y": 46.3
+      }
+    },
+    {
+      "file": "idea_zone_f0914.png",
+      "video": "idea_zone",
+      "frame": 914,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0472,
+        "mid": 0.0634,
+        "bot": 0.0345
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0444,
+        "right_15pct": 0.0415
+      },
+      "subject_com_pct": {
+        "x": 48.2,
+        "y": 47.3
+      }
+    },
+    {
+      "file": "idea_zone_f0949.png",
+      "video": "idea_zone",
+      "frame": 949,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0182,
+        "mid": 0.0666,
+        "bot": 0.0408
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0098,
+        "right_15pct": 0.0083
+      },
+      "subject_com_pct": {
+        "x": 47.3,
+        "y": 54.9
+      }
+    },
+    {
+      "file": "idea_zone_f0983.png",
+      "video": "idea_zone",
+      "frame": 983,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0248,
+        "mid": 0.0541,
+        "bot": 0.0364
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0115,
+        "right_15pct": 0.0086
+      },
+      "subject_com_pct": {
+        "x": 43.4,
+        "y": 52.3
+      }
+    },
+    {
+      "file": "idea_zone_f1018.png",
+      "video": "idea_zone",
+      "frame": 1018,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0295,
+        "mid": 0.0515,
+        "bot": 0.0347
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0105,
+        "right_15pct": 0.0087
+      },
+      "subject_com_pct": {
+        "x": 43.5,
+        "y": 50.6
+      }
+    },
+    {
+      "file": "idea_zone_f1053.png",
+      "video": "idea_zone",
+      "frame": 1053,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0291,
+        "mid": 0.076,
+        "bot": 0.0418
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0107,
+        "right_15pct": 0.011
+      },
+      "subject_com_pct": {
+        "x": 40.4,
+        "y": 52.3
+      }
+    },
+    {
+      "file": "idea_zone_f1087.png",
+      "video": "idea_zone",
+      "frame": 1087,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0383,
+        "mid": 0.0824,
+        "bot": 0.0539
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0926,
+        "right_15pct": 0.0146
+      },
+      "subject_com_pct": {
+        "x": 34.9,
+        "y": 53.2
+      }
+    },
+    {
+      "file": "idea_zone_f1122.png",
+      "video": "idea_zone",
+      "frame": 1122,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0223,
+        "mid": 0.0219,
+        "bot": 0.0403
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0232,
+        "right_15pct": 0.0249
+      },
+      "subject_com_pct": {
+        "x": 53.3,
+        "y": 59.4
+      }
+    },
+    {
+      "file": "idea_zone_f1157.png",
+      "video": "idea_zone",
+      "frame": 1157,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0252,
+        "mid": 0.011,
+        "bot": 0.0644
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0202,
+        "right_15pct": 0.0158
+      },
+      "subject_com_pct": {
+        "x": 50.4,
+        "y": 64.1
+      }
+    },
+    {
+      "file": "japan_job_f0015.png",
+      "video": "japan_job",
+      "frame": 15,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.006,
+        "mid": 0.0582,
+        "bot": 0.0126
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0135,
+        "right_15pct": 0.0081
+      },
+      "subject_com_pct": {
+        "x": 48.3,
+        "y": 54.7
+      }
+    },
+    {
+      "file": "japan_job_f0069.png",
+      "video": "japan_job",
+      "frame": 69,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0003,
+        "mid": 0.0488,
+        "bot": 0.0202
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0167,
+        "right_15pct": 0.0076
+      },
+      "subject_com_pct": {
+        "x": 46.1,
+        "y": 60.0
+      }
+    },
+    {
+      "file": "japan_job_f0123.png",
+      "video": "japan_job",
+      "frame": 123,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0335,
+        "mid": 0.0465,
+        "bot": 0.0334
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0351,
+        "right_15pct": 0.0099
+      },
+      "subject_com_pct": {
+        "x": 44.0,
+        "y": 50.4
+      }
+    },
+    {
+      "file": "japan_job_f0177.png",
+      "video": "japan_job",
+      "frame": 177,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.004,
+        "mid": 0.083,
+        "bot": 0.0369
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0279,
+        "right_15pct": 0.0404
+      },
+      "subject_com_pct": {
+        "x": 49.9,
+        "y": 57.6
+      }
+    },
+    {
+      "file": "japan_job_f0231.png",
+      "video": "japan_job",
+      "frame": 231,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0304,
+        "mid": 0.0919,
+        "bot": 0.0374
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0483,
+        "right_15pct": 0.0514
+      },
+      "subject_com_pct": {
+        "x": 49.4,
+        "y": 52.0
+      }
+    },
+    {
+      "file": "japan_job_f0285.png",
+      "video": "japan_job",
+      "frame": 285,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0045,
+        "mid": 0.0551,
+        "bot": 0.0351
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0116,
+        "right_15pct": 0.0142
+      },
+      "subject_com_pct": {
+        "x": 49.9,
+        "y": 57.7
+      }
+    },
+    {
+      "file": "japan_job_f0339.png",
+      "video": "japan_job",
+      "frame": 339,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0335,
+        "mid": 0.0569,
+        "bot": 0.044
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0449,
+        "right_15pct": 0.025
+      },
+      "subject_com_pct": {
+        "x": 46.1,
+        "y": 53.6
+      }
+    },
+    {
+      "file": "japan_job_f0393.png",
+      "video": "japan_job",
+      "frame": 393,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0452,
+        "mid": 0.0697,
+        "bot": 0.0383
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.038,
+        "right_15pct": 0.0536
+      },
+      "subject_com_pct": {
+        "x": 50.9,
+        "y": 49.3
+      }
+    },
+    {
+      "file": "japan_job_f0447.png",
+      "video": "japan_job",
+      "frame": 447,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0298,
+        "mid": 0.062,
+        "bot": 0.0391
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0318,
+        "right_15pct": 0.0269
+      },
+      "subject_com_pct": {
+        "x": 51.9,
+        "y": 52.2
+      }
+    },
+    {
+      "file": "japan_job_f0501.png",
+      "video": "japan_job",
+      "frame": 501,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0347,
+        "mid": 0.0925,
+        "bot": 0.0426
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0435,
+        "right_15pct": 0.0564
+      },
+      "subject_com_pct": {
+        "x": 51.7,
+        "y": 51.9
+      }
+    },
+    {
+      "file": "japan_job_f0555.png",
+      "video": "japan_job",
+      "frame": 555,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0395,
+        "mid": 0.0612,
+        "bot": 0.0094
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0207,
+        "right_15pct": 0.0271
+      },
+      "subject_com_pct": {
+        "x": 50.2,
+        "y": 41.9
+      }
+    },
+    {
+      "file": "japan_job_f0610.png",
+      "video": "japan_job",
+      "frame": 610,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0421,
+        "mid": 0.0672,
+        "bot": 0.0294
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0406,
+        "right_15pct": 0.042
+      },
+      "subject_com_pct": {
+        "x": 49.3,
+        "y": 46.3
+      }
+    },
+    {
+      "file": "japan_job_f0664.png",
+      "video": "japan_job",
+      "frame": 664,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0016,
+        "mid": 0.0951,
+        "bot": 0.0479
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0391,
+        "right_15pct": 0.0637
+      },
+      "subject_com_pct": {
+        "x": 56.6,
+        "y": 59.0
+      }
+    },
+    {
+      "file": "japan_job_f0718.png",
+      "video": "japan_job",
+      "frame": 718,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0278,
+        "mid": 0.0866,
+        "bot": 0.0453
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0204,
+        "right_15pct": 0.0634
+      },
+      "subject_com_pct": {
+        "x": 58.0,
+        "y": 52.9
+      }
+    },
+    {
+      "file": "japan_job_f0772.png",
+      "video": "japan_job",
+      "frame": 772,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0229,
+        "mid": 0.0612,
+        "bot": 0.0284
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0367,
+        "right_15pct": 0.0329
+      },
+      "subject_com_pct": {
+        "x": 48.6,
+        "y": 52.2
+      }
+    },
+    {
+      "file": "japan_job_f0826.png",
+      "video": "japan_job",
+      "frame": 826,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.002,
+        "mid": 0.1068,
+        "bot": 0.0182
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.026,
+        "right_15pct": 0.0572
+      },
+      "subject_com_pct": {
+        "x": 57.8,
+        "y": 53.4
+      }
+    },
+    {
+      "file": "japan_job_f0880.png",
+      "video": "japan_job",
+      "frame": 880,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0034,
+        "mid": 0.0233,
+        "bot": 0.0037
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0,
+        "right_15pct": 0.0
+      },
+      "subject_com_pct": {
+        "x": 42.7,
+        "y": 49.9
+      }
+    },
+    {
+      "file": "japan_job_f0934.png",
+      "video": "japan_job",
+      "frame": 934,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0207,
+        "mid": 0.0493,
+        "bot": 0.0394
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0228,
+        "right_15pct": 0.0574
+      },
+      "subject_com_pct": {
+        "x": 58.8,
+        "y": 55.0
+      }
+    },
+    {
+      "file": "japan_job_f0988.png",
+      "video": "japan_job",
+      "frame": 988,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0149,
+        "mid": 0.0405,
+        "bot": 0.032
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0219,
+        "right_15pct": 0.048
+      },
+      "subject_com_pct": {
+        "x": 52.4,
+        "y": 54.6
+      }
+    },
+    {
+      "file": "japan_job_f1042.png",
+      "video": "japan_job",
+      "frame": 1042,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0288,
+        "mid": 0.047,
+        "bot": 0.033
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0292,
+        "right_15pct": 0.059
+      },
+      "subject_com_pct": {
+        "x": 57.7,
+        "y": 50.2
+      }
+    },
+    {
+      "file": "japan_job_f1096.png",
+      "video": "japan_job",
+      "frame": 1096,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.006,
+        "mid": 0.0726,
+        "bot": 0.0343
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0282,
+        "right_15pct": 0.0133
+      },
+      "subject_com_pct": {
+        "x": 44.0,
+        "y": 56.8
+      }
+    },
+    {
+      "file": "japan_job_f1150.png",
+      "video": "japan_job",
+      "frame": 1150,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0861,
+        "mid": 0.0877,
+        "bot": 0.0797
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0872,
+        "right_15pct": 0.024
+      },
+      "subject_com_pct": {
+        "x": 42.3,
+        "y": 49.7
+      }
+    },
+    {
+      "file": "japan_job_f1205.png",
+      "video": "japan_job",
+      "frame": 1205,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0326,
+        "mid": 0.0808,
+        "bot": 0.0295
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0447,
+        "right_15pct": 0.0181
+      },
+      "subject_com_pct": {
+        "x": 46.5,
+        "y": 51.1
+      }
+    },
+    {
+      "file": "japan_job_f1259.png",
+      "video": "japan_job",
+      "frame": 1259,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0243,
+        "mid": 0.0591,
+        "bot": 0.0536
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0654,
+        "right_15pct": 0.0122
+      },
+      "subject_com_pct": {
+        "x": 40.7,
+        "y": 56.2
+      }
+    },
+    {
+      "file": "japan_job_f1313.png",
+      "video": "japan_job",
+      "frame": 1313,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0236,
+        "mid": 0.0945,
+        "bot": 0.0379
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0322,
+        "right_15pct": 0.0616
+      },
+      "subject_com_pct": {
+        "x": 55.4,
+        "y": 53.4
+      }
+    },
+    {
+      "file": "japan_job_f1367.png",
+      "video": "japan_job",
+      "frame": 1367,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0675,
+        "mid": 0.046,
+        "bot": 0.0343
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.053,
+        "right_15pct": 0.0193
+      },
+      "subject_com_pct": {
+        "x": 40.3,
+        "y": 41.8
+      }
+    },
+    {
+      "file": "japan_job_f1421.png",
+      "video": "japan_job",
+      "frame": 1421,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0704,
+        "mid": 0.033,
+        "bot": 0.0301
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0359,
+        "right_15pct": 0.0232
+      },
+      "subject_com_pct": {
+        "x": 43.3,
+        "y": 39.3
+      }
+    },
+    {
+      "file": "japan_job_f1475.png",
+      "video": "japan_job",
+      "frame": 1475,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0322,
+        "mid": 0.067,
+        "bot": 0.0287
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0551,
+        "right_15pct": 0.0135
+      },
+      "subject_com_pct": {
+        "x": 44.0,
+        "y": 50.0
+      }
+    },
+    {
+      "file": "japan_job_f1529.png",
+      "video": "japan_job",
+      "frame": 1529,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0066,
+        "mid": 0.0266,
+        "bot": 0.0306
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0133,
+        "right_15pct": 0.0118
+      },
+      "subject_com_pct": {
+        "x": 53.1,
+        "y": 63.2
+      }
+    },
+    {
+      "file": "japan_job_f1583.png",
+      "video": "japan_job",
+      "frame": 1583,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.009,
+        "mid": 0.0484,
+        "bot": 0.0148
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0288,
+        "right_15pct": 0.0099
+      },
+      "subject_com_pct": {
+        "x": 42.8,
+        "y": 51.9
+      }
+    },
+    {
+      "file": "japan_job_f1637.png",
+      "video": "japan_job",
+      "frame": 1637,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0155,
+        "mid": 0.0562,
+        "bot": 0.0209
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0485,
+        "right_15pct": 0.0042
+      },
+      "subject_com_pct": {
+        "x": 37.0,
+        "y": 51.3
+      }
+    },
+    {
+      "file": "japan_job_f1691.png",
+      "video": "japan_job",
+      "frame": 1691,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0093,
+        "mid": 0.0647,
+        "bot": 0.0204
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0463,
+        "right_15pct": 0.0179
+      },
+      "subject_com_pct": {
+        "x": 44.4,
+        "y": 51.0
+      }
+    },
+    {
+      "file": "japan_job_f1745.png",
+      "video": "japan_job",
+      "frame": 1745,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0154,
+        "mid": 0.0648,
+        "bot": 0.0092
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0077,
+        "right_15pct": 0.035
+      },
+      "subject_com_pct": {
+        "x": 51.8,
+        "y": 45.1
+      }
+    },
+    {
+      "file": "japan_job_f1800.png",
+      "video": "japan_job",
+      "frame": 1800,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0133,
+        "mid": 0.0403,
+        "bot": 0.0587
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0451,
+        "right_15pct": 0.0181
+      },
+      "subject_com_pct": {
+        "x": 46.5,
+        "y": 60.9
+      }
+    },
+    {
+      "file": "storm_oil_f0015.png",
+      "video": "storm_oil",
+      "frame": 15,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.042,
+        "mid": 0.0707,
+        "bot": 0.0679
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.059,
+        "right_15pct": 0.0541
+      },
+      "subject_com_pct": {
+        "x": 50.4,
+        "y": 52.6
+      }
+    },
+    {
+      "file": "storm_oil_f0072.png",
+      "video": "storm_oil",
+      "frame": 72,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.057,
+        "mid": 0.0761,
+        "bot": 0.0236
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0603,
+        "right_15pct": 0.0543
+      },
+      "subject_com_pct": {
+        "x": 49.1,
+        "y": 41.7
+      }
+    },
+    {
+      "file": "storm_oil_f0130.png",
+      "video": "storm_oil",
+      "frame": 130,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0466,
+        "mid": 0.0885,
+        "bot": 0.0366
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0374,
+        "right_15pct": 0.1052
+      },
+      "subject_com_pct": {
+        "x": 59.0,
+        "y": 46.7
+      }
+    },
+    {
+      "file": "storm_oil_f0188.png",
+      "video": "storm_oil",
+      "frame": 188,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0554,
+        "mid": 0.1418,
+        "bot": 0.0224
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0675,
+        "right_15pct": 0.0604
+      },
+      "subject_com_pct": {
+        "x": 50.0,
+        "y": 44.2
+      }
+    },
+    {
+      "file": "storm_oil_f0246.png",
+      "video": "storm_oil",
+      "frame": 246,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0561,
+        "mid": 0.1308,
+        "bot": 0.0416
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.074,
+        "right_15pct": 0.0851
+      },
+      "subject_com_pct": {
+        "x": 50.4,
+        "y": 45.4
+      }
+    },
+    {
+      "file": "storm_oil_f0303.png",
+      "video": "storm_oil",
+      "frame": 303,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0542,
+        "mid": 0.1194,
+        "bot": 0.0465
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0704,
+        "right_15pct": 0.0827
+      },
+      "subject_com_pct": {
+        "x": 51.3,
+        "y": 46.5
+      }
+    },
+    {
+      "file": "storm_oil_f0361.png",
+      "video": "storm_oil",
+      "frame": 361,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0379,
+        "mid": 0.1147,
+        "bot": 0.0847
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0759,
+        "right_15pct": 0.0453
+      },
+      "subject_com_pct": {
+        "x": 48.4,
+        "y": 56.3
+      }
+    },
+    {
+      "file": "storm_oil_f0419.png",
+      "video": "storm_oil",
+      "frame": 419,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0292,
+        "mid": 0.0902,
+        "bot": 0.0415
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0462,
+        "right_15pct": 0.0459
+      },
+      "subject_com_pct": {
+        "x": 51.9,
+        "y": 51.8
+      }
+    },
+    {
+      "file": "storm_oil_f0477.png",
+      "video": "storm_oil",
+      "frame": 477,
+      "mood": "golden_or_warm_pool",
+      "thirds_edge_density": {
+        "top": 0.0261,
+        "mid": 0.0865,
+        "bot": 0.0361
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0623,
+        "right_15pct": 0.0471
+      },
+      "subject_com_pct": {
+        "x": 50.8,
+        "y": 52.4
+      }
+    },
+    {
+      "file": "storm_oil_f0535.png",
+      "video": "storm_oil",
+      "frame": 535,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.1035,
+        "mid": 0.1006,
+        "bot": 0.0623
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0912,
+        "right_15pct": 0.0905
+      },
+      "subject_com_pct": {
+        "x": 49.8,
+        "y": 42.9
+      }
+    },
+    {
+      "file": "storm_oil_f0592.png",
+      "video": "storm_oil",
+      "frame": 592,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.046,
+        "mid": 0.1558,
+        "bot": 0.1153
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.1335,
+        "right_15pct": 0.0602
+      },
+      "subject_com_pct": {
+        "x": 42.3,
+        "y": 56.8
+      }
+    },
+    {
+      "file": "storm_oil_f0650.png",
+      "video": "storm_oil",
+      "frame": 650,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0466,
+        "mid": 0.1514,
+        "bot": 0.1119
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0665,
+        "right_15pct": 0.1179
+      },
+      "subject_com_pct": {
+        "x": 56.4,
+        "y": 57.6
+      }
+    },
+    {
+      "file": "storm_oil_f0708.png",
+      "video": "storm_oil",
+      "frame": 708,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0259,
+        "mid": 0.093,
+        "bot": 0.0628
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0348,
+        "right_15pct": 0.0471
+      },
+      "subject_com_pct": {
+        "x": 51.8,
+        "y": 57.9
+      }
+    },
+    {
+      "file": "storm_oil_f0766.png",
+      "video": "storm_oil",
+      "frame": 766,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0312,
+        "mid": 0.083,
+        "bot": 0.0577
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0308,
+        "right_15pct": 0.0634
+      },
+      "subject_com_pct": {
+        "x": 54.6,
+        "y": 56.0
+      }
+    },
+    {
+      "file": "storm_oil_f0824.png",
+      "video": "storm_oil",
+      "frame": 824,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0009,
+        "mid": 0.0543,
+        "bot": 0.0117
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0055,
+        "right_15pct": 0.0073
+      },
+      "subject_com_pct": {
+        "x": 53.7,
+        "y": 57.1
+      }
+    },
+    {
+      "file": "storm_oil_f0881.png",
+      "video": "storm_oil",
+      "frame": 881,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0059,
+        "mid": 0.0601,
+        "bot": 0.005
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0105,
+        "right_15pct": 0.0134
+      },
+      "subject_com_pct": {
+        "x": 52.3,
+        "y": 49.7
+      }
+    },
+    {
+      "file": "storm_oil_f0939.png",
+      "video": "storm_oil",
+      "frame": 939,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0587,
+        "mid": 0.077,
+        "bot": 0.0665
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0379,
+        "right_15pct": 0.0829
+      },
+      "subject_com_pct": {
+        "x": 56.7,
+        "y": 52.4
+      }
+    },
+    {
+      "file": "storm_oil_f0997.png",
+      "video": "storm_oil",
+      "frame": 997,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.124,
+        "mid": 0.0862,
+        "bot": 0.0276
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0822,
+        "right_15pct": 0.0482
+      },
+      "subject_com_pct": {
+        "x": 46.2,
+        "y": 36.3
+      }
+    },
+    {
+      "file": "storm_oil_f1055.png",
+      "video": "storm_oil",
+      "frame": 1055,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0224,
+        "mid": 0.0741,
+        "bot": 0.0445
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0152,
+        "right_15pct": 0.1155
+      },
+      "subject_com_pct": {
+        "x": 73.0,
+        "y": 54.8
+      }
+    },
+    {
+      "file": "storm_oil_f1112.png",
+      "video": "storm_oil",
+      "frame": 1112,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0539,
+        "mid": 0.0912,
+        "bot": 0.0217
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0715,
+        "right_15pct": 0.0365
+      },
+      "subject_com_pct": {
+        "x": 44.5,
+        "y": 43.3
+      }
+    },
+    {
+      "file": "storm_oil_f1170.png",
+      "video": "storm_oil",
+      "frame": 1170,
+      "mood": "night_or_dark_interior",
+      "thirds_edge_density": {
+        "top": 0.0161,
+        "mid": 0.0538,
+        "bot": 0.0353
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0551,
+        "right_15pct": 0.0103
+      },
+      "subject_com_pct": {
+        "x": 41.7,
+        "y": 55.5
+      }
+    },
+    {
+      "file": "storm_oil_f1228.png",
+      "video": "storm_oil",
+      "frame": 1228,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0003,
+        "mid": 0.0287,
+        "bot": 0.007
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0084,
+        "right_15pct": 0.0062
+      },
+      "subject_com_pct": {
+        "x": 45.1,
+        "y": 54.3
+      }
+    },
+    {
+      "file": "storm_oil_f1286.png",
+      "video": "storm_oil",
+      "frame": 1286,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0289,
+        "mid": 0.0375,
+        "bot": 0.0253
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0338,
+        "right_15pct": 0.0382
+      },
+      "subject_com_pct": {
+        "x": 51.5,
+        "y": 50.7
+      }
+    },
+    {
+      "file": "storm_oil_f1344.png",
+      "video": "storm_oil",
+      "frame": 1344,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0536,
+        "mid": 0.0884,
+        "bot": 0.0397
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0535,
+        "right_15pct": 0.0507
+      },
+      "subject_com_pct": {
+        "x": 49.3,
+        "y": 47.3
+      }
+    },
+    {
+      "file": "storm_oil_f1401.png",
+      "video": "storm_oil",
+      "frame": 1401,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0492,
+        "mid": 0.0817,
+        "bot": 0.0457
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0553,
+        "right_15pct": 0.0397
+      },
+      "subject_com_pct": {
+        "x": 47.8,
+        "y": 49.0
+      }
+    },
+    {
+      "file": "storm_oil_f1459.png",
+      "video": "storm_oil",
+      "frame": 1459,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0512,
+        "mid": 0.0988,
+        "bot": 0.0338
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0667,
+        "right_15pct": 0.0638
+      },
+      "subject_com_pct": {
+        "x": 51.0,
+        "y": 47.4
+      }
+    },
+    {
+      "file": "storm_oil_f1517.png",
+      "video": "storm_oil",
+      "frame": 1517,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0225,
+        "mid": 0.0292,
+        "bot": 0.0234
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0222,
+        "right_15pct": 0.0162
+      },
+      "subject_com_pct": {
+        "x": 49.4,
+        "y": 48.8
+      }
+    },
+    {
+      "file": "storm_oil_f1575.png",
+      "video": "storm_oil",
+      "frame": 1575,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0344,
+        "mid": 0.0099,
+        "bot": 0.0131
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0028,
+        "right_15pct": 0.0043
+      },
+      "subject_com_pct": {
+        "x": 53.8,
+        "y": 35.9
+      }
+    },
+    {
+      "file": "storm_oil_f1633.png",
+      "video": "storm_oil",
+      "frame": 1633,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0262,
+        "mid": 0.0657,
+        "bot": 0.0249
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0262,
+        "right_15pct": 0.0217
+      },
+      "subject_com_pct": {
+        "x": 46.7,
+        "y": 49.1
+      }
+    },
+    {
+      "file": "storm_oil_f1690.png",
+      "video": "storm_oil",
+      "frame": 1690,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0176,
+        "mid": 0.0654,
+        "bot": 0.0099
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0181,
+        "right_15pct": 0.027
+      },
+      "subject_com_pct": {
+        "x": 52.1,
+        "y": 48.3
+      }
+    },
+    {
+      "file": "storm_oil_f1748.png",
+      "video": "storm_oil",
+      "frame": 1748,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0202,
+        "mid": 0.0711,
+        "bot": 0.0134
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0109,
+        "right_15pct": 0.0232
+      },
+      "subject_com_pct": {
+        "x": 50.8,
+        "y": 44.0
+      }
+    },
+    {
+      "file": "storm_oil_f1806.png",
+      "video": "storm_oil",
+      "frame": 1806,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.042,
+        "mid": 0.0688,
+        "bot": 0.0123
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0243,
+        "right_15pct": 0.0205
+      },
+      "subject_com_pct": {
+        "x": 52.6,
+        "y": 40.7
+      }
+    },
+    {
+      "file": "storm_oil_f1864.png",
+      "video": "storm_oil",
+      "frame": 1864,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0197,
+        "mid": 0.0785,
+        "bot": 0.0238
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0296,
+        "right_15pct": 0.0159
+      },
+      "subject_com_pct": {
+        "x": 46.2,
+        "y": 50.6
+      }
+    },
+    {
+      "file": "storm_oil_f1922.png",
+      "video": "storm_oil",
+      "frame": 1922,
+      "mood": "daylight_or_bright",
+      "thirds_edge_density": {
+        "top": 0.0137,
+        "mid": 0.0643,
+        "bot": 0.0342
+      },
+      "fg_edge_occupancy": {
+        "left_15pct": 0.0456,
+        "right_15pct": 0.007
+      },
+      "subject_com_pct": {
+        "x": 40.4,
+        "y": 57.3
+      }
+    }
+  ]
+}
