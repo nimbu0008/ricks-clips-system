@@ -39,7 +39,7 @@ def main():
     r = whisper.load_model(a.model).transcribe(str(a.video), word_timestamps=True, language='en', fp16=False)
     words = [{'w': w['word'].strip(), 's': round(w['start'], 3), 'e': round(w['end'], 3)}
              for seg in r['segments'] for w in seg.get('words', [])]
-    Path(a.out).write_text(json.dumps({'model': f'openai-whisper {a.model}', 'text': r['text'].strip(), 'words': words}, indent=0))
+    Path(a.out).write_text(json.dumps({'model': f'openai-whisper {a.model}', 'text': r['text'].strip(), 'words': words}, indent=0), encoding='utf-8')
 
 
 if __name__ == '__main__':

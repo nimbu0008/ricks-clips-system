@@ -56,6 +56,7 @@ P061 | yes/no | exact pixel observation from stills/strips (shots 2, 4)
    - Warm-lit highlights + cool blue shadows **without purple/navy color soup**; night scenes anchored by **one deep dominant color + one bright focal spot**.
 5. **Block 5 — Camera & Moving Dissolves (Agent 05):**
    - Camera motion substitutes for character motion; continuous velocity floor (`≥ 22%`); **`~0.25 s` (~6-frame) moving dissolves** where *both* shots stay in motion across the join (`113/154` reference joins).
+   - **Enforce `CAMERA_GLIDE_MASTER_SPEC.md` 4 Automated Camera Checks:** `CHECK_NO_STATIC_SLIDESHOW` (`> 0.45 px/f` on `≥ 95%` frames), `CHECK_ZERO_CAMERA_SHAKE` (`0` high-freq `> 3 Hz` flips, accel var `< 0.35 px/f²`), `CHECK_TRUE_3D_PARALLAX` (fg/bg flow differential, zero 2D Ken Burns), and `CHECK_NO_DEAD_CUT_EDGES` (edge-frame speed `≥ 40%` of shot median).
 6. **Block 6 — Sound & Beat Sync (Agent 07):**
    - Zero narrator dead air (`3.5–4.1 words/s`), `0–3 f` pre-word visual peaks, pitched micro-foley on every action.
 

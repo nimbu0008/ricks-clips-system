@@ -3,6 +3,9 @@
 > **Role:** Real-World Physics, Cause-and-Effect Story Logic, Camera Motion Grammar & Word-Sync Enforcer.  
 > **Owned Files:** `story.ts` (`SHOTS`, `XFADE`, `FLASH_AT`, `CAMS`, `KICKS`, `DOF`/`dofAt`, `FOREGROUND`)  
 > **Primary References:**  
+> - `../CAMERA_GLIDE_MASTER_SPEC.md` (`CinematicGlideCamera`, 6 signature 3D spline archetypes, anti-slideshow & anti-shake rules)  
+> - `../ONETAKE_AND_CINEMATIC_KNOWLEDGE_EXTRACTED.md` + `../onetake_skill/` (`SKILL.md`, `onetake-nocut-agent.md`, `lib/motion.js`, `scripts/probe.py`)  
+> - `../cinematic-skills/skills/shot-director/` (`SKILL.md`, `references/moves.md`, `references/time-and-space.md`, `references/depth-renderer.md`)  
 > - `C:\Users\Acer\.gemini\config\skills\cartoon-3d-short\references\reports\motion.md`  
 > - `C:\Users\Acer\.gemini\config\skills\cartoon-3d-short\references\STYLE_BIBLE.md`
 

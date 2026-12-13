@@ -112,7 +112,8 @@ Do not give one closeness percentage. The judged part has no common scale with t
 - `scripts/measure.py`: the measurement. It ports the research's stage-1 tools: frame metrics, global motion, update rate, shot detection and per-shot aggregation.
 - `scripts/motion_lib.py`: the research's motion estimator, unchanged.
 - `scripts/transcribe.py`: the narration, word by word (openai-whisper). `measure.py --transcribe` runs it in its own process.
-- `scripts/compare.py`: the 24 checks and the report.
+- `scripts/compare.py`: the 24 checks, the 4 `CAMERA_GLIDE_MASTER_SPEC.md` camera-glide checks, and the report.
+- `scripts/camera_glide_checks.py`: enforces `CHECK_NO_STATIC_SLIDESHOW`, `CHECK_ZERO_CAMERA_SHAKE`, `CHECK_TRUE_3D_PARALLAX`, and `CHECK_NO_DEAD_CUT_EDGES` against `frames.csv`.
 - `scripts/patterns.py`: the 30 measured patterns and `to_judge.md`.
 - `scripts/reference.py`: reads the reference values from `research/`.
 - `references/how_to_check.csv`: how each of the 214 registry records is checked.

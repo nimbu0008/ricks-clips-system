@@ -21,6 +21,7 @@
 <body>
 <script type="module">
   import * as THREE from './lib/three.module.js';
+  import { CinematicGlideCamera } from './lib/CinematicGlideCamera.js';
 
   // --- Renderer & Scene ---
   const width = window.innerWidth || 1080;
@@ -593,21 +594,44 @@
   scene.add(particles);
 
   // ==========================================================
-  // ANIMATION LOOP: Subtle 3D Camera Drift (Parallax Proof)
+  // ANIMATION LOOP: Butter-Smooth Dual-Spline 3D Parallax Glide
+  // (CAMERA_GLIDE_MASTER_SPEC.md — Zero Math.sin shake)
   // ==========================================================
-  const startTime = performance.now();
-  function animate(now) {
-    const t = (now - startTime) * 0.001;
-    // Gentle sinusoidal camera drift reveals Z-layer parallax
-    camera.position.x = Math.sin(t * 0.55) * 0.55;
-    camera.position.y = 2.2 + Math.cos(t * 0.4) * 0.22;
-    camera.lookAt(0, 1.8, -12);
+  const glideCamera = new CinematicGlideCamera(
+    camera,
+    [
+      [-0.70, 2.35, 9.2],
+      [-0.15, 2.22, 8.6],
+      [0.45, 2.12, 7.9],
+      [0.82, 2.04, 7.3],
+    ],
+    [
+      [-0.15, 1.80, -12.0],
+      [0.00, 1.82, -12.0],
+      [0.12, 1.85, -12.0],
+      [0.20, 1.88, -12.0],
+    ],
+    { fovStart: 43, fovEnd: 40, tStart: 0.08, tEnd: 0.92 }
+  );
 
-    particles.position.y = Math.sin(t * 0.7) * 0.15;
+  window.__seek = (frameIndex, totalFrames = 120) => {
+    glideCamera.update(frameIndex, totalFrames);
+    particles.position.y = (frameIndex / Math.max(1, totalFrames - 1)) * 0.18;
+    renderer.render(scene, camera);
+    window.__READY__ = true;
+  };
+
+  let frameCounter = 0;
+  const totalDemoFrames = 180;
+  function animate() {
+    glideCamera.update(frameCounter % totalDemoFrames, totalDemoFrames);
+    particles.position.y = ((frameCounter % totalDemoFrames) / totalDemoFrames) * 0.18;
+    frameCounter += 1;
     renderer.render(scene, camera);
     window.__READY__ = true;
     requestAnimationFrame(animate);
   }
+  window.__seek(0, totalDemoFrames);
   requestAnimationFrame(animate);
 </script>
 </body>

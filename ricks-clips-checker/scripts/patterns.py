@@ -390,4 +390,4 @@ def write_to_judge(run, P, to, ear, no_words):
     L += ['## By ear (the maker listens)', '']
     for pid in ear.index:
         L.append(f'- **{pid}** {P.loc[pid, "title"].strip()}')
-    (run / 'to_judge.md').write_text('\n'.join(L) + '\n')
+    (run / 'to_judge.md').write_text('\n'.join(L) + '\n', encoding='utf-8')

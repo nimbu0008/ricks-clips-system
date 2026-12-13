@@ -16,6 +16,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reference  # noqa: E402
 import patterns as PT  # noqa: E402
+import camera_glide_checks as CGC  # noqa: E402
 
 
 def wmedian(x, w):
@@ -256,6 +257,7 @@ def main():
                                   'how': lo if x < p5 else hi, 'yours': x, 'ref_p5': p5, 'ref_p95': p95})
     SO = pd.DataFrame(shots_out)
     PTab, PL, PW = PT.evaluate(run, S, summ, C)
+    glide = CGC.evaluate(S, run)
 
     fmt = lambda x, d: '–' if not np.isfinite(x) else f'{x:.{d}f}'
     ok = C[C.severity == 0]
@@ -284,11 +286,17 @@ def main():
     nm = C[C.severity.isna()]
     if len(nm):
         L += ['', 'Not measured: ' + ', '.join(nm.check) + '.']
+    if glide:
+        L += ['', '## Camera Glide Checks (CAMERA_GLIDE_MASTER_SPEC.md)', '',
+              '| Check | Status | Detail |', '|---|---|---|']
+        for g in glide:
+            L.append(f"| `{g['check']}` | **{g['status']}** | {g['detail']} |")
     L += ['', *PL]
-    (run / 'report.md').write_text('\n'.join(L) + '\n')
+    (run / 'report.md').write_text('\n'.join(L) + '\n', encoding='utf-8')
     json.dump({'checks': C.replace({np.nan: None}).to_dict('records'), 'shots': SO.to_dict('records'),
+               'camera_glide_checks': glide,
                'patterns': PTab.astype(object).where(PTab.notna(), None).to_dict('records')},
-              open(run / 'report.json', 'w'), indent=1, default=float)
+              open(run / 'report.json', 'w', encoding='utf-8'), indent=1, default=float)
     print('\n'.join(L))
 
 

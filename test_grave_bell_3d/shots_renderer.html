@@ -26,6 +26,7 @@
   import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
   import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
   import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+  import { CinematicGlideCamera } from './lib/CinematicGlideCamera.js';
 
   const params = new URLSearchParams(location.search);
   const SHOT = parseInt(params.get('shot') || '1', 10);
@@ -590,6 +591,49 @@
   composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.32, 0.45, 1.0));
   composer.addPass(new ShaderPass(VignetteShader));
   composer.addPass(new OutputPass());
+
+  const glideSpecs = {
+    1: {
+      pos: [[1.95, 2.84, 3.25], [1.82, 2.72, 3.05], [1.52, 2.52, 2.75], [1.28, 2.38, 2.52]],
+      tgt: [[0.08, 1.44, -0.35], [0.05, 1.42, -0.35], [0.02, 1.40, -0.35], [0.00, 1.38, -0.35]],
+      rollDeg: 2.8,
+    },
+    2: {
+      pos: [[0.32, 1.48, 3.35], [0.18, 1.42, 3.15], [-0.04, 1.36, 2.85], [-0.18, 1.32, 2.65]],
+      tgt: [[0.04, 1.18, -1.0], [0.0, 1.18, -1.0], [-0.03, 1.19, -1.0], [-0.05, 1.20, -1.0]],
+      rollDeg: 0,
+    },
+    3: {
+      pos: [[-0.40, 1.32, 3.85], [-0.22, 1.25, 3.65], [0.08, 1.20, 3.30], [0.24, 1.18, 3.08]],
+      tgt: [[-0.04, 1.14, -1.5], [0.0, 1.15, -1.5], [0.03, 1.16, -1.5], [0.05, 1.17, -1.5]],
+      rollDeg: 0,
+    },
+    4: {
+      pos: [[0.38, 1.48, 3.60], [0.22, 1.42, 3.40], [-0.06, 1.36, 3.05], [-0.20, 1.33, 2.85]],
+      tgt: [[0.04, 1.15, -1.2], [0.0, 1.15, -1.2], [-0.03, 1.16, -1.2], [-0.04, 1.17, -1.2]],
+      rollDeg: 0,
+    },
+    5: {
+      pos: [[0.72, 1.50, 3.35], [0.55, 1.42, 3.15], [0.28, 1.34, 2.85], [0.10, 1.28, 2.62]],
+      tgt: [[0.04, 1.14, -1.2], [0.0, 1.15, -1.2], [-0.03, 1.16, -1.2], [-0.05, 1.17, -1.2]],
+      rollDeg: 3.1,
+    },
+    6: {
+      pos: [[2.35, 2.48, 3.65], [2.15, 2.35, 3.45], [1.85, 2.15, 3.10], [1.62, 2.02, 2.88]],
+      tgt: [[0.08, 1.44, -0.35], [0.05, 1.42, -0.35], [0.02, 1.40, -0.35], [0.00, 1.38, -0.35]],
+      rollDeg: -2.8,
+    },
+  };
+  const spec = glideSpecs[SHOT] || glideSpecs[1];
+  const glideCam = new CinematicGlideCamera(camera, spec.pos, spec.tgt, { rollDeg: spec.rollDeg });
+  window.__seek = (frameIndex, totalFrames = 90) => {
+    glideCam.update(frameIndex, totalFrames);
+    composer.render();
+    window.__READY__ = true;
+  };
+  const initFrame = parseInt(params.get('frame') || '0', 10);
+  const initTotal = parseInt(params.get('total') || '90', 10);
+  if (params.has('frame')) glideCam.update(initFrame, initTotal);
 
   composer.render();
   window.__READY__ = true;

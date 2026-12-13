@@ -208,7 +208,9 @@ def gm_pair(args):
         r['gm_fail_reason'] = est['reason']
         return r
     r.update(gm_ok=1, gm_dx_px540=est['dx'], gm_dy_px540=est['dy'], gm_scale=est['scale'], gm_rot_deg=est['rot_deg'],
-             gm_inlier_ratio=est['inlier_ratio'])
+             gm_inlier_ratio=est['inlier_ratio'],
+             gm_aff_resid_rmse=est.get('aff_resid_rmse', np.nan),
+             gm_frac_outlier_gt2px=est.get('frac_outlier_gt2px', np.nan))
     if dt > 0:
         r['gm_vx_pct_w_per_s'] = 100 * est['dx'] / W / dt
         r['gm_vy_pct_h_per_s'] = 100 * est['dy'] / H / dt
@@ -608,7 +610,8 @@ def main():
     d = d.merge(gmd, on='F24', how='left')
     d['gm_ok'] = d.gm_ok.fillna(0).astype(int)
     for c in ('gm_inlier_ratio', 'gm_dx_px540', 'gm_dy_px540', 'gm_scale', 'gm_vx_pct_w_per_s', 'gm_vy_pct_h_per_s',
-              'gm_scale_rate_log_per_s', 'gm_rot_rate_deg_per_s', 'mad_comp_rest'):
+              'gm_scale_rate_log_per_s', 'gm_rot_rate_deg_per_s', 'mad_comp_rest',
+              'gm_aff_resid_rmse', 'gm_frac_outlier_gt2px'):
         if c not in d:
             d[c] = np.nan
     d['trans_speed_pct_w_per_s'] = np.hypot(d.gm_vx_pct_w_per_s, d.gm_vy_pct_h_per_s * 16 / 9)
@@ -674,11 +677,11 @@ def main():
             'n_pairs_held_total': int(len(hp)), 'held_share_no_change': round(float(1 - hp.new_content.mean()), 4) if len(hp) else None,
             'transcript': 'not requested',
             **video_edges(d, trans), **loudness(a.video), **sound(a.video)}
-    (out / 'summary.json').write_text(json.dumps(summ, indent=1))
+    (out / 'summary.json').write_text(json.dumps(summ, indent=1), encoding='utf-8')
     if a.transcribe:  # last, so a failing transcription keeps every measurement above
         (out / 'words.json').unlink(missing_ok=True)
         summ['transcript'] = transcribe(a.video, a.whisper_model, out)
-        (out / 'summary.json').write_text(json.dumps(summ, indent=1))
+        (out / 'summary.json').write_text(json.dumps(summ, indent=1), encoding='utf-8')
     print(json.dumps(summ, indent=1))
 
 
