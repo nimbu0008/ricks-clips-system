@@ -1,0 +1,44 @@
+{
+  "blueprint_id": "RICKS_CLIPS_SPATIAL_FRAMING_GUARDRAILS_V1",
+  "sources": [
+    { "creator": "CIVAR", "video_id": "75thO0laK6U", "focus": "Screen-space dead zones, soft zones, damping & virtual camera rig pivots" },
+    { "creator": "Blender Mastery", "video_id": "6Ec3JnEnKPc", "focus": "Track-To, Damped Track & Locked Track vector math + Up-axis anti-flip" },
+    { "creator": "Sightseeing Stan", "video_id": "ANdLOY4rW04", "focus": "Horizon placement, safe margins & visual balance" },
+    { "creator": "StudioBinder", "video_id": "ACN3dw-ywAU", "focus": "3-depth landmark anchoring, anti-void coverage & terrain clearance" },
+    { "creator": "Hey Teacher!", "video_id": "hC3clRr7K70", "focus": "Rule of Thirds, headroom margins & velocity-driven lead room" }
+  ],
+  "terrain_and_pitch_clamps": {
+    "min_ground_clearance_m": {
+      "standard_glide": 1.20,
+      "low_angle_fpv_skim": 0.35
+    },
+    "pitch_clamp_deg": {
+      "standard_narrative": [-32.0, 25.0],
+      "low_angle_hero": [-10.0, 42.0],
+      "high_angle_reveal": [-55.0, 10.0],
+      "absolute_anti_gimbal_flip_limit": [-80.0, 80.0]
+    },
+    "max_abs_dot_forward_world_up": 0.985
+  },
+  "screen_space_zones_ndc": {
+    "dead_zone": { "x": [-0.15, 0.15], "y": [-0.10, 0.20] },
+    "soft_zone": { "x": [-0.55, 0.55], "y": [-0.35, 0.55] },
+    "hard_limit": { "x": [-0.72, 0.72], "y": [-0.45, 0.70] },
+    "soft_zone_damping": 0.10,
+    "vertical_9_16_caption_safe_y_min_ndc": -0.45
+  },
+  "composition_margins": {
+    "rule_of_thirds_x_ndc": 0.333,
+    "eye_line_y_ndc_range": [0.18, 0.35],
+    "headroom_top_ndc_range": [0.55, 0.85],
+    "lead_room_offset_factor": 0.12,
+    "default_subject_aim_height_ratio": 0.65
+  },
+  "anti_sky_anti_ground_checker_gates": {
+    "max_sky_only_frame_pct": 68.0,
+    "max_ground_only_frame_pct": 68.0,
+    "min_subject_in_hard_limit_frame_pct": 95.0,
+    "max_gimbal_flip_events": 0,
+    "min_terrain_clearance_m": 0.30
+  }
+}

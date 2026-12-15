@@ -76,3 +76,16 @@
   - Use the **4-Layer Hierarchical Rig** (`Root -> Offset -> ControlCamera` + independent `Aim` with `0.15–0.35 s` human reaction lag).
   - Run **`keyframeLockedSmoothFrames()`** (`34` / `55` / `88` passes) so Main Keyframes stay `0.000` locked while in-betweens become butter-smooth.
   - Enforce `CHECK_KEYFRAME_FIDELITY_PRESERVED`, `CHECK_ANTI_CLAIRVOYANT_LAG`, `CHECK_FOCAL_SPEED_COUPLING`, `CHECK_ZERO_HANDOFF_BUMP`, and `CHECK_PEAK_VELOCITY_CUT_ALIGNMENT`.
+
+
+---
+
+### Mistake 9: Empty-Sky Stare, Ground-Stare, Terrain Clipping & Gimbal Flips
+- **What went wrong:** Even with smooth curves, `onetake_60s_v2.mp4` hit `98.6%–99.1%` empty sky at `7.0–11.5 s` and `0.0` upper-frame detail (ground-stare) at `25.0 s` & `33.0–37.0 s`.
+- **Exact Solution (`ANTI_GROUND_SKY_FRAMING_AND_COMPOSITION_GUARDRAILS.md`):**
+  - Wrap every camera update with `SpatialFramingGuardrails.enforce(camera, heroObject)` (`test_25d_threejs/lib/SpatialFramingGuardrails.js`):
+    1. Terrain clearance clamp (`y >= groundY + 1.20 m`, or `0.35 m` FPV skim).
+    2. Pitch clamp (`[-32°, +25°]`) + horizon-locked `up = (0, 1, 0)` (`|dot(forward, up)| <= 0.985`).
+    3. CIVAR screen-space dead-zone / soft-zone / hard-limit clamping keeping hero `Box3` above the `9:16` caption pill (`y_ndc >= -0.45`).
+    4. Chest/eye-line aim (`0.65 × height`) + `0.12` velocity-driven lead room.
+  - Enforce `framing_guardrail_checks.py` + `check_video_sky_ground_stare_pixels()` (`violation_pct <= 10%`).

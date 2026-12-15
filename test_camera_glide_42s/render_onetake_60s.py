@@ -8,7 +8,7 @@ ROOT = Path(r'C:\Users\Acer\Desktop\ricks-clips-system')
 OUT_DIR = ROOT / 'test_camera_glide_42s'
 FRAMES_DIR = OUT_DIR / '_tmp_60s_frames'
 CHUNKS_DIR = OUT_DIR / 'chunks_60s'
-OUT_MP4 = OUT_DIR / 'onetake_60s_kinetic.mp4'
+OUT_MP4 = OUT_DIR / 'onetake_60s_v2.mp4'
 TOTAL_FRAMES, CHUNK_FRAMES, FPS, COOLDOWN = 1440, 120, 24, 2.5
 
 

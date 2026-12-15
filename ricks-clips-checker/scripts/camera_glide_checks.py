@@ -244,3 +244,35 @@ def check_anti_clairvoyant_lag(subject_start_frame: int, aim_reaction_frame: int
     """Ensures Aim bone reacts 0.15s-0.35s AFTER sudden subject motion."""
     lag_sec = (aim_reaction_frame - subject_start_frame) / max(1, fps)
     return {"check": "CHECK_ANTI_CLAIRVOYANT_LAG", "lag_sec": round(lag_sec, 3), "passed": bool(0.12 <= lag_sec <= 0.40)}
+
+
+def check_video_sky_ground_stare_pixels(video_path: str, sample_stride: int = 12) -> dict:
+    """Pixel-level anti-sky / anti-ground check on any rendered MP4."""
+    import cv2
+    cap = cv2.VideoCapture(str(video_path))
+    f, sky_bad, gnd_bad, checked = 0, 0, 0, 0
+    while True:
+        ok, fr = cap.read()
+        if not ok:
+            break
+        if f % sample_stride == 0:
+            checked += 1
+            gray = cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY)
+            edges = cv2.Canny(gray, 40, 120)
+            sky_flat = float((edges[:int(0.55 * fr.shape[0])] == 0).mean() * 100.0)
+            top_edge = float(edges[:int(0.45 * fr.shape[0])].mean())
+            if sky_flat > 98.5:
+                sky_bad += 1
+            if top_edge < 0.8:
+                gnd_bad += 1
+        f += 1
+    cap.release()
+    viol_pct = ((sky_bad + gnd_bad) / max(1, checked)) * 100.0
+    return {
+        "check": "CHECK_NO_SKY_OR_GROUND_STARE_PIXELS",
+        "checked_frames": checked,
+        "sky_stare_frames": sky_bad,
+        "ground_stare_frames": gnd_bad,
+        "violation_pct": round(viol_pct, 2),
+        "passed": bool(viol_pct <= 10.0),
+    }
