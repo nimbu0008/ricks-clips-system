@@ -23,8 +23,12 @@
 1. **Multi-Axis 3D Displacement (Always X + Y + Z):** Combine at least 2–3 axes simultaneously (`Z` push + `X` drift + `Y` rise/drop).
 2. **True 3D Parallax (Foreground / Midground / Background Separation):** Always place at least 1 foreground framing element (blurred pillar, foliage, desk edge, doorway, or atmospheric dust) between the camera and the main subject so the glide is visually obvious.
 3. **Decoupled Camera Position & LookAt Target (Dual-Spline System):** Move `camera.position` along **Spline A**, and move `cameraTarget` along **Spline B** (`CatmullRomCurve3` `'centripetal'`).
-4. **No Dead Starts or Dead Stops (Trimmed Velocity Curve):** Sample `t ∈ [0.08, 0.92]` and blend 80% linear + 20% smoothstep so the camera enters and exits every cut already gliding.
-5. **Zero-Jitter Deterministic Interpolation:** Compute every frame deterministically from `frameIndex / (totalFrames - 1)` — never `Date.now()`.
+4. **No Dead Starts or Dead Stops (Trimmed Velocity Curve):** Sample `t ∈ [0.06, 0.94]` so the camera enters and exits every cut already gliding.
+5. **Variable Speed Ramps (`CREEP` ↔ `WHIP_ARRIVAL` ↔ `SETTLE`):** NEVER run at constant linear speed (`p90/median = 1.0×`). Empirical data across 164 Ricks Clips shots (`REF_MICRO_DATASET/05_camera_motion/camera_velocity_curves.json`) shows `median = 26.4 %/s`, **`p90` bursts = `98.0 %/s` (`2.76×–4.99×`)**, and **`max` whips = `159–356 %/s` (`4.73×–11.79×`)**. Slow down (`5–14 %/s`) during dialogue/explanation so the viewer reads the scene, and speed up (`110–310 %/s` whip/swoop) to arrive on new elements right on the narration keyword.
+6. **Zero-Jitter Deterministic Interpolation:** Compute every frame deterministically from `frameIndex / (totalFrames - 1)` — never `Date.now()`.
+7. **Same-World No-Cut Drone Rule (`onetake` + `Why Sailors Carried Storm Oil`):**
+   - **NEVER use a cut or cross-dissolve between two beats in the SAME 3D location/world.** Use keyed `onetake` camera waypoints (`[pos, target, fov, roll]` at beat timestamps) to **creep slowly (`5–14 %/s`)** on Subject A, then **whip-glide physically (`110–250 %/s`)** across 3D space to Subject B, then **settle/creep** on Subject B.
+   - **ONLY use a `~6`-frame moving cross-dissolve** when jumping to a **completely different location/interior** (e.g., open sea → inside captain's cabin).
 
 ---
 
@@ -111,6 +115,7 @@ export class CinematicGlideCamera {
 2. **`CHECK_ZERO_CAMERA_SHAKE`:** Smooth motion vector direction with **0 high-frequency sign flips** (`> 3 Hz`) and acceleration variance `< 0.35 px/frame²`.
 3. **`CHECK_TRUE_3D_PARALLAX`:** Measurable velocity differential between foreground/edge zones and center/background zones (proving real 3D camera translation, not 2D Ken Burns zoom).
 4. **`CHECK_NO_DEAD_CUT_EDGES`:** Optical flow on first 3 and last 3 frames of each shot is `≥ 40%` of the shot's median speed.
+5. **`CHECK_VARIABLE_SPEED_RAMP`:** Avoid constant-velocity robot motion; across shots `>= 1.5 s`, median within-shot `p90 / median` speed ratio must be `≥ 1.8×` (Ricks Clips target `2.5×–5.0×`).
 
 ---
 

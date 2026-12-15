@@ -194,3 +194,12 @@ Example:
 - Example: *Single continuous shot. It opens on a medium shot behind the commander as she walks toward the edge of the observation deck; when she stops, the camera arcs a quarter circle from her right to her front; when she looks up, it rises back and up along a slow arc, from her face to a high wide shot of the orbital city. Three stages, one after another, never overlapping; same person and costume; no cuts.*
 
 ---
+
+
+---
+
+## Master Bible Cinematography Integration (`RICKS_CLIPS_ULTIMATE_CAMERA_MASTER_BIBLE.md`)
+
+- **9 Camera Heights & Emotional Angles:** Map every beat to Eye-Level (`1.70 m`), Low-Angle (`0.4–0.9 m`), High-Angle (`3.5–6.0 m`), Ground-Level (`0.25–0.6 m`), Overhead (`70–90°`), or Subtle Dutch (`±4–8°`).
+- **Peak-Velocity Match Cuts:** Trigger location dissolves at the exact midpoint where velocity peaks (`cut_to_peak_ratio >= 0.75`).
+- **Anti-Clairvoyant Lag:** Delay `Aim` tracking `0.15–0.35 s` after sudden subject motion.

@@ -1,0 +1,61 @@
+{
+  "blueprint_id": "RICKS_CLIPS_ULTIMATE_CAMERA_MASTER_BIBLE_V2",
+  "requires_blender_or_ae": false,
+  "pipeline_stages": [
+    "1_PSYCHOLOGY_AND_MOTIVATION",
+    "2_4LAYER_RIG_AND_OPTICS",
+    "3_MAIN_KEYFRAMES_AND_ANTI_CLAIRVOYANT_LAG",
+    "4_SPEED_GRAPH_AND_3PHASE_CONTINUOUS_RAMP",
+    "5_DENSE_SAMPLE_AND_KEYFRAME_LOCKED_SMOOTHING",
+    "6_WHIP_MOTION_BLUR_AND_RACK_FOCUS_DOF",
+    "7_10_CHECK_AUTOMATED_VERIFICATION_GATE"
+  ],
+  "empirical_ricks_clips_velocity": {
+    "median_pct_width_per_s": 26.4,
+    "p90_burst_pct_width_per_s": 98.0,
+    "peak_whip_pct_width_per_s": [159.1, 356.5],
+    "profiles": {
+      "CREEP_EXPLAIN": [5.0, 14.0],
+      "SWOOP_TRANSIT": [45.0, 120.0],
+      "WHIP_ARRIVAL_BURST": [110.0, 310.0],
+      "SETTLE_CREEP_OUT": [2.0, 7.1]
+    }
+  },
+  "optics_and_focal_speed_law": {
+    "formula": "max_angular_speed_deg_s = 60.0 * (24.0 / focal_length_mm)",
+    "wide_dynamic_mm": [20, 28],
+    "standard_narrative_mm": [35, 45],
+    "telephoto_closeup_mm": [50, 90],
+    "z_depth_parallax_layers_m": {
+      "foreground": [1.5, 3.5],
+      "midground_hero": [4.0, 10.0],
+      "background": [15.0, 100.0]
+    }
+  },
+  "hierarchical_4_layer_rig": {
+    "chain": ["Root", "Offset", "ControlCamera"],
+    "independent_target": "Aim",
+    "anti_clairvoyant_lag_sec": [0.15, 0.35],
+    "lead_room_offset_ratio": 0.12,
+    "steadicam_gravity_height_m": 1.70
+  },
+  "keyframe_locked_smoothing": {
+    "kernel": [0.25, 0.50, 0.25],
+    "default_pin_strength": 1.0,
+    "passes": { "whip": 34, "standard": 55, "heavy_rig": 88 },
+    "max_allowed_main_keyframe_drift": 0.001
+  },
+  "three_phase_and_match_cut": {
+    "phase_ratios": { "entry_whip": 0.25, "continuous_drift": 0.50, "exit_whip": 0.25 },
+    "world_switch_dissolve_frames": 6,
+    "min_cut_velocity_vs_peak_ratio": 0.75,
+    "max_handoff_dip_ratio": 0.85
+  },
+  "render_and_hardware_guardrails": {
+    "whip_motion_blur_target_pct": [12.0, 18.0],
+    "creep_motion_blur_pct": 0.0,
+    "chunk_duration_sec": 5.0,
+    "gpu_cooldown_sec": [2.5, 3.0],
+    "caption_pill_height_band_pct": [73, 80]
+  }
+}

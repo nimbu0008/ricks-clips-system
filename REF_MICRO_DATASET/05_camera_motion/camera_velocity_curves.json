@@ -1,0 +1,49 @@
+{
+  "source": "ricks-clips-checker/research/results/stage_03_patterns/data/shot_frame_aggregates.csv (164 shots across V01-V10)",
+  "core_finding": "Ricks Clips NEVER moves at a constant linear speed. It alternates between slow narrative creeps (5-12 %w/s) while the voice explains, and fast whip/swoop bursts (98-308 %w/s, 2.76x-11.8x the shot median) timed to reveal words so visuals never lag behind narration.",
+  "global_164_shot_speed_stats_pct_width_per_s": {
+    "median_per_shot": { "min": 0.1, "p25": 11.8, "median": 26.4, "p75": 48.5, "max": 239.9 },
+    "burst_p90_per_shot": { "min": 4.9, "p25": 47.6, "median": 98.0, "p75": 153.5, "max": 412.7 },
+    "peak_max_per_shot": { "min": 7.5, "p25": 56.0, "median": 159.1, "p75": 356.5, "max": 1017.8 },
+    "within_shot_burst_ratio_p90_div_med": { "median": 2.76, "p75": 4.99, "max": 82.46 },
+    "within_shot_peak_ratio_max_div_med": { "median": 4.73, "p75": 11.79, "max": 321.48 }
+  },
+  "reference_examples": {
+    "V05_Japans_Gambling_Law": [
+      { "start_f24": 48, "dur_s": 2.625, "median_pct_w_s": 59.5, "p90_pct_w_s": 149.4, "max_pct_w_s": 195.4, "role": "Fast travel burst into next location" },
+      { "start_f24": 454, "dur_s": 5.208, "median_pct_w_s": 7.9, "p90_pct_w_s": 9.4, "max_pct_w_s": 17.7, "role": "Slow explanatory creep during narration" }
+    ],
+    "V10_Your_Brains_Secret_Idea_Zone": [
+      { "start_f24": 0, "dur_s": 3.958, "median_pct_w_s": 26.1, "p90_pct_w_s": 126.4, "max_pct_w_s": 189.5, "role": "Hook: glide + fast 7.3x swoop" },
+      { "start_f24": 299, "dur_s": 5.417, "median_pct_w_s": 5.3, "p90_pct_w_s": 13.7, "max_pct_w_s": 128.5, "role": "Slow 5.3 %/s dialogue creep -> 24x whip burst on reveal" },
+      { "start_f24": 690, "dur_s": 2.750, "median_pct_w_s": 81.9, "p90_pct_w_s": 245.5, "max_pct_w_s": 308.4, "role": "High-energy FPV/aerial reveal" }
+    ]
+  },
+  "required_velocity_profiles": {
+    "CREEP_EXPLAIN": {
+      "speed_pct_w_s": [5.0, 14.0],
+      "when": "Narrator is explaining a concept, reading text, or holding on character dialogue",
+      "easing": "linear_or_gentle_power(1.0)"
+    },
+    "WHIP_ARRIVAL_BURST": {
+      "speed_pct_w_s": [110.0, 310.0],
+      "duration_s": [0.25, 0.55],
+      "when": "New visual element or location is named in narration (camera arrives 0-3 frames BEFORE or ON the keyword)",
+      "easing": "cubic_bezier(0.16, 1.0, 0.30, 1.0) // fast launch, smooth exponential settle"
+    },
+    "SWOOP_TRANSIT": {
+      "speed_pct_w_s": [45.0, 120.0],
+      "when": "Flying through portals, around buildings, or bridging two beats without cutting",
+      "easing": "ease_in_out_bell(u) // ramps up mid-transit, slows as it locks onto new subject"
+    },
+    "SETTLE_CREEP_OUT": {
+      "speed_pct_w_s": [2.0, 7.1],
+      "when": "Final 12 frames of a video or punchline landing (P027/P142)",
+      "easing": "cubic_bezier(0.22, 1.0, 0.36, 1.0)"
+    }
+  },
+  "anti_constant_velocity_qa_rule": {
+    "problem_detected_in_camera_glide_42s": "0.80*u + 0.20*smoothstep(u) produced near-constant speed (e.g. DollyZoom p10=35.6, med=36.2, max=37.4 %w/s = 1.03x flat).",
+    "fix": "Every shot > 1.5s MUST have within-shot dynamic speed range: p90/median >= 2.0x (target 2.5x-5.0x) OR pair a CREEP_EXPLAIN beat (5-14 %/s) with a WHIP_ARRIVAL_BURST (110-310 %/s) synced to narration keywords."
+  }
+}

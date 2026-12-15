@@ -1,0 +1,29 @@
+{
+ "video": "camera_glide_42s.mp4",
+ "width": 540,
+ "height": 960,
+ "source_fps": 30.0,
+ "dur_s": 42.0,
+ "n_grid_frames": 1008,
+ "shots_from": "given",
+ "n_shots": 2,
+ "caption_band_pct": [
+  0.7,
+  5.9
+ ],
+ "caption_band_peak_fraction": 0.1568,
+ "held_frames_noise": {
+  "floor_mad": 1.6159836053848267,
+  "T_px": 6.0760052948966266,
+  "flag": ""
+ },
+ "n_pairs_held_total": 1258,
+ "held_share_no_change": 0.9412,
+ "transcript": "not requested",
+ "open_luma_step": 0.15,
+ "open_edge_speed_median": 7.28,
+ "end_edge_speed_median": 6.11,
+ "end_luma_step": 0.25,
+ "fades": [],
+ "audio": false
+}

@@ -1,0 +1,5 @@
+file 'C:/Users/Acer/Desktop/ricks-clips-system/test_camera_glide_42s/astro_chunks/part_01.mp4'
+file 'C:/Users/Acer/Desktop/ricks-clips-system/test_camera_glide_42s/astro_chunks/part_02.mp4'
+file 'C:/Users/Acer/Desktop/ricks-clips-system/test_camera_glide_42s/astro_chunks/part_03.mp4'
+file 'C:/Users/Acer/Desktop/ricks-clips-system/test_camera_glide_42s/astro_chunks/part_04.mp4'
+file 'C:/Users/Acer/Desktop/ricks-clips-system/test_camera_glide_42s/astro_chunks/part_05.mp4'
