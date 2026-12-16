@@ -2,7 +2,7 @@
   "checks": [
     {
       "check": "CHECK_NO_COPIED_REFERENCE",
-      "generated_files": 19,
+      "generated_files": 18,
       "reference_files": 300,
       "hash_collisions": [],
       "missing_alpha": [],
@@ -14,69 +14,69 @@
       "poses": [
         {
           "pose": 0,
-          "components_ge50": 6,
-          "main_share": 0.715,
-          "min_joint_coverage": 0.689,
+          "components_ge50": 1,
+          "main_share": 1.0,
+          "min_joint_coverage": 0.684,
           "joint_samples": {
-            "l_shoulder": 1.0,
-            "l_elbow": 1.0,
+            "l_shoulder": 0.751,
+            "l_elbow": 0.92,
             "l_hip": 1.0,
-            "l_knee": 0.689,
-            "r_shoulder": 1.0,
-            "r_elbow": 1.0,
+            "l_knee": 0.804,
+            "r_shoulder": 0.684,
+            "r_elbow": 0.853,
             "r_hip": 1.0,
-            "r_knee": 0.689
+            "r_knee": 0.804
           },
           "passed": true
         },
         {
           "pose": 1,
-          "components_ge50": 6,
-          "main_share": 0.712,
-          "min_joint_coverage": 0.6,
+          "components_ge50": 1,
+          "main_share": 1.0,
+          "min_joint_coverage": 0.467,
           "joint_samples": {
-            "l_shoulder": 1.0,
+            "l_shoulder": 0.733,
             "l_elbow": 1.0,
             "l_hip": 1.0,
-            "l_knee": 0.6,
-            "r_shoulder": 1.0,
+            "l_knee": 0.524,
+            "r_shoulder": 0.667,
             "r_elbow": 1.0,
             "r_hip": 1.0,
-            "r_knee": 0.6
+            "r_knee": 0.467
           },
           "passed": true
         },
         {
           "pose": 2,
-          "components_ge50": 6,
-          "main_share": 0.72,
-          "min_joint_coverage": 0.582,
+          "components_ge50": 1,
+          "main_share": 1.0,
+          "min_joint_coverage": 0.733,
           "joint_samples": {
-            "l_shoulder": 1.0,
+            "l_shoulder": 0.733,
             "l_elbow": 1.0,
             "l_hip": 1.0,
-            "l_knee": 0.582,
-            "r_shoulder": 1.0,
-            "r_elbow": 0.609,
+            "l_knee": 0.738,
+            "r_shoulder": 0.764,
+            "r_elbow": 0.747,
             "r_hip": 1.0,
-            "r_knee": 0.689
+            "r_knee": 0.787
           },
           "passed": true
         },
         {
           "pose": 3,
-          "components_ge50": 6,
-          "main_share": 0.717,
-          "min_joint_coverage": 0.387,
+          "components_ge50": 1,
+          "main_share": 1.0,
+          "min_joint_coverage": 0.724,
           "joint_samples": {
-            "l_shoulder": 1.0,
+            "l_shoulder": 0.733,
             "l_elbow": 1.0,
             "l_hip": 1.0,
-            "l_knee": 0.387,
-            "r_shoulder": 1.0,
-            "r_elbow": 0.64,
+            "l_knee": 0.809,
+            "r_shoulder": 0.907,
+            "r_elbow": 0.724,
             "r_hip": 1.0,
-            "r_knee": 0.684
+            "r_knee": 0.813
           },
           "passed": true
         }
@@ -89,13 +89,13 @@
       "head_torso_ratio": 0.722,
       "target_ratio": 0.69,
       "ratio_ok": true,
-      "median_stroke_px": 31.96,
+      "median_stroke_px": 40.0,
       "target_stroke_px": 29.7,
       "stroke_ok": true,
-      "ink_coverage_pct": 12.44,
+      "ink_coverage_pct": 14.09,
       "ink_ok": true,
-      "silhouette_iou_vs_ref": 0.175,
-      "similarity_score": 1.0,
+      "silhouette_iou_vs_ref": 0.137,
+      "similarity_score": 0.978,
       "passed": true
     }
   ],

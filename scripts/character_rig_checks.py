@@ -69,20 +69,20 @@ def check_no_copied_reference():
 # joint centers per pose (final px), approximating draw_character math
 JOINTS_BY_POSE = {
     0: {
-        "l_shoulder": (212, 454), "l_elbow": (194, 604), "l_hip": (220, 649), "l_knee": (209, 808),
-        "r_shoulder": (328, 454), "r_elbow": (346, 604), "r_hip": (320, 649), "r_knee": (331, 808),
+        "l_shoulder": (205, 450), "l_elbow": (191, 600), "l_hip": (212, 633), "l_knee": (203, 792),
+        "r_shoulder": (335, 450), "r_elbow": (349, 600), "r_hip": (328, 633), "r_knee": (337, 792),
     },
     1: {
-        "l_shoulder": (212, 454), "l_elbow": (212, 604), "l_hip": (220, 649), "l_knee": (220, 808),
-        "r_shoulder": (328, 454), "r_elbow": (328, 604), "r_hip": (320, 649), "r_knee": (320, 808),
+        "l_shoulder": (205, 450), "l_elbow": (205, 600), "l_hip": (212, 633), "l_knee": (212, 792),
+        "r_shoulder": (335, 450), "r_elbow": (335, 600), "r_hip": (328, 633), "r_knee": (328, 792),
     },
     2: {
-        "l_shoulder": (212, 454), "l_elbow": (200, 590), "l_hip": (220, 649), "l_knee": (200, 790),
-        "r_shoulder": (328, 454), "r_elbow": (364, 554), "r_hip": (320, 649), "r_knee": (335, 791),
+        "l_shoulder": (205, 450), "l_elbow": (198, 592), "l_hip": (212, 633), "l_knee": (202, 775),
+        "r_shoulder": (335, 450), "r_elbow": (367, 550), "r_hip": (328, 633), "r_knee": (338, 775),
     },
     3: {
-        "l_shoulder": (212, 454), "l_elbow": (200, 600), "l_hip": (220, 649), "l_knee": (190, 800),
-        "r_shoulder": (328, 454), "r_elbow": (410, 480), "r_hip": (320, 649), "r_knee": (330, 800),
+        "l_shoulder": (205, 450), "l_elbow": (198, 600), "l_hip": (212, 633), "l_knee": (194, 784),
+        "r_shoulder": (335, 450), "r_elbow": (398, 483), "r_hip": (328, 633), "r_knee": (337, 784),
     },
 }
 
