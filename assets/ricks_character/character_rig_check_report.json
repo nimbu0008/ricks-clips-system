@@ -1,0 +1,103 @@
+{
+  "checks": [
+    {
+      "check": "CHECK_NO_COPIED_REFERENCE",
+      "generated_files": 19,
+      "reference_files": 300,
+      "hash_collisions": [],
+      "missing_alpha": [],
+      "passed": true
+    },
+    {
+      "check": "CHECK_ZERO_JOINT_GAPS",
+      "passed": true,
+      "poses": [
+        {
+          "pose": 0,
+          "components_ge50": 6,
+          "main_share": 0.715,
+          "min_joint_coverage": 0.689,
+          "joint_samples": {
+            "l_shoulder": 1.0,
+            "l_elbow": 1.0,
+            "l_hip": 1.0,
+            "l_knee": 0.689,
+            "r_shoulder": 1.0,
+            "r_elbow": 1.0,
+            "r_hip": 1.0,
+            "r_knee": 0.689
+          },
+          "passed": true
+        },
+        {
+          "pose": 1,
+          "components_ge50": 6,
+          "main_share": 0.712,
+          "min_joint_coverage": 0.6,
+          "joint_samples": {
+            "l_shoulder": 1.0,
+            "l_elbow": 1.0,
+            "l_hip": 1.0,
+            "l_knee": 0.6,
+            "r_shoulder": 1.0,
+            "r_elbow": 1.0,
+            "r_hip": 1.0,
+            "r_knee": 0.6
+          },
+          "passed": true
+        },
+        {
+          "pose": 2,
+          "components_ge50": 6,
+          "main_share": 0.72,
+          "min_joint_coverage": 0.582,
+          "joint_samples": {
+            "l_shoulder": 1.0,
+            "l_elbow": 1.0,
+            "l_hip": 1.0,
+            "l_knee": 0.582,
+            "r_shoulder": 1.0,
+            "r_elbow": 0.609,
+            "r_hip": 1.0,
+            "r_knee": 0.689
+          },
+          "passed": true
+        },
+        {
+          "pose": 3,
+          "components_ge50": 6,
+          "main_share": 0.717,
+          "min_joint_coverage": 0.387,
+          "joint_samples": {
+            "l_shoulder": 1.0,
+            "l_elbow": 1.0,
+            "l_hip": 1.0,
+            "l_knee": 0.387,
+            "r_shoulder": 1.0,
+            "r_elbow": 0.64,
+            "r_hip": 1.0,
+            "r_knee": 0.684
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "check": "CHECK_PROPORTION_PARITY",
+      "head_height_px": 151,
+      "torso_height_px": 209,
+      "head_torso_ratio": 0.722,
+      "target_ratio": 0.69,
+      "ratio_ok": true,
+      "median_stroke_px": 31.96,
+      "target_stroke_px": 29.7,
+      "stroke_ok": true,
+      "ink_coverage_pct": 12.44,
+      "ink_ok": true,
+      "silhouette_iou_vs_ref": 0.175,
+      "similarity_score": 1.0,
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}
