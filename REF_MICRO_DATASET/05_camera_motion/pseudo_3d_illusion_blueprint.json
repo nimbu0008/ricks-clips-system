@@ -1,0 +1,50 @@
+{
+  "blueprint_id": "RICKS_CLIPS_25D_ILLUSION_ENVIRONMENT_AND_CHARACTER_V1",
+  "sources": [
+    { "creator": "PolyPaint", "video_id": "hM_uhazFOl0", "technique": "Camera Mapping / UV Projection onto 3D Proxy Geometry" },
+    { "creator": "BlenderVitals", "video_id": "j-WegUytMA8", "technique": "2D Image-to-3D Extruded Facade Relief" },
+    { "creator": "BlenderVitals", "video_id": "Gei6p43LoPA", "technique": "Single-Image Perspective-Projected 5-Face Environment Shell" },
+    { "creator": "2D-in-3D Short", "video_id": "e1OknT-o5Po", "technique": "Grounded 2D Character Billboards, Contact Shadows & Fog/Light Matching" },
+    { "creator": "Smack Studio", "video_id": "id5oaZ9ZAGQ", "technique": "Distance-Transform Depth-Inflated 2.5D Sprites + Dynamic Normal Maps" }
+  ],
+  "asset_budget_tiers": {
+    "TIER_1_HERO_PROP": "True 3D geometry ONLY for 1-2 hero interactive objects named in the script",
+    "TIER_2_MIDGROUND_SET": "Use applyCameraProjectionUVs() or createReliefFacadeMesh() (zero interiors, zero hidden back faces)",
+    "TIER_3_BACKGROUND_HORIZON": "Anything > 18m from camera must use placeLayerAlongCameraRay() 2D depth planes or untextured silhouettes"
+  },
+  "camera_projection_rules": {
+    "min_proxy_subdivisions": 16,
+    "safe_render_cam_max_angle_deg_from_projector": 22.0,
+    "safe_render_cam_max_translation_ratio": 0.35,
+    "require_foreground_midground_background_split": true,
+    "occlusion_inpaint_margin_pct": 10.0
+  },
+  "facade_relief_rules": {
+    "subdivision_grid": [64, 64],
+    "recess_depth_m": [-0.35, -0.15],
+    "protrusion_depth_m": [0.15, 0.50],
+    "preserve_uvs": true
+  },
+  "grounded_2d_character_rules": {
+    "billboard_mode": "CYLINDRICAL_Y_ONLY",
+    "pivot_location": "BOTTOM_CENTER_FEET",
+    "contact_shadow_enabled": true,
+    "contact_shadow_y_offset_m": 0.01,
+    "contact_shadow_opacity": 0.55,
+    "alpha_test_threshold": 0.50,
+    "receive_scene_fog": true,
+    "cast_directional_shadow": true
+  },
+  "depth_inflated_sprite_rules": {
+    "depth_generation_method": "EUCLIDEAN_DISTANCE_TRANSFORM_SMOOTHED",
+    "displacement_scale_m": 0.18,
+    "normal_strength": 1.4,
+    "subdivision_segments": 48,
+    "max_safe_orbit_yaw_deg": 28.0
+  },
+  "checker_gates": {
+    "CHECK_PROJECTION_ENVELOPE_NO_STRETCH": { "max_angle_deg": 25.0 },
+    "CHECK_CHARACTER_GROUNDED_NO_FLOAT": { "max_foot_gap_m": 0.03 },
+    "CHECK_25D_LAYER_PARALLAX_DEPTH": { "min_distinct_z_layers": 3 }
+  }
+}

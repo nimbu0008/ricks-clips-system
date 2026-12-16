@@ -89,3 +89,15 @@
     3. CIVAR screen-space dead-zone / soft-zone / hard-limit clamping keeping hero `Box3` above the `9:16` caption pill (`y_ndc >= -0.45`).
     4. Chest/eye-line aim (`0.65 × height`) + `0.12` velocity-driven lead room.
   - Enforce `framing_guardrail_checks.py` + `check_video_sky_ground_stare_pixels()` (`violation_pct <= 10%`).
+
+
+---
+
+### Mistake 10: High-Poly Background Modeling & Floating 2D Character Stickers
+- **What went wrong:** Modeling full 3D interiors/back-walls on background buildings wastes GPU time, and compositing 2D characters flat in post-process makes feet slide/float.
+- **Exact Solution (`RICKS_CLIPS_25D_ILLUSION_ENVIRONMENT_AND_CHARACTER_BLUEPRINT.md`):**
+  - **3-Tier Asset Budget:**
+    - `TIER_1_HERO_PROP`: True 3D geometry ONLY for 1–2 hero interactive objects.
+    - `TIER_2_MIDGROUND_SET`: Use `applyCameraProjectionUVs()` or `createReliefFacadeMesh()` (zero interiors).
+    - `TIER_3_BACKGROUND_HORIZON`: Anything `> 18 m` uses `placeLayerAlongCameraRay()` 2D depth planes.
+  - **Grounded 2D Characters:** Always use `createGrounded2DCharacter()` (bottom-center feet pivot, cylindrical Y-only billboarding, `alphaTest: 0.5` silhouette shadows, and soft ground contact shadow decal).

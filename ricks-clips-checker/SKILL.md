@@ -115,6 +115,7 @@ Do not give one closeness percentage. The judged part has no common scale with t
 - `scripts/compare.py`: the 24 checks, the 4 `CAMERA_GLIDE_MASTER_SPEC.md` camera-glide checks, and the report.
 - `scripts/camera_glide_checks.py`: enforces `CHECK_NO_STATIC_SLIDESHOW`, `CHECK_ZERO_CAMERA_SHAKE`, `CHECK_TRUE_3D_PARALLAX`, `CHECK_NO_DEAD_CUT_EDGES`, `CHECK_VARIABLE_SPEED_RAMP`, plus `analyze_graph_smoothness()`, `check_video_sky_ground_stare_pixels()`, and Master Bible V2 gates (`RICKS_CLIPS_ULTIMATE_CAMERA_MASTER_BIBLE.md` + `ANTI_GROUND_SKY_FRAMING_AND_COMPOSITION_GUARDRAILS.md`).
 - `scripts/framing_guardrail_checks.py`: enforces anti-ground/anti-sky pitch bounds, terrain clearance, CIVAR viewport dead-zone, headroom, and zero gimbal flips.
+- `scripts/illusion_25d_checks.py`: enforces `CHECK_PROJECTION_ENVELOPE_NO_STRETCH`, `CHECK_CHARACTER_GROUNDED_NO_FLOAT`, `CHECK_25D_LAYER_PARALLAX_DEPTH`, and provides `generate_25d_depth_and_normal_maps()`.
 - `scripts/patterns.py`: the 30 measured patterns and `to_judge.md`.
 - `scripts/reference.py`: reads the reference values from `research/`.
 - `references/how_to_check.csv`: how each of the 214 registry records is checked.
