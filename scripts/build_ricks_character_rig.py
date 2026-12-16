@@ -123,7 +123,7 @@ def draw_poly_fill(draw, pts, fill, cx, cy, w, h):
 
 
 def draw_head(draw, cx, cy, expr="neutral"):
-    pts = superellipse_head(cx, cy, W, H)
+    pts = superellipse_head(cx, cy, W, H, n_top=2.0, n_bot=2.0, asym=0.0, egg=-0.05, wobble=0.0)
     # fill
     sp = [(x * SCALE, y * SCALE) for x, y in pts]
     draw.polygon(sp, fill=SKIN)
@@ -136,7 +136,7 @@ def draw_head(draw, cx, cy, expr="neutral"):
     face_shift = 0.08 * W
     ex = cx + face_shift
     ey = cy - H * 0.06
-    er = 0.085 * W
+    er = 0.11 * W
     for sx in (-1, 1):
         eox = ex + sx * (eye_spacing / 2)
         eoy = ey
@@ -148,7 +148,7 @@ def draw_head(draw, cx, cy, expr="neutral"):
         draw.polygon([(x*SCALE, y*SCALE) for x, y in eye_pts], fill=(255, 255, 255, 255))
         draw_ink_outline(draw, eye_pts, eox, eoy, er*2, er*2)
         # pupil
-        pr = 0.038 * W
+        pr = 0.02 * W
         if expr == "blink":
             draw.line([((eox - er)*SCALE, eoy*SCALE), ((eox + er)*SCALE, eoy*SCALE)], fill=INK, width=int(2.5*SCALE))
         else:
@@ -187,8 +187,8 @@ def draw_head(draw, cx, cy, expr="neutral"):
 
 
 def draw_torso(draw, cx, top_y, bot_y):
-    tw_top = 0.70 * W
-    tw_bot = 0.92 * W
+    tw_top = 0.62 * W
+    tw_bot = 0.82 * W
     pts = [
         (cx - tw_top / 2, top_y),
         (cx + tw_top / 2, top_y),
@@ -208,6 +208,12 @@ def draw_torso(draw, cx, top_y, bot_y):
     sash = [(cx - tw_bot*0.48, sash_y), (cx + tw_bot*0.48, sash_y),
             (cx + tw_bot*0.48, sash_y+0.10*W), (cx - tw_bot*0.48, sash_y+0.10*W)]
     draw.polygon([(x*SCALE, y*SCALE) for x, y in sash], fill=(200, 160, 80, 255))
+    # X-shaped strap across chest
+    xtop = top_y + 0.12*(bot_y-top_y)
+    xbot = sash_y - 0.06*(bot_y-top_y)
+    for (x1,y1,x2,y2) in [(cx-0.30*W, xtop, cx+0.30*W, xbot),
+                            (cx+0.30*W, xtop, cx-0.30*W, xbot)]:
+        draw.line([(x1*SCALE, y1*SCALE), (x2*SCALE, y2*SCALE)], fill=(235, 230, 210, 255), width=int(2.2*SCALE))
 
 
 def draw_hand(draw, hx, hy, pose="open"):
@@ -359,19 +365,30 @@ def draw_character(draw, pose):
         expr = "smile"
     draw_head(draw, cx, head_cy, expr)
 
-    # hat/cap above eyebrows
-    cap_cy = head_cy - H * 0.40
-    cap_pts = []
+    # topknot (black hair bun) with yellow hairpin + green bead
+    tk_cy = head_cy - H * 0.44
+    tk_pts = []
     for i in range(32):
         a = 2 * math.pi * i / 32
-        cap_pts.append((cx + (W * 0.50) * math.cos(a), cap_cy + (H * 0.16) * math.sin(a)))
-    draw.polygon([(x*SCALE, y*SCALE) for x, y in inflate(cap_pts, 1.04)], fill=INK)
-    draw.polygon([(x*SCALE, y*SCALE) for x, y in cap_pts], fill=HAT)
-    # brim
-    brim = [(cx - 0.55*W, cap_cy + 0.05*W), (cx + 0.55*W, cap_cy + 0.05*W),
-            (cx + 0.55*W, cap_cy + 0.10*W), (cx - 0.55*W, cap_cy + 0.10*W)]
-    draw.polygon([(x*SCALE, y*SCALE) for x, y in inflate(brim, 1.03)], fill=INK)
-    draw.polygon([(x*SCALE, y*SCALE) for x, y in brim], fill=HAT)
+        tk_pts.append((cx + (W * 0.22) * math.cos(a), tk_cy + (H * 0.16) * math.sin(a)))
+    draw.polygon([(x*SCALE, y*SCALE) for x, y in inflate(tk_pts, 1.05)], fill=INK)
+    draw.polygon([(x*SCALE, y*SCALE) for x, y in tk_pts], fill=(20, 16, 28, 255))
+    # hairpin (yellow stick through bun)
+    hp_y = tk_cy
+    hp = [(cx - 0.30*W, hp_y - 0.025*W), (cx + 0.30*W, hp_y - 0.025*W),
+          (cx + 0.30*W, hp_y + 0.025*W), (cx - 0.30*W, hp_y + 0.025*W)]
+    draw.polygon([(x*SCALE, y*SCALE) for x, y in inflate(hp, 1.04)], fill=INK)
+    draw.polygon([(x*SCALE, y*SCALE) for x, y in hp], fill=(200, 160, 80, 255))
+    # green bead at pin end
+    bead_cx = cx + 0.30*W
+    bead_cy = hp_y
+    br = 0.045 * W
+    bead = []
+    for i in range(20):
+        a = 2 * math.pi * i / 20
+        bead.append((bead_cx + br*math.cos(a), bead_cy + br*math.sin(a)))
+    draw.polygon([(x*SCALE, y*SCALE) for x, y in inflate(bead, 1.06)], fill=INK)
+    draw.polygon([(x*SCALE, y*SCALE) for x, y in bead], fill=(90, 170, 120, 255))
 
 
 def render_pose(pose):
