@@ -1,0 +1,36 @@
+{
+  "spec_id": "RICKS_CLIPS_CHARACTER_DNA_V1",
+  "anti_false_positive_policy": "BOOLEAN_CHECKLISTS_BANNED; ALL_6_NUMERIC_PARITY_GATES_REQUIRED",
+  "proportions_normalized_to_total_height": {
+    "head_height_ratio": [0.27, 0.34],
+    "head_width_to_height_ratio": [0.84, 0.96],
+    "torso_height_ratio": [0.29, 0.35],
+    "leg_height_ratio": [0.34, 0.42],
+    "limb_thickness_to_head_width_ratio": [0.16, 0.24]
+  },
+  "line_art_and_outline": {
+    "ink_hex": "#12151C",
+    "stroke_to_head_width_ratio": [0.022, 0.036],
+    "render_method": "TWO_PASS_UNIFIED_OUTLINE_NO_INTERNAL_JOINT_SEAMS",
+    "supersampling_factor": 2
+  },
+  "facial_geometry_ratios": {
+    "eye_vertical_pos_from_head_top": [0.38, 0.48],
+    "inter_eye_distance_to_head_width": [0.14, 0.24],
+    "eye_height_to_head_height": [0.08, 0.14],
+    "mouth_vertical_pos_from_head_top": [0.60, 0.72]
+  },
+  "shading_and_palette": {
+    "style": "CEL_FLAT_WITH_SINGLE_SOFT_RIM_SHADOW",
+    "rim_shadow_darken_pct": [12.0, 18.0],
+    "max_delta_e_vs_reference": 18.0
+  },
+  "quantitative_checker_gates": {
+    "CHECK_UNIFIED_SILHOUETTE_NO_FLOATING_PARTS": { "required_connected_components": 1 },
+    "CHECK_STROKE_WIDTH_RATIO_PARITY": { "min_ratio": 0.020, "max_ratio": 0.038 },
+    "CHECK_HEAD_TO_BODY_PROPORTION": { "min_ratio": 0.26, "max_ratio": 0.35 },
+    "CHECK_ZERO_INTERNAL_JOINT_SEAM_BULGES": { "max_joint_width_spike_ratio": 1.18 },
+    "CHECK_FACE_CLUSTERING_PARITY": { "inter_eye_ratio_range": [0.13, 0.26] },
+    "CHECK_NO_COPIED_REFERENCE_PIXELS": { "min_structural_novelty_diff": 0.05 }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "canvas": {
+    "width": 540,
+    "height": 960
+  },
+  "head_width_px": 180,
+  "head_height_px": 167,
+  "ink_hex_range": [
+    "#201628",
+    "#2f1d28"
+  ],
+  "taper_ratio": "2.9-3.5x",
+  "parts": [
+    {
+      "name": "head",
+      "file": "head.png",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "name": "torso",
+      "file": "torso.png",
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "name": "upper_arm",
+      "file": "upper_arm.png",
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "name": "forearm",
+      "file": "forearm.png",
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "name": "thigh",
+      "file": "thigh.png",
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "name": "shin",
+      "file": "shin.png",
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "name": "hand_open",
+      "file": "hand_open.png",
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "name": "hand_grip",
+      "file": "hand_grip.png",
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "name": "hand_point",
+      "file": "hand_point.png",
+      "pivot": [
+        0.5,
+        0.0
+      ]
+    }
+  ],
+  "bones": [
+    "root",
+    "pelvis",
+    "spine",
+    "neck",
+    "head",
+    "l_upper_arm",
+    "l_forearm",
+    "l_hand",
+    "r_upper_arm",
+    "r_forearm",
+    "r_hand",
+    "l_thigh",
+    "l_shin",
+    "l_foot",
+    "r_thigh",
+    "r_shin",
+    "r_foot"
+  ],
+  "character_name": "Mother Chod",
+  "poses": [
+    "Pose1_Neutral",
+    "Pose2_Bend90",
+    "Pose3_Stride",
+    "Pose4_Reach"
+  ],
+  "prop_socket": "r_hand",
+  "face_layers": [
+    "face_neutral",
+    "face_blink",
+    "face_talk",
+    "face_smile"
+  ]
+}
