@@ -1,0 +1,238 @@
+{
+  "character_id": "lucid_gym_hero_25d_v3",
+  "technique": "Lightweight 2.5D Illusion (PlaneGeometry + Grayscale Depth Map + Hidden Internal Joints)",
+  "master_canvas_px": [
+    1500,
+    2650
+  ],
+  "pixels_per_meter": 1050.0,
+  "z_layer_order": [
+    "left_shin_shoe",
+    "right_shin_shoe",
+    "left_thigh",
+    "right_thigh",
+    "pelvis_shorts",
+    "left_forearm_hand",
+    "right_forearm_hand",
+    "torso",
+    "head"
+  ],
+  "parts": {
+    "head": {
+      "file": "parts/head.png",
+      "depth_map": "depth_maps/head_depth.png",
+      "parent": "torso",
+      "z_offset_m": 0.018,
+      "bbox_on_master": [
+        515,
+        170,
+        986,
+        820
+      ],
+      "size_px": [
+        471,
+        650
+      ],
+      "pivot_master_px": [
+        750,
+        755
+      ],
+      "pivot_local_uv": [
+        0.4989,
+        0.1
+      ]
+    },
+    "torso": {
+      "file": "parts/torso.png",
+      "depth_map": "depth_maps/torso_depth.png",
+      "parent": "root",
+      "z_offset_m": 0.0,
+      "bbox_on_master": [
+        367,
+        660,
+        1133,
+        1415
+      ],
+      "size_px": [
+        766,
+        755
+      ],
+      "pivot_master_px": [
+        750,
+        1363
+      ],
+      "pivot_local_uv": [
+        0.5,
+        0.0689
+      ]
+    },
+    "pelvis_shorts": {
+      "file": "parts/pelvis_shorts.png",
+      "depth_map": "depth_maps/pelvis_shorts_depth.png",
+      "parent": "torso",
+      "z_offset_m": -0.012,
+      "bbox_on_master": [
+        489,
+        1323,
+        1011,
+        1778
+      ],
+      "size_px": [
+        522,
+        455
+      ],
+      "pivot_master_px": [
+        750,
+        1363
+      ],
+      "pivot_local_uv": [
+        0.5,
+        0.9121
+      ]
+    },
+    "left_thigh": {
+      "file": "parts/left_thigh.png",
+      "depth_map": "depth_maps/left_thigh_depth.png",
+      "parent": "pelvis_shorts",
+      "z_offset_m": -0.022,
+      "bbox_on_master": [
+        489,
+        1715,
+        741,
+        2070
+      ],
+      "size_px": [
+        252,
+        355
+      ],
+      "pivot_master_px": [
+        635,
+        1760
+      ],
+      "pivot_local_uv": [
+        0.5794,
+        0.8732
+      ]
+    },
+    "right_thigh": {
+      "file": "parts/right_thigh.png",
+      "depth_map": "depth_maps/right_thigh_depth.png",
+      "parent": "pelvis_shorts",
+      "z_offset_m": -0.022,
+      "bbox_on_master": [
+        759,
+        1715,
+        1010,
+        2070
+      ],
+      "size_px": [
+        251,
+        355
+      ],
+      "pivot_master_px": [
+        865,
+        1760
+      ],
+      "pivot_local_uv": [
+        0.4223,
+        0.8732
+      ]
+    },
+    "left_shin_shoe": {
+      "file": "parts/left_shin_shoe.png",
+      "depth_map": "depth_maps/left_shin_shoe_depth.png",
+      "parent": "left_thigh",
+      "z_offset_m": -0.026,
+      "bbox_on_master": [
+        430,
+        1983,
+        669,
+        2570
+      ],
+      "size_px": [
+        239,
+        587
+      ],
+      "pivot_master_px": [
+        632,
+        2027
+      ],
+      "pivot_local_uv": [
+        0.8452,
+        0.925
+      ]
+    },
+    "right_shin_shoe": {
+      "file": "parts/right_shin_shoe.png",
+      "depth_map": "depth_maps/right_shin_shoe_depth.png",
+      "parent": "right_thigh",
+      "z_offset_m": -0.026,
+      "bbox_on_master": [
+        830,
+        1983,
+        1069,
+        2570
+      ],
+      "size_px": [
+        239,
+        587
+      ],
+      "pivot_master_px": [
+        868,
+        2027
+      ],
+      "pivot_local_uv": [
+        0.159,
+        0.925
+      ]
+    },
+    "left_forearm_hand": {
+      "file": "parts/left_forearm_hand.png",
+      "depth_map": "depth_maps/left_forearm_hand_depth.png",
+      "parent": "torso",
+      "z_offset_m": -0.02,
+      "bbox_on_master": [
+        335,
+        937,
+        595,
+        1402
+      ],
+      "size_px": [
+        260,
+        465
+      ],
+      "pivot_master_px": [
+        455,
+        992
+      ],
+      "pivot_local_uv": [
+        0.4615,
+        0.8817
+      ]
+    },
+    "right_forearm_hand": {
+      "file": "parts/right_forearm_hand.png",
+      "depth_map": "depth_maps/right_forearm_hand_depth.png",
+      "parent": "torso",
+      "z_offset_m": -0.02,
+      "bbox_on_master": [
+        906,
+        937,
+        1166,
+        1402
+      ],
+      "size_px": [
+        260,
+        465
+      ],
+      "pivot_master_px": [
+        1045,
+        992
+      ],
+      "pivot_local_uv": [
+        0.5346,
+        0.8817
+      ]
+    }
+  }
+}
