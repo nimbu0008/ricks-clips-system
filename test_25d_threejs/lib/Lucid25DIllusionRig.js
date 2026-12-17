@@ -74,6 +74,8 @@ export class Lucid25DIllusionRig {
       mesh.customDepthMaterial = new THREE.MeshDepthMaterial({
         depthPacking: THREE.RGBADepthPacking,
         map: colorTex,
+        displacementMap: depthTex,
+        displacementScale: this.displacementScale,
         alphaTest: 0.45,
       });
 
